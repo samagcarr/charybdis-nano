@@ -284,7 +284,7 @@ text {
 <g transform="translate(38, 180)" class="key keypos-10">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key"/>
 <text x="0" y="0" class="key tap">A</text>
-<text x="0" y="34" class="key hold">LCTRL</text>
+<text x="0" y="34" class="key hold">LGUI</text>
 </g>
 <g transform="translate(112, 135)" class="key keypos-11">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key"/>
@@ -294,7 +294,7 @@ text {
 <g transform="translate(188, 112)" class="key keypos-12">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key"/>
 <text x="0" y="0" class="key tap">D</text>
-<text x="0" y="34" class="key hold">LGUI</text>
+<text x="0" y="34" class="key hold">LCTRL</text>
 </g>
 <g transform="translate(262, 128)" class="key keypos-13">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key"/>
@@ -317,7 +317,7 @@ text {
 <g transform="translate(938, 112)" class="key keypos-17">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key"/>
 <text x="0" y="0" class="key tap">K</text>
-<text x="0" y="34" class="key hold">RGUI</text>
+<text x="0" y="34" class="key hold">RCTRL</text>
 </g>
 <g transform="translate(1012, 135)" class="key keypos-18">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key"/>
@@ -327,7 +327,7 @@ text {
 <g transform="translate(1088, 180)" class="key keypos-19">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key"/>
 <text x="0" y="0" class="key tap">;</text>
-<text x="0" y="34" class="key hold">RCTRL</text>
+<text x="0" y="34" class="key hold">RGUI</text>
 </g>
 <g transform="translate(38, 255)" class="key keypos-20">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key"/>
@@ -371,28 +371,29 @@ text {
 </g>
 <g transform="translate(338, 285)" class="key keypos-30">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key"/>
-<text x="0" y="0" class="key tap">MUTE</text>
+<text x="0" y="0" class="key tap">TAB</text>
 </g>
 <g transform="translate(417, 292) rotate(10.0)" class="key keypos-31">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key"/>
+<text x="0" y="0" class="key tap">SPACE</text>
 <a href="#NUMS">
-<text x="0" y="0" class="key tap layer-activator">NUMS</text>
+<text x="0" y="34" class="key hold layer-activator">NUMS</text>
 </a></g>
 <g transform="translate(494, 313) rotate(20.0)" class="key keypos-32">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key"/>
-<text x="0" y="0" class="key tap">ENTER</text>
+<text x="0" y="0" class="key tap">BSPC</text>
 <a href="#MOUSE">
 <text x="0" y="34" class="key hold layer-activator">MOUSE</text>
 </a></g>
 <g transform="translate(631, 313) rotate(-20.0)" class="key keypos-33">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key"/>
-<text x="0" y="0" class="key tap">SPACE</text>
+<text x="0" y="0" class="key tap">DELETE</text>
 <a href="#MOUSE">
 <text x="0" y="34" class="key hold layer-activator">MOUSE</text>
 </a></g>
 <g transform="translate(708, 292) rotate(-10.0)" class="key keypos-34">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key"/>
-<text x="0" y="0" class="key tap">BSPC</text>
+<text x="0" y="0" class="key tap">ENTER</text>
 <a href="#DANGER">
 <text x="0" y="34" class="key hold layer-activator">DANGER</text>
 </a></g>
