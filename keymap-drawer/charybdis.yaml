@@ -11,16 +11,16 @@ layers:
   - I
   - O
   - P
-  - {t: A, h: LCTRL}
+  - {t: A, h: LGUI}
   - {t: S, h: LALT}
-  - {t: D, h: LGUI}
+  - {t: D, h: LCTRL}
   - {t: F, h: LSHFT}
   - G
   - H
   - {t: J, h: RSHFT}
-  - {t: K, h: RGUI}
+  - {t: K, h: RCTRL}
   - {t: L, h: RALT}
-  - {t: ;, h: RCTRL}
+  - {t: ;, h: RGUI}
   - Z
   - X
   - C
@@ -31,11 +31,11 @@ layers:
   - ','
   - .
   - /
-  - MUTE
-  - NUMS
-  - {t: ENTER, h: MOUSE}
-  - {t: SPACE, h: MOUSE}
-  - {t: BSPC, h: DANGER}
+  - TAB
+  - {t: SPACE, h: NUMS}
+  - {t: BSPC, h: MOUSE}
+  - {t: DELETE, h: MOUSE}
+  - {t: ENTER, h: DANGER}
   NUMS:
   - '!'
   - '@'

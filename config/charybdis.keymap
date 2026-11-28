@@ -10,9 +10,11 @@
 #include <dt-bindings/zmk/outputs.h>
 
 #include "layers.h"
-
+// Not sure why this is defined twice
 #include "behaviors.dtsi"
 #include "combos.dtsi"
+
+#define __ &trans
 
 &lt {
     tapping-term-ms = <160>; // hold time before a layer-tap activates the layer instead of sending the tap key
@@ -26,9 +28,9 @@
             display-name = "BASE";
             bindings = <
                  &kp Q         &kp W         &kp E         &kp R          &kp T             &kp Y         &kp U          &kp I         &kp O         &kp P
-                 &hm_l LCTRL A &hm_l LALT S  &hm_l LGUI D  &hm_l LSHFT F  &kp G             &kp H         &hm_r RSHFT J  &hm_r RGUI K  &hm_r RALT L  &hm_r RCTRL SEMI
+                 &hm_l LGUI A &hm_l LALT S  &hm_l LCTRL D  &hm_l LSHFT F  &kp G             &kp H         &hm_r RSHFT J  &hm_r RCTRL K  &hm_r RALT L  &hm_r RGUI SEMI
                  &kp Z         &kp X         &kp C         &kp V          &kp B             &kp N         &kp M          &kp COMMA     &kp DOT       &kp SLASH
-                                             &kp C_MUTE    &mo 1          &lt 3 ENTER       &lt 3 SPACE   &lt 2 BSPC
+                                             &kp TAB       &lt 1 SPACE    &lt 3 BSPC        &lt 3 DELETE    &lt 2 ENTER
             >;
             sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
         };
@@ -39,7 +41,7 @@
                  &kp EXCL      &kp AT        &kp HASH      &kp DLLR       &kp PRCNT         &kp CARET     &kp AMPS       &kp ASTRK     &kp LPAR      &kp RPAR
                  &kp N1        &kp N2        &kp N3        &kp N4         &kp N5            &kp MINUS     &kp EQUAL      &kp GRAVE     &kp LBKT      &kp RBKT
                  &kp N6        &kp N7        &kp N8        &kp N9         &kp N0            &kp UNDER     &kp PLUS       &kp TILDE     &kp PIPE      &kp BSLH
-                                             &trans        &kp C_PP       &trans            &trans        &trans
+                                             __        &kp C_PP       __            __        __
             >;
             sensor-bindings = <&inc_dec_kp C_BRI_UP C_BRI_DN>;
         };
@@ -48,9 +50,9 @@
             display-name = "DANGER";
             bindings = <
                  &kp F1        &kp F2        &kp F3        &kp F4         &kp F5            &kp F6        &kp F7         &kp F8        &kp F9        &bt BT_CLR
-                 &trans        &kp C_MUTE    &kp C_PREV    &kp C_NEXT     &kp C_PP          &kp LEFT      &kp DOWN       &kp UP        &kp RIGHT     &trans
-                 &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3   &bt BT_SEL 4      &out OUT_TOG  &kp C_VOL_DN   &kp C_VOL_UP  &trans        &trans
-                                             &kp C_PP      &out OUT_BLE   &out OUT_USB      &trans        &trans
+                 __        &kp C_MUTE    &kp C_PREV    &kp C_NEXT     &kp C_PP          &kp LEFT      &kp DOWN       &kp UP        &kp RIGHT     __
+                 &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3   &bt BT_SEL 4      &out OUT_TOG  &kp C_VOL_DN   &kp C_VOL_UP  __        __
+                                             &kp C_PP      &out OUT_BLE   &out OUT_USB      __        __
             >;
             sensor-bindings = <&scroll_encoder>;
         };
@@ -58,10 +60,10 @@
         MOUSE {
             display-name = "MOUSE";
             bindings = <
-                 &trans        &trans        &trans        &trans         &trans            &trans        &trans         &trans        &trans        &trans
-                 &trans        &mkp LCLK     &mkp MCLK     &mkp RCLK      &trans            &trans        &mkp LCLK      &mkp MCLK     &mkp RCLK     &trans
-                 &trans        &trans        &mo SCROLL    &mo SNIPE      &trans            &trans        &mo SCROLL     &mo SNIPE     &trans        &trans
-                                             &trans        &trans         &trans            &trans        &trans
+                 __        __        __        __         __            __        __         __        __        __
+                 __        &mkp LCLK     &mkp MCLK     &mkp RCLK      __            __        &mkp LCLK      &mkp MCLK     &mkp RCLK     __
+                 __        __        &mo SCROLL    &mo SNIPE      __            __        &mo SCROLL     &mo SNIPE     __        __
+                                             __        __         __            __        __
             >;
             sensor-bindings = <&scroll_encoder>;
         };
@@ -69,10 +71,10 @@
         SCROLL {
             display-name = "SCROLL";
             bindings = <
-                 &trans        &trans        &trans        &trans         &trans            &trans        &trans         &trans        &trans        &trans
-                 &trans        &trans        &trans        &trans         &trans            &trans        &trans         &trans        &trans        &trans
-                 &trans        &trans        &trans        &trans         &trans            &trans        &trans         &trans        &trans        &trans
-                                             &trans        &trans         &trans            &trans        &trans
+                 __        __        __        __         __            __        __         __        __        __
+                 __        __        __        __         __            __        __         __        __        __
+                 __        __        __        __         __            __        __         __        __        __
+                                             __        __         __            __        __
             >;
             sensor-bindings = <&inc_dec_kp PG_UP PG_DN>;
         };
@@ -80,10 +82,10 @@
         SNIPE {
             display-name = "SNIPE";
             bindings = <
-                 &trans        &trans        &trans        &trans         &trans            &trans        &trans         &trans        &trans        &trans
-                 &trans        &trans        &trans        &trans         &trans            &trans        &trans         &trans        &trans        &trans
-                 &trans        &trans        &trans        &trans         &trans            &trans        &trans         &trans        &trans        &trans
-                                             &trans        &trans         &trans            &trans        &trans
+                 __        __        __        __         __            __        __         __        __        __
+                 __        __        __        __         __            __        __         __        __        __
+                 __        __        __        __         __            __        __         __        __        __
+                                             __        __         __            __        __
             >;
             sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
         };
@@ -91,10 +93,10 @@
         AUTO {
             display-name = "AUTO";
             bindings = <
-                 &trans        &trans        &trans        &trans         &trans            &trans        &trans         &trans        &trans        &trans
-                 &trans        &trans        &trans        &trans         &trans            &trans        &trans         &trans        &trans        &trans
-                 &trans        &trans        &trans        &trans         &trans            &trans        &trans         &trans        &trans        &trans
-                                             &trans        &trans         &trans            &trans        &trans
+                 __        __        __        __         __            __        __         __        __        __
+                 __        __        __        __         __            __        __         __        __        __
+                 __        __        __        __         __            __        __         __        __        __
+                                             __        __         __            __        __
             >;
             sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
         };
