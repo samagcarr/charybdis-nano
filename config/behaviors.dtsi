@@ -53,5 +53,33 @@
       tapping-term-ms = <170>;
       quick-tap-ms = <100>;
     };
+
+		/* Tap for backspace, hold for C-Backspace; shift-tap for Delete, shift-hold for C-Delete  */
+		backspace_tap: backspace_tap {
+      compatible = "zmk,behavior-hold-tap";
+      bindings = <&shiftcdel>, <&shiftdel>;
+
+      #binding-cells = <2>;
+      tapping-term-ms = <170>;
+      quick-tap-ms = <100>;
+      flavor = "tap-preferred";
+    };
+     /* Backspace normally, delete on shift */
+		shiftdel: shiftdel {
+      compatible = "zmk,behavior-mod-morph";
+      bindings = <&kp BACKSPACE>, <&kp DELETE>;
+
+      #binding-cells = <0>;
+      mods = <(MOD_LSFT|MOD_RSFT)>;
+    };
+
+    /* C-Backspace normally, C-delete on shift */
+		shiftcdel: shiftcdel {
+      compatible = "zmk,behavior-mod-morph";
+      bindings = <&kp LC(BACKSPACE)>, <&kp LC(DELETE)>;
+
+      #binding-cells = <0>;
+      mods = <(MOD_LSFT|MOD_RSFT)>;
+    };
   };
 };

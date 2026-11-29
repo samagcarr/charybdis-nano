@@ -65,7 +65,7 @@
       &mt ESCAPE Q         &kp W         &kp E         &kp R          &kp T             &kp Y         &kp U          &kp I         &kp O         &kp P
       &hm_l LGUI A &hm_l LALT S  &hm_l LCTRL D  &hm_l LSHFT F  &kp G             &kp H         &hm_r RSHFT J  &hm_r RCTRL K  &hm_r LALT L  &hm_r RGUI SEMI
       &lt MOUSE Z      &kp X         &kp C          &kp V          &kp B             &kp N         &kp M          &mouse_tap MB4 COMMA     &mouse_tap MB5 PERIOD       &lt MOUSE SLASH
-                                 &kp TAB       &lt NUMS SPACE    &lt MOUSE BSPC        &lt MOUSE DELETE    &lt DANGER ENTER
+                                 &kp TAB       &lt NUMS SPACE    &backspace_tap 0 0        &lt MOUSE DELETE    &lt DANGER ENTER
       >;
       sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
     };
