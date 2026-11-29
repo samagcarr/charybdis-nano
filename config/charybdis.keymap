@@ -60,7 +60,7 @@
     compatible = "zmk,keymap";
 
     BASE {
-      display-name = "BASE";
+      display-name = "Base";
       bindings = <
       &mt ESCAPE Q         &kp W         &kp E         &kp R          &kp T             &kp Y         &kp U          &kp I         &kp O         &kp P
       &hm_l LGUI A &hm_l LALT S  &hm_l LCTRL D  &hm_l LSHFT F  &kp G             &kp H         &hm_r RSHFT J  &hm_r RCTRL K  &hm_r LALT L  &hm_r RGUI SEMI
@@ -71,7 +71,7 @@
     };
 
     NUMS {
-      display-name = "NUMS";
+      display-name = "Numerals and brackets";
       bindings = <
       &kp EXCL      &kp AT        &kp HASH      &kp DLLR       &kp PRCNT         &kp CARET     &kp AMPS       &kp ASTRK     &kp LPAR      &kp RPAR
       &kp N1        &kp N2        &kp N3        &kp N4         &kp N5            &kp MINUS     &kp EQUAL      &kp GRAVE     &kp LBKT      &kp RBKT
@@ -82,7 +82,7 @@
     };
 
     DANGER {
-      display-name = "DANGER";
+      display-name = "F-keys, bluetooth, arrow keys, media";
       bindings = <
       &kp F1        &kp F2        &kp F3        &kp F4         &kp F5            &kp F6        &kp F7         &kp F8        &kp F9        &bt BT_CLR
       __        &kp C_MUTE    &kp C_PREV    &kp C_NEXT     &kp C_PP          &kp LEFT      &kp DOWN       &kp UP        &kp RIGHT     __
@@ -93,7 +93,7 @@
     };
 
     MOUSE {
-      display-name = "MOUSE";
+      display-name = "Mouse buttons";
       bindings = <
       __        __        __        __         __            __        __         __        __        __
       __        __     __     __      __            &click_paste        &mkp LCLK      &mkp RCLK     &mkp MCLK     __
@@ -103,47 +103,47 @@
       sensor-bindings = <&scroll_encoder>;
     };
 
-        SCROLL {
-            display-name = "SCROLL";
-            bindings = <
-                 __        __        __        __         __            __        __         __        __        __
-                 __        __        __        __         __            __        __         __        __        __
-                 __        __        __        __         __            __        __         __        __        __
-                                             __        __         __            __        __
-            >;
-            sensor-bindings = <&inc_dec_kp PG_UP PG_DN>;
-        };
-
-        SLOW {
-            display-name = "SLOW";
-            bindings = <
-                 __        __        __        __         __            __        __         __        __        __
-                 __        __        __        __         __            __        __         __        __        __
-                 __        __        __        __         __            __        __         __        __        __
-                                             __        __         __            __        __
-            >;
-            sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
-      };
-      SLSC {
-        display-name = "SLSC";
-        bindings = <
-        __        __        __        __         __            __        __         __        __        __
-        __        __        __        __         __            __        __         __        __        __
-        __        __        __        __         __            __        __         __        __        __
-        __        __         __            __        __
-        >;
-        sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
-      };
-
-        AUTO {
-            display-name = "AUTO";
-            bindings = <
-                 __        __        __        __         __            __        __         __        __        __
-                 __        __        __        __         __            __        __         __        __        __
-                 __        __        __        __         __            __        __         __        __        __
-                                             __        __         __            __        __
-            >;
-            sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
-        };
+    SCROLL {
+      display-name = "Scroll with trackball";
+      bindings = <
+      __        __        __        __         __            __        __         __        __        __
+      __        __        __        __         __            __        __         __        __        __
+      __        __        __        __         __            __        __         __        __        __
+      __        __         __            __        __
+      >;
+      sensor-bindings = <&inc_dec_kp PG_UP PG_DN>;
     };
+
+    SLOW {
+      display-name = "Slow trackball movement";
+      bindings = <
+      __        __        __        __         __            __        __         __        __        __
+      __        __        __        __         __            __        __         __        __        __
+      __        __        __        __         __            __        __         __        __        __
+      __        __         __            __        __
+      >;
+      sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
+    };
+    SLSC {
+      display-name = "Slow scrolling with trackball";
+      bindings = <
+      __        __        __        __         __            __        __         __        __        __
+      __        __        __        __         __            __        __         __        __        __
+      __        __        __        __         __            __        __         __        __        __
+      __        __         __            __        __
+      >;
+      sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
+    };
+
+    AUTO {
+      display-name = "Still not sure";
+      bindings = <
+      __        __        __        __         __            __        __         __        __        __
+      __        __        __        __         __            __        __         __        __        __
+      __        __        __        __         __            __        __         __        __        __
+      __        __         __            __        __
+      >;
+      sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
+    };
+  };
 };
