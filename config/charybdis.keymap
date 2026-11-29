@@ -47,7 +47,6 @@
     };
   };
 
-
   conditional_layers {
     compatible = "zmk,conditional-layers";
 		/* Slow scrolling */
@@ -55,6 +54,7 @@
       if-layers = <SLOW SCROLL>;
       then-layer = <SLSC>;
     };
+  };
 
   keymap {
     compatible = "zmk,keymap";
