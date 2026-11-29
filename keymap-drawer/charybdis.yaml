@@ -33,9 +33,9 @@ layers:
   - {t: /, h: MOUSE}
   - TAB
   - {t: SPACE, h: NUMS}
-  - {t: BSPC, h: MOUSE}
-  - {t: DELETE, h: MOUSE}
-  - {t: ENTER, h: DANGER}
+  - {t: BACKSPACE, h: Ctl+BACKSPACE, s: DELETE}
+  - {t: ENTER, h: NUMS}
+  - {t: TAB, h: DANGER}
   NUMS:
   - '!'
   - '@'
