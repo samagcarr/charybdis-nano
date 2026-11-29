@@ -14,8 +14,8 @@
 
 		input-processors = <&zip_xy_scaler 4 5>;
 
-		snipe {
-			layers = <SNIPE>;
+		slow {
+			layers = <SLOW>;
 			input-processors = <&zip_xy_scaler 1 3>;
 		};
 

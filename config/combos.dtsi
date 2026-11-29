@@ -57,7 +57,7 @@
             key-positions = <21 22 23>;
         };
 
-        combo_layer_snipe_l {
+        combo_layer_slow_l {
             timeout-ms = <COMBO_TERM>;
             require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
             bindings = <&mo 5>;
@@ -71,7 +71,7 @@
             key-positions = <26 27 28>;
         };
 
-        combo_layer_snipe_r {
+        combo_layer_slow_r {
             timeout-ms = <COMBO_TERM>;
             require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
             bindings = <&mo 5>;
