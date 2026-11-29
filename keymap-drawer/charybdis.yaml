@@ -35,7 +35,7 @@ layers:
   - {t: SPACE, h: NUMS}
   - {t: BACKSPACE, h: Ctl+BACKSPACE, s: DELETE}
   - {t: ENTER, h: NUMS}
-  - {t: TAB, h: DANGER}
+  - {t: LEFT SHIFT, h: DANGER}
   NUMS:
   - '!'
   - '@'
