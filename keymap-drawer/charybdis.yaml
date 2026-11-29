@@ -1,6 +1,6 @@
 layout: {zmk_keyboard: charybdis}
 layers:
-  BASE:
+  Base:
   - {t: Q, h: ESCAPE}
   - W
   - E
@@ -21,7 +21,7 @@ layers:
   - {t: K, h: RCTRL}
   - {t: L, h: LALT}
   - {t: ;, h: RGUI}
-  - {t: Z, h: MOUSE}
+  - {t: Z, h: Mouse buttons}
   - X
   - C
   - V
@@ -30,13 +30,13 @@ layers:
   - M
   - {t: ',', h: '&mkp MB4'}
   - {t: ., h: '&mkp MB5'}
-  - {t: /, h: MOUSE}
+  - {t: /, h: Mouse buttons}
   - TAB
-  - {t: SPACE, h: NUMS}
+  - {t: SPACE, h: Numerals and brackets}
   - {t: BACKSPACE, h: Ctl+BACKSPACE, s: DELETE}
-  - {t: ENTER, h: NUMS}
-  - {t: LEFT SHIFT, h: DANGER}
-  NUMS:
+  - {t: ENTER, h: Numerals and brackets}
+  - {t: LEFT SHIFT, h: 'F-keys, bluetooth, arrow keys, media'}
+  Numerals and brackets:
   - '!'
   - '@'
   - '#'
@@ -72,7 +72,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  DANGER:
+  F-keys, bluetooth, arrow keys, media:
   - F1
   - F2
   - F3
@@ -108,7 +108,7 @@ layers:
   - OUT USB
   - {t: ▽, type: trans}
   - {type: held}
-  MOUSE:
+  Mouse buttons:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -131,12 +131,12 @@ layers:
   - {t: ▽, type: trans}
   - {type: held}
   - {t: ▽, type: trans}
-  - SCROLL
-  - SLOW
+  - Scroll with trackball
+  - Slow trackball movement
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - SLOW
-  - SCROLL
+  - Slow trackball movement
+  - Scroll with trackball
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - '&mkp MCLK'
@@ -144,7 +144,7 @@ layers:
   - '&mkp LCLK'
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  SCROLL:
+  Scroll with trackball:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -180,7 +180,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  SLOW:
+  Slow trackball movement:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -216,7 +216,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  SLSC:
+  Slow scrolling with trackball:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -252,7 +252,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  AUTO:
+  Still not sure:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -321,4 +321,4 @@ combos:
   k: '&studio_unlock'
 - p: [4, 5]
   k: BT CLR
-  l: [NUMS]
+  l: [Numerals and brackets]
