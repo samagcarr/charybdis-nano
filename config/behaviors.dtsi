@@ -41,6 +41,18 @@
             #sensor-binding-cells = <0>;
             bindings = <&msc SCRL_UP>, <&msc SCRL_DOWN>;
             tap-ms = <20>;
-        };
     };
+
+
+		/* Mouse buttons on hold for forward/back */
+    mouse_tap: mouse_tap {
+      compatible = "zmk,behavior-hold-tap";
+      bindings = <&mkp>, <&kp>;
+
+      #binding-cells = <2>;
+      flavor = "tap-preferred";
+      tapping-term-ms = <170>;
+      quick-tap-ms = <100>;
+    };
+  };
 };
