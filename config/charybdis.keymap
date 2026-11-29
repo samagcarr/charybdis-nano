@@ -18,8 +18,14 @@
 #define __ &trans
 
 &lt {
-    tapping-term-ms = <160>; // hold time before a layer-tap activates the layer instead of sending the tap key
+  tapping-term-ms = <170>; // hold time before a layer-tap activates the layer instead of sending the tap key
+  quick-tap-ms = <100>;
+  global-quick-tap;
+  flavor = "tap-preferred";
 };
+
+// Defaults for caps-word behaviour
+&caps_word { continue-list = <UNDERSCORE BACKSPACE DELETE MINUS>; };
 
 / {
     keymap {

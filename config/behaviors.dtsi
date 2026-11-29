@@ -4,9 +4,9 @@
 #define KEYS_R RT0 RT1 RT2 RT3 RT4 RM0 RM1 RM2 RM3 RM4 RB0 RB1 RB2 RB3 RB4  // right-hand keys
 #define KEYS_T             LH1 LH0 RH0 RH1                              // thumb keys
 
-#define HM_TAPPING_TERM 160       // max hold time (ms) before key becomes a modifier
-#define HM_TAPPING_TERM_FAST 140  // shorter tapping term for index/pinky (faster fingers)
-#define HM_PRIOR_IDLE 120         // must be idle this long before a hold-tap can become a mod (prevents misfires during fast typing)
+#define HM_TAPPING_TERM 300       // max hold time (ms) before key becomes a modifier
+#define HM_TAPPING_TERM_FAST 175  // shorter tapping term for index/pinky (faster fingers)
+#define HM_PRIOR_IDLE 25          // must be idle this long before a hold-tap can become a mod (prevents misfires during fast typing)
 
 / {
     behaviors {
