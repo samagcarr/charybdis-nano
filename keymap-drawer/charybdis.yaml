@@ -289,18 +289,6 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
 combos:
-- p: [11, 12]
-  k: '&mkp LCLK'
-- p: [12, 13]
-  k: '&mkp RCLK'
-- p: [11, 12, 13]
-  k: '&mkp MCLK'
-- p: [16, 17]
-  k: '&mkp LCLK'
-- p: [17, 18]
-  k: '&mkp RCLK'
-- p: [16, 17, 18]
-  k: '&mkp MCLK'
 - p: [2, 3]
   k: (
 - p: [6, 7]
@@ -317,11 +305,7 @@ combos:
   k: '&caps_word'
 - p: [0, 1, 2]
   k: ESCAPE
-- p: [26, 27]
-  k: ESCAPE
-- p: [27, 28]
-  k: TAB
-- p: [28, 29]
+- p: [1, 11]
   k: '`'
 - p: [19, 18]
   k: ''''

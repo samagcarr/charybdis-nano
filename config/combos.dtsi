@@ -5,49 +5,49 @@
     combos {
         compatible = "zmk,combos";
 
-        //INFO: Mouse clicks - left hand
-        combo_mouse_left_click_l {
-            timeout-ms = <COMBO_TERM>;
-            require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
-            bindings = <&mkp LCLK>;
-            key-positions = <11 12>;
-        };
-
-        combo_mouse_right_click_l {
-            timeout-ms = <COMBO_TERM>;
-            require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
-            bindings = <&mkp RCLK>;
-            key-positions = <12 13>;
-        };
-
-        combo_mouse_middle_click_l {
-            timeout-ms = <COMBO_TERM>;
-            require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
-            bindings = <&mkp MCLK>;
-            key-positions = <11 12 13>;
-        };
-
-        //INFO: Mouse clicks - right hand
-        combo_mouse_left_click_r {
-            timeout-ms = <COMBO_TERM>;
-            require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
-            bindings = <&mkp LCLK>;
-            key-positions = <16 17>;
-        };
-
-        combo_mouse_right_click_r {
-            timeout-ms = <COMBO_TERM>;
-            require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
-            bindings = <&mkp RCLK>;
-            key-positions = <17 18>;
-        };
-
-        combo_mouse_middle_click_r {
-            timeout-ms = <COMBO_TERM>;
-            require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
-            bindings = <&mkp MCLK>;
-            key-positions = <16 17 18>;
-        };
+        /* //INFO: Mouse clicks - left hand */
+        /* combo_mouse_left_click_l { */
+        /*     timeout-ms = <COMBO_TERM>; */
+        /*     require-prior-idle-ms = <COMBO_PRIOR_IDLE>; */
+        /*     bindings = <&mkp LCLK>; */
+        /*     key-positions = <11 12>; */
+        /* }; */
+        /*  */
+        /* combo_mouse_right_click_l { */
+        /*     timeout-ms = <COMBO_TERM>; */
+        /*     require-prior-idle-ms = <COMBO_PRIOR_IDLE>; */
+        /*     bindings = <&mkp RCLK>; */
+        /*     key-positions = <12 13>; */
+        /* }; */
+        /*  */
+        /* combo_mouse_middle_click_l { */
+        /*     timeout-ms = <COMBO_TERM>; */
+        /*     require-prior-idle-ms = <COMBO_PRIOR_IDLE>; */
+        /*     bindings = <&mkp MCLK>; */
+        /*     key-positions = <11 12 13>; */
+        /* }; */
+        /*  */
+        /* //INFO: Mouse clicks - right hand */
+        /* combo_mouse_left_click_r { */
+        /*     timeout-ms = <COMBO_TERM>; */
+        /*     require-prior-idle-ms = <COMBO_PRIOR_IDLE>; */
+        /*     bindings = <&mkp LCLK>; */
+        /*     key-positions = <16 17>; */
+        /* }; */
+        /*  */
+        /* combo_mouse_right_click_r { */
+        /*     timeout-ms = <COMBO_TERM>; */
+        /*     require-prior-idle-ms = <COMBO_PRIOR_IDLE>; */
+        /*     bindings = <&mkp RCLK>; */
+        /*     key-positions = <17 18>; */
+        /* }; */
+        /*  */
+        /* combo_mouse_middle_click_r { */
+        /*     timeout-ms = <COMBO_TERM>; */
+        /*     require-prior-idle-ms = <COMBO_PRIOR_IDLE>; */
+        /*     bindings = <&mkp MCLK>; */
+        /*     key-positions = <16 17 18>; */
+        /* }; */
 
         //INFO: Layer activation
         /* combo_layer_scroll_l { */
@@ -150,25 +150,25 @@
             key-positions = <0 1 2>;
         };
 
-        combo_esc_r {
-            timeout-ms = <COMBO_TERM>;
-            require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
-            bindings = <&kp ESCAPE>;
-            key-positions = <26 27>;
-        };
+        /* combo_esc_r { */
+        /*     timeout-ms = <COMBO_TERM>; */
+        /*     require-prior-idle-ms = <COMBO_PRIOR_IDLE>; */
+        /*     bindings = <&kp ESCAPE>; */
+        /*     key-positions = <26 27>; */
+        /* }; */
 
-        combo_tab {
-            timeout-ms = <COMBO_TERM>;
-            require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
-            bindings = <&kp TAB>;
-            key-positions = <27 28>;
-        };
+        /* combo_tab { */
+        /*     timeout-ms = <COMBO_TERM>; */
+        /*     require-prior-idle-ms = <COMBO_PRIOR_IDLE>; */
+        /*     bindings = <&kp TAB>; */
+        /*     key-positions = <27 28>; */
+        /* }; */
 
         combo_grave {
             timeout-ms = <COMBO_TERM>;
             require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
             bindings = <&kp GRAVE>;
-            key-positions = <28 29>;
+            key-positions = <1 11>;
         };
 
         /* //INFO: Edit commands */
