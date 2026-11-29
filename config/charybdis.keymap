@@ -47,6 +47,15 @@
     };
   };
 
+
+  conditional_layers {
+    compatible = "zmk,conditional-layers";
+		/* Slow scrolling */
+    SlowScroll {
+      if-layers = <SLOW SCROLL>;
+      then-layer = <SLSC>;
+    };
+
   keymap {
     compatible = "zmk,keymap";
 
@@ -114,7 +123,17 @@
                                              __        __         __            __        __
             >;
             sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
-        };
+      };
+      SLSC {
+        display-name = "SLSC";
+        bindings = <
+        __        __        __        __         __            __        __         __        __        __
+        __        __        __        __         __            __        __         __        __        __
+        __        __        __        __         __            __        __         __        __        __
+        __        __         __            __        __
+        >;
+        sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
+      };
 
         AUTO {
             display-name = "AUTO";
