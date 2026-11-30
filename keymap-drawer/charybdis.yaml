@@ -37,36 +37,36 @@ layers:
   - {t: ENTER, h: Numerals and brackets}
   - {t: LEFT SHIFT, h: 'F-keys, bluetooth, arrow keys, media'}
   Numerals and brackets:
-  - '!'
-  - '@'
-  - '#'
-  - $
-  - '%'
-  - ^
-  - '&'
-  - '*'
-  - (
-  - )
-  - '1'
-  - '2'
-  - '3'
-  - '4'
-  - '5'
-  - '-'
-  - '='
-  - '`'
-  - '['
-  - ']'
-  - '6'
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: DEL, h: Ctl+DEL}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   - '7'
   - '8'
   - '9'
-  - '0'
+  - KP PLUS
+  - {t: ▽, type: trans}
+  - TAB
+  - SPACE
+  - ENTER
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - '4'
+  - '5'
+  - '6'
+  - KP MINUS
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: BACKSPACE, h: Ctl+BACKSPACE}
+  - {t: ▽, type: trans}
   - _
-  - +
-  - '~'
-  - '|'
-  - \
+  - '1'
+  - '2'
+  - '3'
+  - KP MULTIPLY
   - {t: ▽, type: trans}
   - {type: held}
   - {t: ▽, type: trans}
