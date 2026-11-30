@@ -70,8 +70,8 @@ layers:
   - {t: ▽, type: trans}
   - {type: held}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - '0'
+  - KP DOT
   F-keys, bluetooth, arrow keys, media:
   - F1
   - F2
@@ -303,8 +303,6 @@ combos:
   k: '}'
 - p: [15, 16]
   k: '&caps_word'
-- p: [0, 1, 2]
-  k: ESCAPE
 - p: [1, 11]
   k: '`'
 - p: [19, 18]
