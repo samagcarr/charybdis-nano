@@ -143,12 +143,12 @@
             key-positions = <15 16>;
         };
 
-        combo_esc_l {
-            timeout-ms = <COMBO_TERM>;
-            require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
-            bindings = <&kp ESCAPE>;
-            key-positions = <0 1 2>;
-        };
+        /* combo_esc_l { */
+        /*     timeout-ms = <COMBO_TERM>; */
+        /*     require-prior-idle-ms = <COMBO_PRIOR_IDLE>; */
+        /*     bindings = <&kp ESCAPE>; */
+        /*     key-positions = <0 1 2>; */
+        /* }; */
 
         /* combo_esc_r { */
         /*     timeout-ms = <COMBO_TERM>; */
@@ -164,12 +164,12 @@
         /*     key-positions = <27 28>; */
         /* }; */
 
-        combo_grave {
-            timeout-ms = <COMBO_TERM>;
-            require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
-            bindings = <&kp GRAVE>;
-            key-positions = <1 11>;
-        };
+    combo_grave {
+      timeout-ms = <COMBO_TERM>;
+      require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
+      bindings = <&kp GRAVE>;
+      key-positions = <1 11>;
+    };
 
         /* //INFO: Edit commands */
         /* combo_undo { */
