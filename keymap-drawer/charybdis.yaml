@@ -92,6 +92,7 @@ layers:
   - DOWN
   - UP
   - RIGHT
+  - F11
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -101,8 +102,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - F12
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -271,7 +271,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - OUT TOG
-  - {t: ▽, type: trans}
+  - '&studio_unlock'
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -317,8 +317,3 @@ combos:
   k: +
 - p: [8, 18]
   k: '='
-- p: [0, 5]
-  k: '&studio_unlock'
-- p: [4, 5]
-  k: BT CLR
-  l: [Numerals and symbols not on main keyboard.]
