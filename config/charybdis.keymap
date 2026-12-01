@@ -125,6 +125,7 @@
       >;
       sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
     };
+
     SLSC {
       display-name = "Slow scrolling with trackball";
       bindings = <
@@ -139,8 +140,8 @@
     SYS {
       display-name = "Still not sure; will put system bindings here.";
       bindings = <
-      __        __            __           __           __            __        __  __            __        __
-      __        &bt BT_CLEAR  &bt BT_PREV  &bt BT_NEXT  __            __        __  &out OUT_TOG  &studio_unlock        __
+      __        __            __           __           __            __        __  __  __        __
+      __        &bt BT_CLR  &bt BT_PREV  &bt BT_NEXT  __            __        __  &out OUT_TOG  &studio_unlock        __
       __        __            __           __           __            __        __  &bootloader   __        __
       __        __         __                                         __        __
       >;
