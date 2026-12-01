@@ -86,8 +86,8 @@
       display-name = "F-keys, arrow keys";
       bindings = <
       &kp F1        &kp F2        &kp F3        &kp F4         &kp F5            &kp F6        &kp F7         &kp F8        &kp F9        &kp F10
-      __        __    __    __     __          &kp LEFT      &kp DOWN       &kp UP        &kp RIGHT     __
-      __  __  __  __   __      __  __   __  __        __
+      __        __    __    __     __          &kp LEFT      &kp DOWN       &kp UP        &kp RIGHT     &kp F11
+      __  __  __  __   __      __  __   __  __        &kp F12
       __      __   __      __        __
       >;
       sensor-bindings = <&scroll_encoder>;
@@ -140,7 +140,7 @@
       display-name = "Still not sure; will put system bindings here.";
       bindings = <
       __        __            __           __           __            __        __  __            __        __
-      __        &bt BT_CLEAR  &bt BT_PREV  &bt BT_NEXT  __            __        __  &out OUT_TOG  __        __
+      __        &bt BT_CLEAR  &bt BT_PREV  &bt BT_NEXT  __            __        __  &out OUT_TOG  &studio_unlock        __
       __        __            __           __           __            __        __  &bootloader   __        __
       __        __         __                                         __        __
       >;
