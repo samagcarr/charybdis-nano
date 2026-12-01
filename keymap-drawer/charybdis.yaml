@@ -32,36 +32,36 @@ layers:
   - {t: ., h: '&mkp MB5'}
   - {t: /, h: Mouse buttons}
   - TAB
-  - {t: SPACE, h: Numerals and brackets}
+  - {t: SPACE, h: Numerals and symbols not on main keyboard.}
   - {t: BACKSPACE, h: Ctl+BACKSPACE, s: DELETE}
-  - {t: ENTER, h: Numerals and brackets}
-  - {t: LEFT SHIFT, h: 'F-keys, bluetooth, arrow keys, media'}
-  Numerals and brackets:
+  - {t: ENTER, h: Numerals and symbols not on main keyboard.}
+  - {t: LEFT SHIFT, h: 'F-keys, arrow keys'}
+  Numerals and symbols not on main keyboard.:
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - {t: <, s: '>'}
+  - {t: (, s: )}
   - {t: DEL, h: Ctl+DEL}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - '`'
+  - '|'
   - '7'
   - '8'
   - '9'
-  - KP PLUS
+  - '-'
   - {t: ▽, type: trans}
   - TAB
   - SPACE
   - ENTER
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - ''''
+  - /
   - '4'
   - '5'
   - '6'
-  - KP MINUS
+  - +
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - {t: '{', s: '}'}
+  - {t: '[', s: ']'}
   - {t: BACKSPACE, h: Ctl+BACKSPACE}
-  - {t: ▽, type: trans}
+  - '~'
   - _
   - '1'
   - '2'
@@ -72,7 +72,7 @@ layers:
   - {t: ▽, type: trans}
   - '0'
   - KP DOT
-  F-keys, bluetooth, arrow keys, media:
+  F-keys, arrow keys:
   - F1
   - F2
   - F3
@@ -82,30 +82,30 @@ layers:
   - F7
   - F8
   - F9
-  - BT CLR
+  - F10
   - {t: ▽, type: trans}
-  - MUTE
-  - PREV
-  - NEXT
-  - PP
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   - LEFT
   - DOWN
   - UP
   - RIGHT
   - {t: ▽, type: trans}
-  - {t: BT, h: '0'}
-  - {t: BT, h: '1'}
-  - {t: BT, h: '2'}
-  - {t: BT, h: '3'}
-  - {t: BT, h: '4'}
-  - OUT TOG
-  - VOL DN
-  - VOL UP
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - PP
-  - OUT BLE
-  - OUT USB
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {type: held}
   Mouse buttons:
@@ -252,7 +252,25 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  Still not sure:
+  Still not sure; will put system bindings here.:
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {type: held}
+  - {type: held}
+  - {type: held}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - BT CLEAR
+  - BT PREV
+  - BT NEXT
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - OUT TOG
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -262,25 +280,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - '&bootloader'
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -289,6 +289,8 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
 combos:
+- p: [6, 7, 8]
+  k: Still not sure; will put system bindings here.
 - p: [2, 3]
   k: (
 - p: [6, 7]
@@ -319,4 +321,4 @@ combos:
   k: '&studio_unlock'
 - p: [4, 5]
   k: BT CLR
-  l: [Numerals and brackets]
+  l: [Numerals and symbols not on main keyboard.]
