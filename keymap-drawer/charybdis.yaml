@@ -264,7 +264,7 @@ layers:
   - {type: held}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - BT CLEAR
+  - BT CLR
   - BT PREV
   - BT NEXT
   - {t: ▽, type: trans}
