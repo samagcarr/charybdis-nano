@@ -91,5 +91,38 @@
       quick-tap-ms = <100>;
       flavor = "tap-preferred";
     };
+
+    /* Parens, brackets, etc. as mod-morph pairs; shift to close.*/
+    bracketmm: bracketmm {
+      compatible = "zmk,behavior-mod-morph";
+      bindings = <&kp LEFT_BRACKET>, <&kp RIGHT_BRACKET>;
+
+      #binding-cells = <0>;
+      mods = <(MOD_RSFT|MOD_LSFT)>;
+    };
+
+    parenmm: parenmm {
+      compatible = "zmk,behavior-mod-morph";
+      bindings = <&kp LEFT_PARENTHESIS>, <&kp RIGHT_PARENTHESIS>;
+
+      #binding-cells = <0>;
+      mods = <(MOD_LSFT|MOD_RSFT)>;
+    };
+
+    bracemm: bracemm {
+      compatible = "zmk,behavior-mod-morph";
+      bindings = <&kp LEFT_BRACE>, <&kp RIGHT_BRACE>;
+
+      #binding-cells = <0>;
+      mods = <(MOD_LSFT|MOD_RSFT)>;
+    };
+
+    ltgtmm: ltgtmm {
+      compatible = "zmk,behavior-mod-morph";
+      bindings = <&kp LESS_THAN>, <&kp GREATER_THAN>;
+
+      #binding-cells = <0>;
+      mods = <(MOD_LSFT|MOD_RSFT)>;
+    };
   };
 };
