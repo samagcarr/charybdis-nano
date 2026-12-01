@@ -78,12 +78,12 @@
         /*     key-positions = <27 28 29>; */
         /* }; */
 
-        /* combo_layer_auto { */
-        /*     timeout-ms = <COMBO_TERM>; */
-        /*     require-prior-idle-ms = <COMBO_PRIOR_IDLE>; */
-        /*     bindings = <&mo 5>; */
-        /*     key-positions = <3 4>; */
-        /* }; */
+        combo_layer_sys {
+            timeout-ms = <COMBO_TERM>;
+            require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
+            bindings = <&mo SYS>;
+            key-positions = <6 7 8>;
+        };
 
         /* combo_layer_dan { */
         /*     timeout-ms = <COMBO_TERM>; */
