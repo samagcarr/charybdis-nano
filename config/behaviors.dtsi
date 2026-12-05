@@ -199,5 +199,15 @@
       #binding-cells = <0>;
       bindings = <&kp LC(V)>, <&kp LG(V)>;
     };
+
+    /* Existing caps word behaviour on tap + Real caps lock on Shift-tap. Can be
+			 combined into a further mod-tap for layers.  */
+    shiftcaps: shiftcaps {
+      compatible = "zmk,behavior-mod-morph";
+      bindings = <&caps_word>, <&kp CAPSLOCK>;
+
+      #binding-cells = <0>;
+      mods = <(MOD_LSFT|MOD_RSFT)>;
+    };
   };
 };
