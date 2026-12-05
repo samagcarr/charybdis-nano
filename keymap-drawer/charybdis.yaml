@@ -70,8 +70,8 @@ layers:
   - {t: ▽, type: trans}
   - {type: held}
   - {t: ▽, type: trans}
-  - '0'
   - KP DOT
+  - '0'
   F-keys, arrow keys:
   - F1
   - F2
@@ -265,8 +265,8 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - BT CLR
-  - BT PREV
-  - BT NEXT
+  - BT PRV
+  - BT NXT
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
