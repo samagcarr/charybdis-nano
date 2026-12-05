@@ -25,7 +25,7 @@
     device = <&trackball_split>;
 
     input-processors = <&zip_xy_scaler 4 5>
-    , <&zip_temp_layer MOUSE 500>;
+                     , <&zip_temp_layer MOUSE 500>;
 
     slow {
       layers = <SLOW SLSC>;
@@ -44,7 +44,8 @@
     status = "disabled";
     device = <&trackball_left_split>;
 
-    input-processors = <&zip_xy_scaler 4 5>;
+    input-processors = <&zip_xy_scaler 4 5>
+                     , <&zip_temp_layer MOUSE 500>;
 
     slow {
       layers = <SLOW SLSC>;
