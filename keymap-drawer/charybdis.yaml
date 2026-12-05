@@ -70,8 +70,8 @@ layers:
   - {t: ▽, type: trans}
   - {type: held}
   - {t: ▽, type: trans}
-  - '0'
   - KP DOT
+  - '0'
   F-keys, arrow keys:
   - F1
   - F2
