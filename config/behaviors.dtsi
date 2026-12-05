@@ -167,5 +167,37 @@
 			#binding-cells = <0>;
 			bindings = <&lt FUNC LA(TAB)>, <&swapper>;
 		};
+
+    /* Arrow keys - still a work in progress */
+    lefttd: lefttd {
+      compatible = "zmk,behavior-tap-dance";
+      #binding-cells = <0>;
+      bindings = <&kp LEFT_ARROW>, <&mt LC(LS(LEFT_ARROW)) LC(LEFT_ARROW)>;
+    };
+
+    righttd: righttd {
+      compatible = "zmk,behavior-tap-dance";
+      #binding-cells = <0>;
+      bindings = <&mt LC(LS(RIGHT_ARROW)) RIGHT_ARROW>, <&kp LC(RIGHT_ARROW)>;
+    };
+
+    uptd: uptd {
+      compatible = "zmk,behavior-tap-dance";
+      #binding-cells = <0>;
+      bindings = <&mt LC(LS(UP_ARROW)) UP_ARROW>, <&kp LC(UP_ARROW)>;
+    };
+
+    downtd: downtd {
+      compatible = "zmk,behavior-tap-dance";
+      #binding-cells = <0>;
+      bindings = <&mt LC(LS(DOWN_ARROW)) DOWN_ARROW>, <&kp LC(DOWN_ARROW)>;
+    };
+
+		/* For nav layer; paste on single tap, windows paste on 2 taps */
+    pastetd: pastetd {
+      compatible = "zmk,behavior-tap-dance";
+      #binding-cells = <0>;
+      bindings = <&kp LC(V)>, <&kp LG(V)>;
+    };
   };
 };

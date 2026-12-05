@@ -31,7 +31,7 @@ layers:
   - {t: ',', h: '&mkp MB4'}
   - {t: ., h: '&mkp MB5'}
   - {t: /, h: Mouse buttons}
-  - TAB
+  - '&tabtd'
   - {t: SPACE, h: Numerals and symbols not on main keyboard.}
   - {t: BACKSPACE, h: Ctl+BACKSPACE, s: DELETE}
   - {t: ENTER, h: Numerals and symbols not on main keyboard.}
