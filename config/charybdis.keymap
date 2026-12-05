@@ -79,8 +79,8 @@
       // Eventually split symbols out onto a mirrored layout on the left hand.
       display-name = "Numerals and symbols not on main keyboard.";
       bindings = <
-      __  &ltgtmm   &parenmm    &mt LC(DEL) DEL              &kp GRAVE     &kp PIPE      &kp N7         &kp N8        &kp N9        &kp MINUS
-      __  &kp TAB   &kp SPACE   &kp ENTER                    &kp APOS      &kp SLASH     &kp N4         &kp N5        &kp N6        &kp PLUS
+      __  &ltgtmm   &parenmm    &mt LC(DEL) DEL              &kp GRAVE     &kp PIPE      &kp N7         &kp N8        &kp N9        &kp PLUS
+      __  &kp TAB   &kp SPACE   &kp ENTER                    &kp APOS      &kp SLASH     &kp N4         &kp N5        &kp N6        &kp MINUS
       __  &bracemm  &bracketmm  &mt LC(BACKSPACE) BACKSPACE  &kp TILDE     &kp UNDER     &kp N1         &kp N2        &kp N3        &kp KP_MULTIPLY
       __  __  __                                                           &kp KP_DOT        &kp N0
       >;
@@ -90,9 +90,9 @@
     FUNC {
       display-name = "F-keys, arrow keys";
       bindings = <
-      &kp F1        &kp F2        &kp F3        &kp F4         &kp F5            &kp F6        &kp F7         &kp F8        &kp F9        &kp F10
-      __        __    __    __     __          &kp LEFT      &kp DOWN       &kp UP        &kp RIGHT     &kp F11
-      __  __  __  __   __      __  __   __  __        &kp F12
+      &kp F2        &kp F3        &uptd        &kp F4         &kp F5            &kp F6        &kp F7         &kp F8        &kp F9        &kp F10
+      &kp F1  &lefttd    &downtd    &righttd     __          __      __       __        __     &kp F11
+      &kp LC(Z)  &kp LC(X)  &kp LC(C) &pastetd         __  __   __  __        &kp F12
       __      __   __      __        __
       >;
       sensor-bindings = <&scroll_encoder>;
