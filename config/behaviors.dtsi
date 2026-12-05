@@ -36,6 +36,31 @@
       hold-trigger-on-release;
     };
 
+    // Don't use require-prior-idle for shift keys.
+    sh_l: shifthomerow_left {
+      compatible = "zmk,behavior-hold-tap";
+      #binding-cells = <2>;
+      bindings = <&kp>, <&kp>;
+
+      flavor = "balanced";
+      tapping-term-ms = <HM_TAPPING_TERM>;
+      quick-tap-ms = <HM_TAPPING_TERM_FAST>;
+      hold-trigger-key-positions = <KEYS_R KEYS_T>;
+      hold-trigger-on-release;
+    };
+
+    sh_r: shifthomerow {
+      compatible = "zmk,behavior-hold-tap";
+      #binding-cells = <2>;
+      bindings = <&kp>, <&kp>;
+
+      flavor = "balanced";
+      tapping-term-ms = <HM_TAPPING_TERM>;
+      quick-tap-ms = <HM_TAPPING_TERM_FAST>;
+      hold-trigger-key-positions = <KEYS_L KEYS_T>;
+      hold-trigger-on-release;
+    }
+
     scroll_encoder: scroll_encoder {
       compatible = "zmk,behavior-sensor-rotate";
       #sensor-binding-cells = <0>;
