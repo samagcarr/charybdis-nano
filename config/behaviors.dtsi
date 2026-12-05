@@ -149,5 +149,23 @@
       #binding-cells = <0>;
       mods = <(MOD_LSFT|MOD_RSFT)>;
     };
+
+		/* Fancy alt-tab on single key. Might remove timeout to get used to interrupting with a key */
+    swapper: swapper {
+      compatible = "zmk,behavior-tri-state";
+      #binding-cells = <0>;
+      timeout-ms = <1500>; // Fire behavior x ms after release, *or* when a non-ignored key is pressed
+      // Ignore tab combo, ctrl, shift, itself
+      ignored-key-positions = <10 11 12 13 16 30>;
+
+      bindings = <&kt LALT>, <&kp TAB>, <&kt LALT>;
+    };
+
+    /* Run swapper on double-tap of layer key, alt tab on single tap */
+		tabtd: tabtd {
+			compatible = "zmk,behavior-tap-dance";
+			#binding-cells = <0>;
+			bindings = <&lt FUNC LA(TAB)>, <&swapper>;
+		};
   };
 };
