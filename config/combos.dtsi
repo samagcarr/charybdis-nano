@@ -3,7 +3,16 @@
 
 / {
     combos {
-        compatible = "zmk,combos";
+    compatible = "zmk,combos";
+
+    // Put tab on two leftmost home row keys for muscle memory
+    combo_tab {
+      timeout-ms = <COMBO_TERM>;
+      require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
+      bindings = <&kp TAB>;
+      key-positions = <10 11>;
+
+    };
 
         /* //INFO: Mouse clicks - left hand */
         /* combo_mouse_left_click_l { */
