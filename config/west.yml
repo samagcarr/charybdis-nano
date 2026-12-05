@@ -14,7 +14,7 @@ manifest:
     - name: carrefinho
       url-base: https://github.com/carrefinho
 
-    - name: druvinsh
+    - name: dhruvinsh
       url-base: https://github.com/druvinsh
 
   projects:
@@ -40,7 +40,8 @@ manifest:
       revision: feat/new-status-screens
 
     - name: zmk-tri-state
-      remote: druvinsh
+      remote: dhruvinsh
       revision: main
+
   self:
     path: config
