@@ -2,6 +2,7 @@ manifest:
   remotes:
     - name: zmkfirmware
       url-base: https://github.com/zmkfirmware
+
     - name: urob
       url-base: https://github.com/urob
 
@@ -28,6 +29,10 @@ manifest:
       revision: main
 
     - name: zmk-helpers
+      remote: urob
+      revision: main
+
+    - name: zmk-unicode
       remote: urob
       revision: main
 

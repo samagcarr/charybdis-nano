@@ -56,6 +56,7 @@ There are lots of Interesting ZMK config files and layouts out there. These are 
 - [[https://github.com/Lurieh/zmk-config/blob/main/config/apiaster.keymap][zmk-config/config/apiaster.keymap at main · Lurieh/zmk-config · GitHub]]
 - [[https://github.com/Ikcelaks/keyboard_layouts/blob/main/magic_sturdy/magic_sturdy.md][keyboard_layouts/magic_sturdy/magic_sturdy.md at main · Ikcelaks/keyboard_layouts · GitHub]]
 - [[https://dreymar.colemak.org/layers-extend.html][DreymaR's Big Bag of Kbd Tricks - Extend Extra Extreme]] has smart text editing and window management shortcuts
+- [[https://github.com/englmaxi/zmk-config/tree/main][Single-led indicator]]
 * Features
 - Main layer
   - Repeat key: Left thumb cluster; can be held to repeat things that otherwise
