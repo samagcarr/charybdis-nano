@@ -110,7 +110,7 @@
     // For thumb key on num layer
     sdot: shift_dot_comma {
       compatible = "zmk,behavior-mod-morph";
-      bindings = <&kp KP_DOT>, <&kp KP_COMMA>;
+      bindings = <&kp KP_DOT>, <&kp COMMA>;
 
       #binding-cells = <0>;
       mods = <(MOD_LSFT|MOD_RSFT)>;
