@@ -79,7 +79,7 @@
       // Eventually split symbols out onto a mirrored layout on the left hand.
       display-name = "Numerals and symbols not on main keyboard.";
       bindings = <
-      __  &ltgtmm   &parenmm    &mt LC(DEL) DEL              &kp GRAVE     &kp BACKSLASH    &kp N7         &kp N8        &kp N9        &kp PLUS
+      __  &ltgtmm   &parenmm    &mt LC(DEL) DEL              &kp GRAVE     &kp PIPE      &kp N7         &kp N8        &kp N9        &kp PLUS
       __  &kp TAB   &kp SPACE   &kp ENTER                    &kp APOS      &kp SLASH     &kp N4         &kp N5        &kp N6        &kp MINUS
       __  &bracemm  &bracketmm  &mt LC(BACKSPACE) BACKSPACE  &kp TILDE     &kp UNDER     &kp N1         &kp N2        &kp N3        &kp KP_MULTIPLY
       __  __  __                                                           &kp KP_DOT    &kp N0
@@ -90,9 +90,9 @@
     FUNC {
       display-name = "F-keys, arrow keys";
       bindings = <
-      &kp F2        &kp F3        &uptd        &kp F4         &kp F5            &kp F6        &kp F7         &mt LC(PAGE_UP) PAGE_UP   &kp F8        &kp F9
-      &kp F1  &lefttd    &downtd    &righttd     __          __      &mt LC(HOME) HOME       &mt LC(PAGE_DOWN)        &mt LC(END) END    &kp F10
-      &kp LC(Z)  &kp LC(X)  &kp LC(C) &pastetd         __  __   __  __       &kp F12 &kp F11
+      &kp F2        &kp F3        &uptd        &kp F4         &kp F5            &kp F6        &kp F7         &kp F8        &kp F9        &kp F10
+      &kp F1  &lefttd    &downtd    &righttd     __          __      __       __        __     &kp F11
+      &kp LC(Z)  &kp LC(X)  &kp LC(C) &pastetd         __  __   __  __       __ &kp F12
       __      __   __      __        __
       >;
       sensor-bindings = <&scroll_encoder>;
@@ -145,9 +145,9 @@
     SYS {
       display-name = "Still not sure; will put system bindings here.";
       bindings = <
-      __        &kp PSCRN  &kp SLCK    &kp PAUSE_BREAK  &kp KP_NUMLOCK            __        __  __  __        __
-      __        &bt BT_CLR  &bt BT_PRV  &bt BT_NXT       __            __        __  &out OUT_TOG  &studio_unlock        __
-      __        __          __          __               __            __        __  &bootloader   __        __
+      __        &kp PRINTSCREEN            &kp SCROLLLOCK &kp PAUSE_BREAK                      &kp KP_NUMLOCK            __        __  __  __        __
+      __        &bt BT_CLR  &bt BT_PRV  &bt BT_NXT  __            __        __  &out OUT_TOG  &studio_unlock        __
+      __        __            __           __           __            __        __  &bootloader   __        __
       __        __         __                                         __        __
       >;
       sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
