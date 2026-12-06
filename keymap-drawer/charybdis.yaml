@@ -289,33 +289,33 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   Top:
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - '&uc UC_LOGICAL_AND'
+  - '&uc UC_LOGICAL_OR'
+  - '&uc UC_INTERSECTION'
+  - '&uc UC_UNION'
+  - '&uc UC_SUBSET_OF'
+  - '&uc UC_SUPERSET_OF'
+  - '&uc UC_FOR_ALL'
+  - '&uc UC_INFINITY'
+  - '&uc UC_THERE_EXISTS'
+  - '&uc UC_PARTIAL_DIFFERENTIAL'
+  - '&uc UC_UP_TACK'
+  - '&uc UC_DOWN_TACK'
+  - '&uc UC_RIGHT_TACK'
+  - '&uc UC_LEFT_TACK'
   - '&uc UC_UPWARDS_ARROW'
+  - '&uc UC_DOWNWARDS_ARROW'
+  - '&uc UC_LEFTWARDS_ARROW'
+  - '&uc UC_RIGHTWARDS_ARROW'
+  - '&uc UC_LEFT_RIGHT_ARROW'
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - '&uc UC_BOX_DRAWINGS_LIGHT_UP_AND_RIGHT'
+  - '&uc UC_BOX_DRAWINGS_LIGHT_DOWN_AND_RIGHT'
+  - '&uc UC_NOT_EQUAL_TO'
+  - '&uc UC_APPROXIMATELY_EQUAL_TO'
+  - '&uc UC_IDENTICAL_TO'
+  - '&uc UC_LESS_THAN_OR_EQUAL_TO'
+  - '&uc UC_GREATER_THAN_OR_EQUAL_TO'
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
