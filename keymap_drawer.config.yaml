@@ -121,8 +121,8 @@ parse_config:
   # Should add additional styling to disambiguatenn
   # mark_alternative_layer_activators: true
   zmk_combos: {}
-  raw_binding_map: {
-    "&bootloader": "Bootloader",
-    "&caps_word": "Caps Word",
+  sticky_label: $$mdi:gesture-tap-hold$$
+  raw_binding_map:
+    "&bootloader": "Bootloader"
+    "&caps_word": $$mdi:alpha-w-box$$
     "&click_paste": "Click Paste"
-  }
