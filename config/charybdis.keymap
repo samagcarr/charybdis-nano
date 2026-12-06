@@ -3,9 +3,10 @@
 #include <dt-bindings/zmk/bt.h>
 #include <dt-bindings/zmk/keys.h>
 // Unicode behaviours
-#include <behaviors/unicode.dtsi>
-// Named codepoints
+#include <behaviors/unicode.dtsi> // &uc
 #include <zmk-unicode/keys-extra.h>  // All glyphs except CJK
+
+#include <behaviors/bat_print.dtsi> // &bat_print
 
 #define ZMK_POINTING_DEFAULT_SCRL_VAL 150
 #include <dt-bindings/zmk/pointing.h>
@@ -154,8 +155,8 @@
     SYS {
       display-name = "System";
       bindings = <
-      __        &kp PRINTSCREEN            &kp SCROLLLOCK &kp PAUSE_BREAK                      &kp KP_NUMLOCK            __        __  __  __        __
-      __        &bt BT_CLR  &bt BT_PRV  &bt BT_NXT  __            __        __  &out OUT_TOG  &studio_unlock        __
+      &bat_print  &kp PRINTSCREEN  &kp SCROLLLOCK  &kp PAUSE_BREAK  &kp KP_NUMLOCK            __        __  __            __              __
+      __          &bt BT_CLR       &bt BT_PRV      &bt BT_NXT       __                        __        __  &out OUT_TOG  &studio_unlockd  __
       __        __            __           __           __            __        __  &bootloader   __        __
       __        __         __                                         __        __
       >;
