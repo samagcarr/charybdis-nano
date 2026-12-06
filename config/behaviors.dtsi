@@ -106,6 +106,16 @@
       #binding-cells = <0>;
       mods = <(MOD_LSFT|MOD_RSFT)>;
     };
+
+    // For thumb key on num layer
+    sdot: shift_dot_comma {
+      compatible = "zmk,behavior-mod-morph";
+      bindings = <&kp KP_DOT>, <&kp KP_COMMA>;
+
+      #binding-cells = <0>;
+      mods = <(MOD_LSFT|MOD_RSFT)>;
+    };
+
     /* Sticky shift + Layer on hold */
     stickytap: stickytap {
       compatible = "zmk,behavior-hold-tap";
