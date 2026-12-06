@@ -7,8 +7,9 @@ draw_config:
   key_rx: 6.0
   key_ry: 6.0
   n_columns: 1
-  dark_mode: false
+  dark_mode: auto
   separate_combo_diagrams: false
+  append_colon_to_layer_header: false
   # svg_extra_style: |
   #   /* Gruvbox Dark Theme for Corne keymap - Portrait orientation */
   #
