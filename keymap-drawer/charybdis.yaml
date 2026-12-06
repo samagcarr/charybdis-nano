@@ -42,7 +42,7 @@ layers:
   - {t: (, s: )}
   - {t: DEL, h: Ctl+DEL}
   - '`'
-  - '|'
+  - \
   - '7'
   - '8'
   - '9'
@@ -70,7 +70,7 @@ layers:
   - {t: ▽, type: trans}
   - {type: held}
   - {t: ▽, type: trans}
-  - KP DOT
+  - {t: KP DOT, s: KP COMMA}
   - '0'
   F-keys, arrow keys:
   - F2
