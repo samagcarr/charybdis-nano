@@ -28,8 +28,8 @@ layers:
   - B
   - N
   - M
-  - {t: ',', h: '&mkp MB4'}
-  - {t: ., h: '&mkp MB5'}
+  - {t: ',', h: Click}
+  - {t: ., h: Click}
   - {t: /, h: Mouse}
   - '&tabtd'
   - {t: SPACE, h: Numbers}
@@ -125,9 +125,9 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - '&click_paste'
-  - '&mkp LCLK'
-  - '&mkp RCLK'
-  - '&mkp MCLK'
+  - Click
+  - Click
+  - Click
   - {t: ▽, type: trans}
   - {type: held}
   - {t: ▽, type: trans}
@@ -139,9 +139,9 @@ layers:
   - Scroll
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - '&mkp MCLK'
-  - '&mkp RCLK'
-  - '&mkp LCLK'
+  - Click
+  - Click
+  - Click
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   Scroll:
@@ -294,7 +294,7 @@ combos:
 - p: [6, 7, 8]
   k: System
 - p: [15, 16]
-  k: {t: '&caps_word', s: CAPSLOCK}
+  k: {t: Caps Word, s: CAPSLOCK}
 - p: [1, 11]
   k: '`'
 - p: [19, 18]

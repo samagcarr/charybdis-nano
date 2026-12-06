@@ -260,12 +260,12 @@ path.combo { stroke: #7f7f7f; }
 <g transform="translate(938, 188)" class="key keypos-27">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key"/>
 <text x="0" y="0" class="key tap">,</text>
-<text x="0" y="34" class="key hold"><tspan style="font-size: 88%">&amp;mkp MB4</tspan></text>
+<text x="0" y="34" class="key hold">Click</text>
 </g>
 <g transform="translate(1012, 210)" class="key keypos-28">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key"/>
 <text x="0" y="0" class="key tap">.</text>
-<text x="0" y="34" class="key hold"><tspan style="font-size: 88%">&amp;mkp MB5</tspan></text>
+<text x="0" y="34" class="key hold">Click</text>
 </g>
 <g transform="translate(1088, 255)" class="key keypos-29">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key"/>
@@ -316,7 +316,9 @@ path.combo { stroke: #7f7f7f; }
 </a></g>
 <g class="combo combopos-2">
 <rect rx="6" ry="6" x="811" y="114" width="28" height="26" class="combo"/>
-<text x="825" y="128" class="combo tap"><tspan style="font-size: 70%">&amp;caps_word</tspan></text>
+<text x="825" y="128" class="combo tap">
+<tspan x="825" dy="-0.6em">Caps</tspan><tspan x="825" dy="1.2em">Word</tspan>
+</text>
 <text x="825" y="116" class="combo shifted"><tspan style="font-size: 88%">CAPSLOCK</tspan></text>
 </g>
 <g class="combo combopos-3">
@@ -503,7 +505,9 @@ path.combo { stroke: #7f7f7f; }
 </a></g>
 <g class="combo combopos-2">
 <rect rx="6" ry="6" x="811" y="114" width="28" height="26" class="combo"/>
-<text x="825" y="128" class="combo tap"><tspan style="font-size: 70%">&amp;caps_word</tspan></text>
+<text x="825" y="128" class="combo tap">
+<tspan x="825" dy="-0.6em">Caps</tspan><tspan x="825" dy="1.2em">Word</tspan>
+</text>
 <text x="825" y="116" class="combo shifted"><tspan style="font-size: 88%">CAPSLOCK</tspan></text>
 </g>
 <g class="combo combopos-3">
@@ -683,7 +687,9 @@ path.combo { stroke: #7f7f7f; }
 </a></g>
 <g class="combo combopos-2">
 <rect rx="6" ry="6" x="811" y="114" width="28" height="26" class="combo"/>
-<text x="825" y="128" class="combo tap"><tspan style="font-size: 70%">&amp;caps_word</tspan></text>
+<text x="825" y="128" class="combo tap">
+<tspan x="825" dy="-0.6em">Caps</tspan><tspan x="825" dy="1.2em">Word</tspan>
+</text>
 <text x="825" y="116" class="combo shifted"><tspan style="font-size: 88%">CAPSLOCK</tspan></text>
 </g>
 <g class="combo combopos-3">
@@ -769,21 +775,15 @@ path.combo { stroke: #7f7f7f; }
 </g>
 <g transform="translate(862, 128)" class="key keypos-16">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key"/>
-<text x="0" y="0" class="key tap">
-<tspan x="0" dy="-0.6em">&amp;mkp</tspan><tspan x="0" dy="1.2em">LCLK</tspan>
-</text>
+<text x="0" y="0" class="key tap">Click</text>
 </g>
 <g transform="translate(938, 112)" class="key keypos-17">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key"/>
-<text x="0" y="0" class="key tap">
-<tspan x="0" dy="-0.6em">&amp;mkp</tspan><tspan x="0" dy="1.2em">RCLK</tspan>
-</text>
+<text x="0" y="0" class="key tap">Click</text>
 </g>
 <g transform="translate(1012, 135)" class="key keypos-18">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key"/>
-<text x="0" y="0" class="key tap">
-<tspan x="0" dy="-0.6em">&amp;mkp</tspan><tspan x="0" dy="1.2em">MCLK</tspan>
-</text>
+<text x="0" y="0" class="key tap">Click</text>
 </g>
 <g transform="translate(1088, 180)" class="key trans keypos-19">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key trans"/>
@@ -838,21 +838,15 @@ path.combo { stroke: #7f7f7f; }
 </g>
 <g transform="translate(338, 285)" class="key keypos-30">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key"/>
-<text x="0" y="0" class="key tap">
-<tspan x="0" dy="-0.6em">&amp;mkp</tspan><tspan x="0" dy="1.2em">MCLK</tspan>
-</text>
+<text x="0" y="0" class="key tap">Click</text>
 </g>
 <g transform="translate(417, 292) rotate(10.0)" class="key keypos-31">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key"/>
-<text x="0" y="0" class="key tap">
-<tspan x="0" dy="-0.6em">&amp;mkp</tspan><tspan x="0" dy="1.2em">RCLK</tspan>
-</text>
+<text x="0" y="0" class="key tap">Click</text>
 </g>
 <g transform="translate(494, 313) rotate(20.0)" class="key keypos-32">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key"/>
-<text x="0" y="0" class="key tap">
-<tspan x="0" dy="-0.6em">&amp;mkp</tspan><tspan x="0" dy="1.2em">LCLK</tspan>
-</text>
+<text x="0" y="0" class="key tap">Click</text>
 </g>
 <g transform="translate(631, 313) rotate(-20.0)" class="key trans keypos-33">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key trans"/>
@@ -875,7 +869,9 @@ path.combo { stroke: #7f7f7f; }
 </a></g>
 <g class="combo combopos-2">
 <rect rx="6" ry="6" x="811" y="114" width="28" height="26" class="combo"/>
-<text x="825" y="128" class="combo tap"><tspan style="font-size: 70%">&amp;caps_word</tspan></text>
+<text x="825" y="128" class="combo tap">
+<tspan x="825" dy="-0.6em">Caps</tspan><tspan x="825" dy="1.2em">Word</tspan>
+</text>
 <text x="825" y="116" class="combo shifted"><tspan style="font-size: 88%">CAPSLOCK</tspan></text>
 </g>
 <g class="combo combopos-3">
@@ -1046,7 +1042,9 @@ path.combo { stroke: #7f7f7f; }
 </a></g>
 <g class="combo combopos-2">
 <rect rx="6" ry="6" x="811" y="114" width="28" height="26" class="combo"/>
-<text x="825" y="128" class="combo tap"><tspan style="font-size: 70%">&amp;caps_word</tspan></text>
+<text x="825" y="128" class="combo tap">
+<tspan x="825" dy="-0.6em">Caps</tspan><tspan x="825" dy="1.2em">Word</tspan>
+</text>
 <text x="825" y="116" class="combo shifted"><tspan style="font-size: 88%">CAPSLOCK</tspan></text>
 </g>
 <g class="combo combopos-3">
@@ -1217,7 +1215,9 @@ path.combo { stroke: #7f7f7f; }
 </a></g>
 <g class="combo combopos-2">
 <rect rx="6" ry="6" x="811" y="114" width="28" height="26" class="combo"/>
-<text x="825" y="128" class="combo tap"><tspan style="font-size: 70%">&amp;caps_word</tspan></text>
+<text x="825" y="128" class="combo tap">
+<tspan x="825" dy="-0.6em">Caps</tspan><tspan x="825" dy="1.2em">Word</tspan>
+</text>
 <text x="825" y="116" class="combo shifted"><tspan style="font-size: 88%">CAPSLOCK</tspan></text>
 </g>
 <g class="combo combopos-3">
@@ -1387,7 +1387,9 @@ path.combo { stroke: #7f7f7f; }
 </a></g>
 <g class="combo combopos-2">
 <rect rx="6" ry="6" x="811" y="114" width="28" height="26" class="combo"/>
-<text x="825" y="128" class="combo tap"><tspan style="font-size: 70%">&amp;caps_word</tspan></text>
+<text x="825" y="128" class="combo tap">
+<tspan x="825" dy="-0.6em">Caps</tspan><tspan x="825" dy="1.2em">Word</tspan>
+</text>
 <text x="825" y="116" class="combo shifted"><tspan style="font-size: 88%">CAPSLOCK</tspan></text>
 </g>
 <g class="combo combopos-3">
@@ -1569,7 +1571,9 @@ path.combo { stroke: #7f7f7f; }
 </a></g>
 <g class="combo combopos-2">
 <rect rx="6" ry="6" x="811" y="114" width="28" height="26" class="combo"/>
-<text x="825" y="128" class="combo tap"><tspan style="font-size: 70%">&amp;caps_word</tspan></text>
+<text x="825" y="128" class="combo tap">
+<tspan x="825" dy="-0.6em">Caps</tspan><tspan x="825" dy="1.2em">Word</tspan>
+</text>
 <text x="825" y="116" class="combo shifted"><tspan style="font-size: 88%">CAPSLOCK</tspan></text>
 </g>
 <g class="combo combopos-3">
