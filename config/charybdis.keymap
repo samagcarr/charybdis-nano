@@ -90,9 +90,9 @@
     FUNC {
       display-name = "F-keys, arrow keys";
       bindings = <
-      &kp F2        &kp F3        &uptd        &kp F4         &kp F5            &kp F6        &kp F7         &kp F8        &kp F9        &kp F10
-      &kp F1  &lefttd    &downtd    &righttd     __          __      __       __        __     &kp F11
-      &kp LC(Z)  &kp LC(X)  &kp LC(C) &pastetd         __  __   __  __       __ &kp F12
+      &kp F2        &kp F3        &uptd        &kp F4         &kp F5            &kp F6        &kp F7         &mt LC(PAGE_UP) PAGE_UP        &kp F8        &kp F9
+      &kp F1  &lefttd    &downtd    &righttd     __          __      __       &mt LC(PAGE_DOWN) PAGE_DOWN        __     &kp F10
+      &kp LC(Z)  &kp LC(X)  &kp LC(C) &pastetd         __  __   __  __       &kp F12 &kp F11
       __      __   __      __        __
       >;
       sensor-bindings = <&scroll_encoder>;
