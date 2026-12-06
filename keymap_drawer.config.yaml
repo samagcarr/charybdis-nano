@@ -116,6 +116,7 @@ draw_config:
   #     stroke: none;
   #   }
 
+# Steal from https://github.com/minusfive/knucklehead/blob/main/keymap-drawer/config.yaml
 parse_config:
   preprocess: true
   # Should add additional styling to disambiguatenn

@@ -1,0 +1,339 @@
+# Created 2026-12-06 Sun 10:09
+#+title: Keyboard
+#+author: Sam Carr
+[[./keymap-drawer/charybdis.svg]]
+* TODO [21/32] Keymap ideas
+- Consider combos on both hands for rare keys like escape
+- Investigate tap/hold/tap-then-hold behaviours for thumb keys to allow for better repeat
+- [ ] Set up [[https://github.com/nix-community/nix-environments/blob/master/envs/zmk/shell.nix][ZMK nix environment]], [[https://github.com/nix-community/zephyr-nix][zephyr-nix]] for building ZMK firmware outside of Github
+- [ ] Smart space - switch space to shift/underscore/slash for typing camelCase, etc - exit on double space
+- [ ] hold punctuation to place at end of line
+- [ ] Magic key that is either repeat or ... depending on preceding keys - fill in th, the, ch, etc.
+- [ ] Add shift-top layer with other symbols
+- [ ] Switch to toggleable mods when on navigation layer?
+- [ ] Add layer based on Aydin Controls 5119-1-0-011-00 Industrial Keyboard
+- [ ] Add more repeat key, adaptive key, and tempo key behaviours
+- [ ] Add '00' and '000' keys
+- [ ] Use [[https://github.com/urob/zmk-unicode][zmk-unicode]] for multisystem unicode
+- [ ] No-hold/no special features layer on opposite pinky from caps word
+- [X] play with different modifier locations; not sure which work best with Emacs
+  - Home row mods allow for other things on thumb keys
+- [X] add macros for various common actions - miryoku has a lot of good examples
+- [X] Upgrade ZMK, set up local builds - see nix-zmk, nix-zephyr - seems to struggle
+- [X] Investigate repeat behaviour in general
+- [X] Update home row mods for opposite-hand-specific behaviour
+- [X] add ZMK Studo and keymap-drawer once keymap is solidified, zmk-viewer for stacked view of all layers
+- [X] Homerow combo mods - Could put these on keys *above* homerow, but probably not necessary.
+- [X] Build front and greek layers
+- [X] buy 2x magic arms and magsafe/camera mount adapter
+- [X] buy 2x desktop magsafe stands for use when standing
+- [X] Custom or individual keycaps - see below for symbols/colours
+  - FKeycaps and YuzuKeycaps for custom printing
+- [X] add zmk-helpers
+- [X] add badjeff trackball driver and update to 3 levels of sensitivity
+- [X] add auto-mouse layer
+- [X] decide on switches - want something lighter than Kailh Box brown
+- [X] Move caps lock to shift-caps word, add something different to hold on caps  word.
+- [X] Customize base symbol and numeric layers
+- [X] Add Delete on shift-backspace
+- [X] Add back thumb keys on each layer to allow for repeat/only one layer at a time.
+- [X] Swap keys on thumbs around to match Dreymar config/reduce SFBs (numbered top->bottom, outside->inside):
+  - Tab -> L1 (FRNT)
+  - Space -> L2 (NUM)
+  - Enter -> L3 (SPR)
+  - Backspace -> L4 (Ctrl-Backspace)
+  - -> L5 (TOP)
+  - Repeat -> R1 (Can't have a hold function)
+  - Sticky Shift -> R2 (TOP)
+  - Alt-Tab -> R3 (NAV)
+- [X] Newly-free keys:
+  - Right pinky - completely free -> Some sort of toggle to mirror caps word
+  - Left pinky - hold free
+  - Bottom right, left thumb: Tap free
+  - Top left, left thumb: tap free
+
+There are lots of Interesting ZMK config files and layouts out there. These are definitely not the only configuration files I've grabbed clever things from, these probably have even more ideas to be mined:
+- [[https://github.com/Lurieh/zmk-config/blob/main/config/apiaster.keymap][zmk-config/config/apiaster.keymap at main · Lurieh/zmk-config · GitHub]]
+- [[https://github.com/Ikcelaks/keyboard_layouts/blob/main/magic_sturdy/magic_sturdy.md][keyboard_layouts/magic_sturdy/magic_sturdy.md at main · Ikcelaks/keyboard_layouts · GitHub]]
+- [[https://dreymar.colemak.org/layers-extend.html][DreymaR's Big Bag of Kbd Tricks - Extend Extra Extreme]] has smart text editing and window management shortcuts
+* Features
+- Main layer
+  - Repeat key: Left thumb cluster; can be held to repeat things that otherwise
+    have a behaviour on hold.
+  - Sticky shift: Right thumb cluster. Will remain until next character is sent.
+  - Single alt tab on right thumb tap; alt-tab with timeout on two taps; layer key
+    on hold.
+  - Caps lock replaced with caps word that only ends on certain non-alphnumeric characters
+    - Caps lock is available through shift-Caps Word; opens up hold for layer key
+  - Homerow mods, with immediately-triggering behaviour when the next key is on
+    the opposite hand
+  - Hold-Backspace (on left thumb cluster) to send Ctrl-Backspace and remove
+    entire word.
+    - Shift-backspace sends delete/ctrl-delete
+  - Mouse-key-based forward and backward are mapped to holding =.= and =,=, respectively
+  - Press and hold numerals for F1-F10; F11 is =-= and F12 is =`= when on any other layer
+- System layer: Hold =-=; for keyboard settings.
+- Misc layer: Media, brightness, and volume settings; screen lock.
+- Navigation layer: Movement keys, text selection
+- Win layer - windows management keys
+- Numpad layer: Should be accessible using left hand - creates numpad layer on
+  right hand and adds delete and backspace to fingers on left hand.
+- Symbols layer: Puts number symbols on left hand (R1-R2), parens on R3, and
+  other symbols
+- Front layer:
+  Replicates Lisp keyboards (Space Cadet); Greek and other useful
+  math symbols. Should be marked on the front of the key.
+- Top layer:
+  Replicates Lisp keyboards (Space Cadet); Logic and APL symbols.
+  Should be marked above alphas
+- Mouse layers
+  - Automouse layer, also accessible through =z= and =/=
+  - Scroll layer on =x= and =.=
+  - Slow layer on =c= and =,=
+  - Slow scrolling when both are held; implemented with a conditional layer
+    instead of process​_next, which feels like it should work.
+* Future build notes
+#+name: Build-notes
+At some point, I'm going to reprint my entire keyboard and hopefully install some new features. General principles and inspiration I want to follow include older luxury goods and audio equipment, and hand tools. Lecson (amps) and Fons (turntables) are both worth reviewing, as is this one Japanese brand that made stone-look amp cases with a vertical profile; can't find their name anymore. The Sandbenders, from the /Bridge/ trilogy, offer a good encapsulation:
+
+#+begin_quote
+"I like your computer," she said. "It looks like it was made by Indians or something."
+
+Chia looked down at her sandbenders. Turned off the red switch. "Coral," she said. "These are turquoise. The ones that look like ivory are the inside of a kind of nut. Renewable."
+
+"The rest is silver?"
+
+"Aluminum," Chia said. "They melt old cans they dig up on the beach cast it in sand molds. These panels are micarta. That's linen with this resin in it."
+--- /Idoru/, William Gibson (1996)
+#+end_quote
+
+#+begin_quote
+Mitsuko was getting her computer out. It was one of those soft, transparent Korean units, the kind that looked like a flat bag of clear white jelly with a bunch of colored jujubes inside. Chia unzipped her bag and pulled her Sandbenders out.
+
+"What is that?" Mitsuko asked.
+
+"My computer."
+
+Mitsuko was clearly impressed. "It is by Harley-Davidson?"
+
+"It was made by the Sandbenders," Chia said, finding her goggles and gloves. "They're a commune, down on the Oregon coast. They do these and they do software."
+
+"It is American?"
+
+"Sure."
+
+"I had not known Americans made computers," Mitsuko said.
+
+Chia worked each silver thimble over the tips of her fingers and thumbs, fastened the wrist straps.
+--- /Idoru/, William Gibson (1996)
+#+end_quote
+
+#+begin_quote
+"She went out," Masahiko said. "May I look at your computer?"
+
+"Computer?" Chia stood, confused.
+
+"It is Sandbenders, yes?"
+
+She poured some of the tea, which was still steaming. "Sure. You want tea?"
+
+"No," Masahiko said. "I drink coffee only." He squatted on the tatami, beside the low table, and ran an admiring fingertip along the edge of the Sandbenders' cast aluminum.
+
+"Beautiful. I have seen a small disk player by the same maker. It is a cult, yes?"
+
+"A commune. Tribal people. In Oregon."
+--- /Idoru/, William Gibson (1996)
+#+end_quote
+
+#+begin_quote
+"Tell me about Sandbenders," Masahiko said, putting the control-face away and buttoning his tunic.
+
+"It started with a woman who was an interface designer," Chia said, glad to change the subject. "Her husband was a jeweler, and he'd died of that nerve-attenuation thing, before they saw how to fix it. But he'd been a big green, too, and he hated the way consumer electronics were made, a couple of little chips and boards inside these plastic shells. The shells were just point-of-purchase eye-candy, he said, made to wind up in the landfill if nobody recycled it, and usually nobody did. So, before he got sick, he used to tear up her hardware, the designer's, and put the real parts into cases he'd make in his shop. Say he'd make a solid bronze case for a minidisk unit, ebony inlays, carve the control surfaces out of fossil ivory, turquoise, rock crystal. It weighed more, sure, but it turned out a lot of people liked that, like they had their music or their memory, whatever, in something that felt like it was there. ... And people liked touching all that stuff: metal, a smooth stone. ... And once you had the case, when the manufacturer brought out a new model, well, if the electronics were any better, you just pulled the old ones out and put the new ones in your case. So you still had the same object, just with better functions."
+
+Masahiko's eyes were closed, and he seemed to be nodding slightly, though perhaps only with the motion of the train.
+
+"And it turned out some people liked that, too, liked it a lot. He started getting commissions to make these things. One of the first was for a keyboard, and the keys were cut from the keys of an old piano, with the numbers and letters in silver. But then he got sick...
+
+Masahiko's eyes opened, and she saw that not only had he been listening, but that he was impatient for more.
+
+"So after he was dead, the software designer started thinking about all that, and how she wanted to do something that took what he'd been doing into something else. So she cashed out her stock in all the companies she'd worked for, and she bought some land on the coast, in Oregon-"
+
+And the train pulled into Shinjuku, and everyone stood up, heading for the doors...
+--- /Idoru/, William Gibson (1996)
+#+end_quote
+
+Suissa Computers are another electronics brand that are worth investigating. I have a long list of specific features I want to add, as well:
+- Print adjustable (sliding width) magsafe mounting system to put keyboard on either side of either laptop or phone (or some sort of built-in screen + SBC); can probably use pivoting magsafe mounts x2 instead; just need to be removable
+- CO2 laser engraving on some materials?
+- Adjust thumbs to be further out
+- Adjust pinky column to have more splay
+- Raise trackball to be more flush with thumb cluster; vertically when tented.
+- Better cutout for reset and power switches
+- 0.5 mm deep cutout in for Magsafe ring
+- Raised edge around outer keycaps to hide switches, make more durable/drop-resistant
+- More speculative:
+  - Bottom plate out of wood, middle out of ???, top edge out of metal
+  - Either displays or large colored LEDs - figure out most visible position
+    when mounted on chair
+  - Alternately, one-piece bottom and sides, with a plate mounted on top to hold
+    all the switches and (printed) curved parts; might give more options for
+    machining/cutting base.
+  - Materials that might look good: ultem, teak, cherry, rosewood, amber-colored resins, brass, glass
+  - Keycap Quarry has gorgeous stone keycaps; mostly convex.
+
+Some inspirational keyboards and keycaps:
+- [[https://upload.wikimedia.org/wikipedia/commons/4/47/Space-cadet.jpg][Space Cadet]], [[https://upload.wikimedia.org/wikipedia/commons/c/cd/Space-cadet-closeup.jpg][front keys]], [[https://stevelosh.com/blog/2012/10/a-modern-space-cadet/#s14-hyper][useful mapping notes]]
+- [[Https://imgur.com/a/hyper7-Z8pIW][Hyper7]]
+- [[https://upload.wikimedia.org/wikipedia/commons/a/a2/MCM_Model_70_microcomputer_1974_APL_keyboard.jpg][MCM/70]] APL keyboard
+- SA A History of Violets by Signature Plastics
+- [[https://github.com/scarpazza/battlecruiser/blob/main/M122-emacs-bindings.png][Battlestation model M emacs bindings]]
+- Idea23 keycaps
+- Sony OA-S3400
+- [[https://www.flickr.com/photos/triplehaata/collections/72157635417889224/][Collection: Keyboards]] - Amazing Flickr collection.
+- [[https://www.rgbkb.net/products/unnamed-case][Very nice case with some good ideas]]
+* Keycaps
+Turns out you can avoid a lot of complication by just using blanks, and 3D printing is surprisingly cheap. Still, it would be nice to have a glossy retrofuturistic keyboard with a bunch of outdated symbols that are still in use in Emacs.
+- Colour 1: 24x alpha 2x homing
+- Colour 2: 10x numeral
+- Colour 3: 7x , . / ; ' \  -
+- Colour 4: 13x modifiers
+- Escape ⎋
+- Tab ⭾
+- Shift ⇧
+- Control ⎈
+- Meta ◆
+- Backspace ⌫
+- Super ❖
+- Enter ⎆
+- Delete ⌦
+- Hyper ⯌ or ✦
+- Layers ⇞⇟, ↥↧, or ⤊⤋
+
+Some notes on pre-existing keycaps:
+- Available as DSA from [[https://spkeyboards.com/][Signature Plastics]]: Escape, (empty) Meta, Delete, Backspace,
+  Layers, Control, Tab, Shift, alphanumeric, Enter (arrow), space, layer up/down
+  (diagonal or crossed arrows, layer icons, dual legend Layer +/Layer -), filled
+  arrow keys, Rub Out backspace key
+- [[https://fkcaps.com/][FK Keycaps]] and [[https://yuzukeycaps.com/][YUZU Custom Keycaps]]: DSA, grey keycaps vs. KAM keycaps in any color -
+  otherwise same options - use to fill in missing SA Plastics keycaps (filled
+  Meta, Hyper, Control)
+
+Fonts were a whole other rabbit hole; Gorton is the ur-plotting font, which makes it interesting.
+- [[https://github.com/dakotafelder/open-gorton][Open Gorton]]
+- Gorton Modified (Signature Plastics)
+- Technic
+- [[http://gorton-machine.org/forms/form_1309d/page04_large.jpg][Gorton Normal]] - more ads: http://gorton-machine.org/forms/form_1309d/index.html
+- Skia Regular
+- Gordon Std
+- [[https://github.com/ehdorrii/dsky-fonts][DSKY fonts]] - another version of Gorton, traced from Apollo control panels
+- [[https://shifthappens.site/gorton-perfected-specimen.pdf][Gorton Perfected]] - $20, some good historical keyboard symbols as well
+
+Turns out the Canadian Apple keyboard had a lot of the icons I like - see [[https://unsung.aresluna.org/key-symbols-we-lost-to-time-pt-2-the-mac-side/][Key symbols we lost to time, pt. 2: The Mac side]]
+** Printing DES keycaps through JLCPCB
+*** Skeletyl thumb keys - 6x
+Pretty good frosted finish; will be curious to see how the ball from PCBway
+compares. Need to do some research to figure out if these can/do fit on my
+particular keyboard, as I'm getting interference between the innermost and
+centre keys
+
+Generally less attractive than the clear ones
+- File: https://github.com/grassfedreeve/PseudoMakeMeKeyCapProfiles/blob/master/STLS/DESSkeleytl.stl
+- Material: 8001 Resin, Translucent
+- Price: $1.49
+*** Ergo thumb keys - 6x
+Probably the best looking material; very smooth.
+- File: https://github.com/grassfedreeve/PseudoMakeMeKeyCapProfiles/blob/master/STLS/Ergo%20Thumbs.stl
+- Material: 8001 Resin, Transparent
+- Price: $2.38
+*** Row 3 Homing - dot - 2x
+Too loose
+- File:
+  https://github.com/sporkus/PseudoMakeMeKeyCapProfiles/blob/master/stl/MX/DES_r3_dot_x2.stl
+- Material: 8228 Resin
+- Cost: $0.34
+*** Row 3 Homing - ring - 2x
+Pretty easy to feel, one didn't fit well
+- File; https://github.com/sporkus/PseudoMakeMeKeyCapProfiles/blob/master/stl/MX/DES_r3_ring_x2.stl
+- Material: Imagine Black resin
+- Cost: $1.47
+*** Row 3 Homing - deep - 2x
+Harder to identify by touch; better texture than Imagine Black resin
+- File: https://github.com/sporkus/PseudoMakeMeKeyCapProfiles/blob/master/stl/MX/DES_r3_deep_x2.stl
+- Material: Black Resin
+- Cost: $0.80
+*** Row 3 regular - 10x
+Easy to fit, more optically white than CBY resin. Yellows easily in UV
+- File: https://github.com/sporkus/PseudoMakeMeKeyCapProfiles/blob/master/stl/MX/DES_r3_1.00u_x10.stl
+- Material: LEDO 6060 Resin
+- Cost: $1.73
+*** Row 2 regular - 10x
+Softer/more rubbery feeling than LEDO 6060, didn't yellow too much; maybe
+starting on highest-exposure areas
+- File:
+  https://github.com/sporkus/PseudoMakeMeKeyCapProfiles/blob/master/stl/MX/DES_r2_1.00u_x10.stl
+- Material: CBY Resin
+- Cost: $2.04
+*** Row 4 regular - 10x
+Feels very similar to LEDO 6060, hasn't yellowed
+- File: https://github.com/sporkus/PseudoMakeMeKeyCapProfiles/blob/master/stl/MX/DES_r4_1.00u_x10.stl
+- Material: Grey Resin
+- Cost: $2.02
+*** Row 1 regular - 12x
+Fits, relatively hard/light feeling, very fine matte finish. Cracks easily
+- File: https://github.com/sporkus/PseudoMakeMeKeyCapProfiles/blob/master/stl/MX/DES_r1_1.00u_x2.stl
+- Material: JLC Black Resin
+- Cost: $4.13 (6x 2 key print)
+*** Row 2 regular - 2x
+Relatively attractive mottled white/grey; highly textured - still holding up well
+- File: https://github.com/sporkus/PseudoMakeMeKeyCapProfiles/blob/master/stl/MX/DES_r2_1.00u_x2.stl
+- Material: MJF PA11-HP nylon, natural gray
+- Cost: $0.74
+*** Row 4 regular - 2x
+Textured, feels like it'll get dirty quickly. Also seems to be holding up well.
+- File: https://github.com/sporkus/PseudoMakeMeKeyCapProfiles/blob/master/stl/MX/DES_r4_1.00u_x2.stl
+- Material: 1172Pro Nylon
+- Cost: $0.80
+** Second JLCPCB order
+Reordered some rows to replace broken keycaps, materials that haven't aged well
+* Trackball
+Tried creating a 34mm sphere in OpenSCAD; printed with PCBWay with UCR-8100
+resin and dyed. Looks cool, but has triangular panels and some other artifacts;
+might need to model larger and scale down. Also doesn't track well at all, it turns out.
+* Switches
+** Outemu Silent Lemon v3/Reddragon Lime
+Silent, good amount of pretravel; not sure if they're as light as I'd want yet.
+  Quiet with good pre-travel; could still be lighter and have a sharper tactile
+  bump.
+** Kailh Box Navy
+Too loud and heavy to be comfortable but good for caps word or other toggle keys.
+** Kailh Box Brown
+Too heavy for my taste, tiny amount of pre-travel. Quieter, though.
+** Leobog Icesoul
+35g, only feels slightly lighter than the Silent Lemon, but feels better. Ideal
+switch would be similar sound, more pretravel, and an even lighter spring.
+* Canadian keyboard parts stores :shopping:
+- https://mech.land/
+- https://www.deskhero.ca
+- https://osume.com/
+- https://www.apexkeyboards.ca/
+- https://beaverkeys.ca/
+- https://www.ashkeebs.com/
+- https://shockport.ca/
+- https://rndkbd.com/
+- https://turtlekeebs.com/
+- https://minokeys.com/
+- https://torontokeyboardman.ca/
+- https://omegakeys.ca/
+- https://keyspresso.ca/
+* Keyboard Building Blogs :elfeed:
+** [[https://kbd.news/rss.xml][Keyboard Builder's Digest]]
+** [[https://www.reddit.com/r/CustomKeyboards/new/.rss?sort=new][CustomKeyboards]]
+** [[https://www.reddit.com/r/ErgoMechKeyboards/new/.rss?sort=new][ErgoMechKeyboards]]
+** [[https://www.reddit.com/r/HandwiredKeyboards/new/.rss?sort=new][HandwiredKeyboards]]
+** [[https://www.reddit.com/r/KeyboardLayouts/new/.rss?sort=new][KeyboardLayouts]]
+** [[https://www.reddit.com/r/SplitMechKeyboards/new/.rss?sort=new][SplitMechKeyboards]]
+** [[https://www.reddit.com/r/olkb/new/.rss?sort=new][olkb]]
+** [[https://www.reddit.com/r/zmk/new/.rss?sort=new][zmk]] :software:
+* Aliexpress Charybdis notes :ARCHIVE:
+* Designs: :ARCHIVE:
+* DONE [6/6] Initial Build Purchases (CAD) :ARCHIVE:
