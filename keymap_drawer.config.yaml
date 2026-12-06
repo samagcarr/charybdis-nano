@@ -119,5 +119,11 @@ draw_config:
 
 parse_config:
   preprocess: true
+  # Should add additional styling to disambiguatenn
+  mark_alternative_layer_activators: true
   zmk_combos: {}
-  raw_binding_map: {"&bootloader": "Bootloader"}
+  raw_binding_map: {
+    "&bootloader": "Bootloader",
+    "&caps_word": "Caps Word",
+    "&mkp": "Click"
+  }
