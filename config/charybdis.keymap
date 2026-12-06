@@ -8,6 +8,9 @@
 
 #include <behaviors/bat_print.dtsi> // &bat_print
 
+// Auto-capitalize after ". "
+#include <behaviors/sentence_case.dtsi>
+
 #define ZMK_POINTING_DEFAULT_SCRL_VAL 150
 #include <dt-bindings/zmk/pointing.h>
 
@@ -90,7 +93,7 @@
       display-name = "Numbers";
       bindings = <
       __  &ltgtmm   &parenmm    &mt LC(DEL) DEL              &kp GRAVE     &kp BACKSLASH &kp N7         &kp N8        &kp KP_N9     &kp EQUAL
-      __  &kp TAB   &kp SPACE   &kp ENTER                    &kp APOS      &kp SLASH     &kp N4         &kp N5        &kp N6        &kp MINUS
+      __  &kp TAB   &sentence_space   &kp ENTER                    &kp APOS      &kp SLASH     &kp N4         &kp N5        &kp N6        &kp MINUS
       __  &bracemm  &bracketmm  &mt LC(BACKSPACE) BACKSPACE  &kp TILDE     &kp UNDER     &kp N1         &kp N2        &kp N3        &kp KP_MULTIPLY
       __  __  __                                                           &sdot         &kp KP_N0
       >;

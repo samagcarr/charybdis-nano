@@ -21,6 +21,9 @@ manifest:
     - name: eintim
       url-base: https://github.com/eintim
 
+    - name: rafaelromao
+      url-base: https://github.com/rafaelromao
+
   projects:
     - name: zmk
       remote: zmkfirmware
@@ -53,6 +56,10 @@ manifest:
 
     - name: zmk-behavior-battery-typer
       remote: eintim
+      revision: main
+
+    - name: zmk-sentence-case
+      remote: rafaelromao
       revision: main
 
   self:
