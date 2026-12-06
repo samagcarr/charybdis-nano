@@ -434,7 +434,7 @@ path.combo { stroke: #7f7f7f; }
 <g transform="translate(1088, 105)" class="key keypos-9">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key side"/>
 <rect rx="4" ry="4" x="-30" y="-34" width="59" height="59" class="key"/>
-<text x="0" y="-4" class="key tap">+</text>
+<text x="0" y="-4" class="key tap">=</text>
 </g>
 <g transform="translate(38, 180)" class="key trans keypos-10">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key trans side"/>
