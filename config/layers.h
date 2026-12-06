@@ -8,3 +8,4 @@
 #define SLOW 5
 #define SLSC 6
 #define SYS 7
+#define TOP 8
