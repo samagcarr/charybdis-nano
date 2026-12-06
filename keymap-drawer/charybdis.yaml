@@ -1,6 +1,6 @@
 layout: {zmk_keyboard: charybdis}
 layers:
-  Base:
+  Alpha:
   - {t: Q, h: ESCAPE}
   - W
   - E
@@ -21,7 +21,7 @@ layers:
   - {t: K, h: RCTRL}
   - {t: L, h: LALT}
   - {t: ;, h: RGUI}
-  - {t: Z, h: Mouse buttons}
+  - {t: Z, h: Mouse}
   - X
   - C
   - V
@@ -30,13 +30,13 @@ layers:
   - M
   - {t: ',', h: '&mkp MB4'}
   - {t: ., h: '&mkp MB5'}
-  - {t: /, h: Mouse buttons}
+  - {t: /, h: Mouse}
   - '&tabtd'
-  - {t: SPACE, h: Numerals and symbols not on main keyboard.}
+  - {t: SPACE, h: Numbers}
   - {t: BACKSPACE, h: Ctl+BACKSPACE, s: DELETE}
-  - {t: ENTER, h: Numerals and symbols not on main keyboard.}
-  - {t: LEFT SHIFT, h: 'F-keys, arrow keys'}
-  Numerals and symbols not on main keyboard.:
+  - {t: ENTER, h: Numbers}
+  - {t: LEFT SHIFT, h: Navigation}
+  Numbers:
   - {t: ▽, type: trans}
   - {t: <, s: '>'}
   - {t: (, s: )}
@@ -45,7 +45,7 @@ layers:
   - '|'
   - '7'
   - '8'
-  - '9'
+  - KP 9
   - +
   - {t: ▽, type: trans}
   - TAB
@@ -70,9 +70,9 @@ layers:
   - {t: ▽, type: trans}
   - {type: held}
   - {t: ▽, type: trans}
-  - {t: KP DOT, s: KP COMMA}
-  - '0'
-  F-keys, arrow keys:
+  - {t: KP DOT, s: ','}
+  - KP 0
+  Navigation:
   - F2
   - F3
   - '&uptd'
@@ -108,7 +108,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {type: held}
-  Mouse buttons:
+  Mouse:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -131,12 +131,12 @@ layers:
   - {t: ▽, type: trans}
   - {type: held}
   - {t: ▽, type: trans}
-  - Scroll with trackball
-  - Slow trackball movement
+  - Scroll
+  - Slow movement
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - Slow trackball movement
-  - Scroll with trackball
+  - Slow movement
+  - Scroll
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - '&mkp MCLK'
@@ -144,7 +144,7 @@ layers:
   - '&mkp LCLK'
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  Scroll with trackball:
+  Scroll:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -180,7 +180,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  Slow trackball movement:
+  Slow movement:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -216,7 +216,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  Slow scrolling with trackball:
+  Slow scroll:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -252,7 +252,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  Still not sure; will put system bindings here.:
+  System:
   - {t: ▽, type: trans}
   - PRINTSCREEN
   - SCROLLLOCK
@@ -292,7 +292,7 @@ combos:
 - p: [10, 11]
   k: TAB
 - p: [6, 7, 8]
-  k: Still not sure; will put system bindings here.
+  k: System
 - p: [15, 16]
   k: {t: '&caps_word', s: CAPSLOCK}
 - p: [1, 11]
