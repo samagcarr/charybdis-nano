@@ -111,7 +111,6 @@
     sdot: shift_dot_comma {
       compatible = "zmk,behavior-mod-morph";
       bindings = <&kp KP_DOT>, <&kp KP_COMMA>;
-
       #binding-cells = <0>;
       mods = <(MOD_LSFT|MOD_RSFT)>;
     };
