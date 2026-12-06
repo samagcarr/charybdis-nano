@@ -156,7 +156,7 @@
       display-name = "System";
       bindings = <
       &bat_print  &kp PRINTSCREEN  &kp SCROLLLOCK  &kp PAUSE_BREAK  &kp KP_NUMLOCK            __        __  __            __              __
-      __          &bt BT_CLR       &bt BT_PRV      &bt BT_NXT       __                        __        __  &out OUT_TOG  &studio_unlockd  __
+      __          &bt BT_CLR       &bt BT_PRV      &bt BT_NXT       __                        __        __  &out OUT_TOG  &studio_unlock  __
       __        __            __           __           __            __        __  &bootloader   __        __
       __        __         __                                         __        __
       >;
