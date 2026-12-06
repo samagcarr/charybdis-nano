@@ -42,7 +42,7 @@ layers:
   - {t: (, s: )}
   - {t: DEL, h: Ctl+DEL}
   - '`'
-  - \
+  - '|'
   - '7'
   - '8'
   - '9'
@@ -89,9 +89,9 @@ layers:
   - '&righttd'
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: HOME, h: Ctl+HOME}
-  - '&mt LC(PAGE_DOWN)'
-  - {t: END, h: Ctl+END}
+  - {t: ▽, type: trans}
+  - {t: PAGE DOWN, h: Ctl+PAGE DOWN}
+  - {t: ▽, type: trans}
   - F10
   - Ctl+Z
   - Ctl+X
@@ -254,8 +254,8 @@ layers:
   - {t: ▽, type: trans}
   Still not sure; will put system bindings here.:
   - {t: ▽, type: trans}
-  - PSCRN
-  - SLCK
+  - PRINTSCREEN
+  - SCROLLLOCK
   - PAUSE BREAK
   - KP NUMLOCK
   - {t: ▽, type: trans}

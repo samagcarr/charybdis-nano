@@ -436,7 +436,7 @@ text {
 </g>
 <g transform="translate(788, 52)" class="key keypos-5">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key"/>
-<text x="0" y="0" class="key tap">\</text>
+<text x="0" y="0" class="key tap">|</text>
 </g>
 <g transform="translate(862, 52)" class="key keypos-6">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key"/>
@@ -633,21 +633,20 @@ text {
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key trans"/>
 <text x="0" y="0" class="key trans tap">▽</text>
 </g>
-<g transform="translate(862, 128)" class="key keypos-16">
-<rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key"/>
-<text x="0" y="0" class="key tap">HOME</text>
-<text x="0" y="34" class="key hold"><tspan style="font-size: 88%">Ctl+HOME</tspan></text>
+<g transform="translate(862, 128)" class="key trans keypos-16">
+<rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key trans"/>
+<text x="0" y="0" class="key trans tap">▽</text>
 </g>
 <g transform="translate(938, 112)" class="key keypos-17">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key"/>
 <text x="0" y="0" class="key tap">
-<tspan x="0" dy="-1.2em" style="font-size: 70%">&amp;mt</tspan><tspan x="0" dy="1.2em" style="font-size: 70%">LC(</tspan><tspan x="0" dy="1.2em" style="font-size: 70%">PAGE_DOWN)</tspan>
+<tspan x="0" dy="-0.9em">PAGE</tspan><tspan x="0" dy="1.2em">DOWN</tspan>
 </text>
+<text x="0" y="34" class="key hold"><tspan style="font-size: 64%">Ctl+PAGE D…</tspan></text>
 </g>
-<g transform="translate(1012, 135)" class="key keypos-18">
-<rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key"/>
-<text x="0" y="0" class="key tap">END</text>
-<text x="0" y="34" class="key hold">Ctl+END</text>
+<g transform="translate(1012, 135)" class="key trans keypos-18">
+<rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key trans"/>
+<text x="0" y="0" class="key trans tap">▽</text>
 </g>
 <g transform="translate(1088, 180)" class="key keypos-19">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key"/>
@@ -1319,11 +1318,11 @@ text {
 </g>
 <g transform="translate(112, 60)" class="key keypos-1">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key"/>
-<text x="0" y="0" class="key tap">PSCRN</text>
+<text x="0" y="0" class="key tap"><tspan style="font-size: 64%">PRINTSCREEN</tspan></text>
 </g>
 <g transform="translate(188, 38)" class="key keypos-2">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key"/>
-<text x="0" y="0" class="key tap">SLCK</text>
+<text x="0" y="0" class="key tap"><tspan style="font-size: 70%">SCROLLLOCK</tspan></text>
 </g>
 <g transform="translate(262, 52)" class="key keypos-3">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key"/>
