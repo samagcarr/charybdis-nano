@@ -89,9 +89,9 @@ layers:
   - '&righttd'
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - {t: HOME, h: Ctl+HOME}
   - {t: PAGE DOWN, h: Ctl+PAGE DOWN}
-  - {t: ▽, type: trans}
+  - {t: END, h: Ctl+END}
   - F10
   - Ctl+Z
   - Ctl+X
