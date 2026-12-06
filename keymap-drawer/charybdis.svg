@@ -1319,7 +1319,7 @@ text {
 </g>
 <g transform="translate(112, 60)" class="key keypos-1">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key"/>
-<text x="0" y="0" class="key tap">PRSCRN</text>
+<text x="0" y="0" class="key tap">PSCRN</text>
 </g>
 <g transform="translate(188, 38)" class="key keypos-2">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key"/>

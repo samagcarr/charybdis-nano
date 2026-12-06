@@ -254,7 +254,7 @@ layers:
   - {t: ▽, type: trans}
   Still not sure; will put system bindings here.:
   - {t: ▽, type: trans}
-  - PRSCRN
+  - PSCRN
   - SLCK
   - PAUSE BREAK
   - KP NUMLOCK
