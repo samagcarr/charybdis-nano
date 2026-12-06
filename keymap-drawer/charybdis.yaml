@@ -45,7 +45,7 @@ layers:
   - '|'
   - '7'
   - '8'
-  - '9'
+  - KP 9
   - +
   - {t: ▽, type: trans}
   - TAB
@@ -70,8 +70,8 @@ layers:
   - {t: ▽, type: trans}
   - {type: held}
   - {t: ▽, type: trans}
-  - {t: KP DOT, s: KP COMMA}
-  - '0'
+  - {t: KP DOT, s: ','}
+  - KP 0
   F-keys, arrow keys:
   - F2
   - F3
