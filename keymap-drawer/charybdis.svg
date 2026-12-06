@@ -123,9 +123,20 @@ path.combo {
     visibility: hidden;
 }
 /* End Tabler Icons Cleanup */
-</style>
+
+@media (prefers-color-scheme: dark) {
+svg.keymap { fill: #d1d6db; }
+rect.key { fill: #3f4750; }
+rect.key, rect.combo { stroke: #60666c; }
+rect.combo, rect.combo-separate { fill: #1f3d7a; }
+rect.held, rect.combo.held { fill: #854747; }
+text.label, text.footer { stroke: black; }
+text.trans { fill: #7e8184; }
+path.combo { stroke: #7f7f7f; }
+
+}</style>
 <g transform="translate(30, 0)" class="layer-Alpha">
-<text x="0" y="28" class="label" id="Alpha">Alpha:</text>
+<text x="0" y="28" class="label" id="Alpha">Alpha</text>
 <g transform="translate(0, 56)">
 <g transform="translate(38, 105)" class="key keypos-0">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key"/>
@@ -323,7 +334,7 @@ path.combo {
 </g>
 </g>
 <g transform="translate(30, 417)" class="layer-Numbers">
-<text x="0" y="28" class="label" id="Numbers">Numbers:</text>
+<text x="0" y="28" class="label" id="Numbers">Numbers</text>
 <g transform="translate(0, 56)">
 <g transform="translate(38, 105)" class="key trans keypos-0">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key trans"/>
@@ -510,7 +521,7 @@ path.combo {
 </g>
 </g>
 <g transform="translate(30, 833)" class="layer-Navigation">
-<text x="0" y="28" class="label" id="Navigation">Navigation:</text>
+<text x="0" y="28" class="label" id="Navigation">Navigation</text>
 <g transform="translate(0, 56)">
 <g transform="translate(38, 105)" class="key keypos-0">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key"/>
@@ -690,7 +701,7 @@ path.combo {
 </g>
 </g>
 <g transform="translate(30, 1250)" class="layer-Mouse">
-<text x="0" y="28" class="label" id="Mouse">Mouse:</text>
+<text x="0" y="28" class="label" id="Mouse">Mouse</text>
 <g transform="translate(0, 56)">
 <g transform="translate(38, 105)" class="key trans keypos-0">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key trans"/>
@@ -882,7 +893,7 @@ path.combo {
 </g>
 </g>
 <g transform="translate(30, 1667)" class="layer-Scroll">
-<text x="0" y="28" class="label" id="Scroll">Scroll:</text>
+<text x="0" y="28" class="label" id="Scroll">Scroll</text>
 <g transform="translate(0, 56)">
 <g transform="translate(38, 105)" class="key trans keypos-0">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key trans"/>
@@ -1053,7 +1064,7 @@ path.combo {
 </g>
 </g>
 <g transform="translate(30, 2083)" class="layer-Slow movement">
-<text x="0" y="28" class="label" id="Slow-movement">Slow movement:</text>
+<text x="0" y="28" class="label" id="Slow-movement">Slow movement</text>
 <g transform="translate(0, 56)">
 <g transform="translate(38, 105)" class="key trans keypos-0">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key trans"/>
@@ -1224,7 +1235,7 @@ path.combo {
 </g>
 </g>
 <g transform="translate(30, 2500)" class="layer-Slow scroll">
-<text x="0" y="28" class="label" id="Slow-scroll">Slow scroll:</text>
+<text x="0" y="28" class="label" id="Slow-scroll">Slow scroll</text>
 <g transform="translate(0, 56)">
 <g transform="translate(38, 105)" class="key trans keypos-0">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key trans"/>
@@ -1394,7 +1405,7 @@ path.combo {
 </g>
 </g>
 <g transform="translate(30, 2917)" class="layer-System">
-<text x="0" y="28" class="label" id="System">System:</text>
+<text x="0" y="28" class="label" id="System">System</text>
 <g transform="translate(0, 56)">
 <g transform="translate(38, 105)" class="key trans keypos-0">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key trans"/>
@@ -1515,7 +1526,7 @@ path.combo {
 </g>
 <g transform="translate(938, 188)" class="key keypos-27">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key"/>
-<text x="0" y="0" class="key tap"><tspan style="font-size: 64%">&amp;bootloader</tspan></text>
+<text x="0" y="0" class="key tap"><tspan style="font-size: 70%">Bootloader</tspan></text>
 </g>
 <g transform="translate(1012, 210)" class="key trans keypos-28">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key trans"/>
