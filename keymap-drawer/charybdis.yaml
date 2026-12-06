@@ -253,7 +253,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   System:
-  - {t: ▽, type: trans}
+  - '&bat_print'
   - PRINTSCREEN
   - SCROLLLOCK
   - PAUSE BREAK
@@ -271,7 +271,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - OUT TOG
-  - '&studio_unlock'
+  - '&studio_unlockd'
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
