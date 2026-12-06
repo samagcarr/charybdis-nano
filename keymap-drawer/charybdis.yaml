@@ -124,7 +124,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - '&click_paste'
+  - Click Paste
   - '&mkp LCLK'
   - '&mkp RCLK'
   - '&mkp MCLK'
@@ -294,7 +294,7 @@ combos:
 - p: [6, 7, 8]
   k: System
 - p: [15, 16]
-  k: {t: '&caps_word', s: CAPSLOCK}
+  k: {t: Caps Word, s: CAPSLOCK}
 - p: [1, 11]
   k: '`'
 - p: [19, 18]
