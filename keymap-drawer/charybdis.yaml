@@ -42,7 +42,7 @@ layers:
   - {t: (, s: )}
   - {t: DEL, h: Ctl+DEL}
   - '`'
-  - BSLSH
+  - \
   - '7'
   - '8'
   - KP 9
