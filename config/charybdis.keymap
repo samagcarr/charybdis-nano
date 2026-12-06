@@ -79,7 +79,7 @@
       // Eventually split symbols out onto a mirrored layout on the left hand.
       display-name = "Numerals and symbols not on main keyboard.";
       bindings = <
-      __  &ltgtmm   &parenmm    &mt LC(DEL) DEL              &kp GRAVE     &kp BSLASH    &kp N7         &kp N8        &kp N9        &kp PLUS
+      __  &ltgtmm   &parenmm    &mt LC(DEL) DEL              &kp GRAVE     &kp BACKSLASH    &kp N7         &kp N8        &kp N9        &kp PLUS
       __  &kp TAB   &kp SPACE   &kp ENTER                    &kp APOS      &kp SLASH     &kp N4         &kp N5        &kp N6        &kp MINUS
       __  &bracemm  &bracketmm  &mt LC(BACKSPACE) BACKSPACE  &kp TILDE     &kp UNDER     &kp N1         &kp N2        &kp N3        &kp KP_MULTIPLY
       __  __  __                                                           &sdot         &kp N0
