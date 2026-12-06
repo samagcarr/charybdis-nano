@@ -238,8 +238,8 @@ text {
   stroke: none;
 }
 </style>
-<g transform="translate(30, 0)" class="layer-Base">
-<text x="0" y="28" class="label" id="Base">Base:</text>
+<g transform="translate(30, 0)" class="layer-Alpha">
+<text x="0" y="28" class="label" id="Alpha">Alpha:</text>
 <g transform="translate(0, 56)">
 <g transform="translate(38, 105)" class="key keypos-0">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key"/>
@@ -333,8 +333,8 @@ text {
 <g transform="translate(38, 255)" class="key keypos-20">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key"/>
 <text x="0" y="0" class="key tap">Z</text>
-<a href="#Mouse-buttons">
-<text x="0" y="34" class="key hold layer-activator"><tspan style="font-size: 64%">Mouse butt…</tspan></text>
+<a href="#Mouse">
+<text x="0" y="34" class="key hold layer-activator">Mouse</text>
 </a></g>
 <g transform="translate(112, 210)" class="key keypos-21">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key"/>
@@ -373,8 +373,8 @@ text {
 <g transform="translate(1088, 255)" class="key keypos-29">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key"/>
 <text x="0" y="0" class="key tap">/</text>
-<a href="#Mouse-buttons">
-<text x="0" y="34" class="key hold layer-activator"><tspan style="font-size: 64%">Mouse butt…</tspan></text>
+<a href="#Mouse">
+<text x="0" y="34" class="key hold layer-activator">Mouse</text>
 </a></g>
 <g transform="translate(338, 285)" class="key keypos-30">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key"/>
@@ -383,8 +383,8 @@ text {
 <g transform="translate(417, 292) rotate(10.0)" class="key keypos-31">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key"/>
 <text x="0" y="0" class="key tap">SPACE</text>
-<a href="#Numerals-and-symbols-not-on-main-keyboard.">
-<text x="0" y="34" class="key hold layer-activator"><tspan style="font-size: 64%">Numerals a…</tspan></text>
+<a href="#Numbers">
+<text x="0" y="34" class="key hold layer-activator">Numbers</text>
 </a></g>
 <g transform="translate(494, 313) rotate(20.0)" class="key keypos-32">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key"/>
@@ -395,21 +395,21 @@ text {
 <g transform="translate(631, 313) rotate(-20.0)" class="key keypos-33">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key"/>
 <text x="0" y="0" class="key tap">ENTER</text>
-<a href="#Numerals-and-symbols-not-on-main-keyboard.">
-<text x="0" y="34" class="key hold layer-activator"><tspan style="font-size: 64%">Numerals a…</tspan></text>
+<a href="#Numbers">
+<text x="0" y="34" class="key hold layer-activator">Numbers</text>
 </a></g>
 <g transform="translate(708, 292) rotate(-10.0)" class="key keypos-34">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key"/>
 <text x="0" y="0" class="key tap">
 <tspan x="0" dy="-0.9em">LEFT</tspan><tspan x="0" dy="1.2em">SHIFT</tspan>
 </text>
-<a href="#F-keys-arrow-keys">
-<text x="0" y="34" class="key hold layer-activator"><tspan style="font-size: 64%">F-keys, ar…</tspan></text>
+<a href="#Navigation">
+<text x="0" y="34" class="key hold layer-activator"><tspan style="font-size: 70%">Navigation</tspan></text>
 </a></g>
 </g>
 </g>
-<g transform="translate(30, 417)" class="layer-Numerals and symbols not on main keyboard.">
-<text x="0" y="28" class="label" id="Numerals-and-symbols-not-on-main-keyboard.">Numerals and symbols not on main keyboard.:</text>
+<g transform="translate(30, 417)" class="layer-Numbers">
+<text x="0" y="28" class="label" id="Numbers">Numbers:</text>
 <g transform="translate(0, 56)">
 <g transform="translate(38, 105)" class="key trans keypos-0">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key trans"/>
@@ -567,8 +567,8 @@ text {
 </g>
 </g>
 </g>
-<g transform="translate(30, 833)" class="layer-F-keys, arrow keys">
-<text x="0" y="28" class="label" id="F-keys-arrow-keys">F-keys, arrow keys:</text>
+<g transform="translate(30, 833)" class="layer-Navigation">
+<text x="0" y="28" class="label" id="Navigation">Navigation:</text>
 <g transform="translate(0, 56)">
 <g transform="translate(38, 105)" class="key keypos-0">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key"/>
@@ -719,8 +719,8 @@ text {
 </g>
 </g>
 </g>
-<g transform="translate(30, 1250)" class="layer-Mouse buttons">
-<text x="0" y="28" class="label" id="Mouse-buttons">Mouse buttons:</text>
+<g transform="translate(30, 1250)" class="layer-Mouse">
+<text x="0" y="28" class="label" id="Mouse">Mouse:</text>
 <g transform="translate(0, 56)">
 <g transform="translate(38, 105)" class="key trans keypos-0">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key trans"/>
@@ -817,16 +817,14 @@ text {
 </g>
 <g transform="translate(188, 188)" class="key keypos-22">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key"/>
-<a href="#Scroll-with-trackball">
-<text x="0" y="0" class="key tap layer-activator">
-<tspan x="0" dy="-1.2em" style="font-size: 78%">Scroll</tspan><tspan x="0" dy="1.2em" style="font-size: 78%">with</tspan><tspan x="0" dy="1.2em" style="font-size: 78%">trackball</tspan>
-</text>
+<a href="#Scroll">
+<text x="0" y="0" class="key tap layer-activator">Scroll</text>
 </a></g>
 <g transform="translate(262, 202)" class="key keypos-23">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key"/>
-<a href="#Slow-trackball-movement">
+<a href="#Slow-movement">
 <text x="0" y="0" class="key tap layer-activator">
-<tspan x="0" dy="-1.2em" style="font-size: 78%">Slow</tspan><tspan x="0" dy="1.2em" style="font-size: 78%">trackball</tspan><tspan x="0" dy="1.2em" style="font-size: 78%">movement</tspan>
+<tspan x="0" dy="-0.6em" style="font-size: 88%">Slow</tspan><tspan x="0" dy="1.2em" style="font-size: 88%">movement</tspan>
 </text>
 </a></g>
 <g transform="translate(338, 202)" class="key trans keypos-24">
@@ -839,17 +837,15 @@ text {
 </g>
 <g transform="translate(862, 202)" class="key keypos-26">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key"/>
-<a href="#Slow-trackball-movement">
+<a href="#Slow-movement">
 <text x="0" y="0" class="key tap layer-activator">
-<tspan x="0" dy="-1.2em" style="font-size: 78%">Slow</tspan><tspan x="0" dy="1.2em" style="font-size: 78%">trackball</tspan><tspan x="0" dy="1.2em" style="font-size: 78%">movement</tspan>
+<tspan x="0" dy="-0.6em" style="font-size: 88%">Slow</tspan><tspan x="0" dy="1.2em" style="font-size: 88%">movement</tspan>
 </text>
 </a></g>
 <g transform="translate(938, 188)" class="key keypos-27">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key"/>
-<a href="#Scroll-with-trackball">
-<text x="0" y="0" class="key tap layer-activator">
-<tspan x="0" dy="-1.2em" style="font-size: 78%">Scroll</tspan><tspan x="0" dy="1.2em" style="font-size: 78%">with</tspan><tspan x="0" dy="1.2em" style="font-size: 78%">trackball</tspan>
-</text>
+<a href="#Scroll">
+<text x="0" y="0" class="key tap layer-activator">Scroll</text>
 </a></g>
 <g transform="translate(1012, 210)" class="key trans keypos-28">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key trans"/>
@@ -887,8 +883,8 @@ text {
 </g>
 </g>
 </g>
-<g transform="translate(30, 1667)" class="layer-Scroll with trackball">
-<text x="0" y="28" class="label" id="Scroll-with-trackball">Scroll with trackball:</text>
+<g transform="translate(30, 1667)" class="layer-Scroll">
+<text x="0" y="28" class="label" id="Scroll">Scroll:</text>
 <g transform="translate(0, 56)">
 <g transform="translate(38, 105)" class="key trans keypos-0">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key trans"/>
@@ -1030,8 +1026,8 @@ text {
 </g>
 </g>
 </g>
-<g transform="translate(30, 2083)" class="layer-Slow trackball movement">
-<text x="0" y="28" class="label" id="Slow-trackball-movement">Slow trackball movement:</text>
+<g transform="translate(30, 2083)" class="layer-Slow movement">
+<text x="0" y="28" class="label" id="Slow-movement">Slow movement:</text>
 <g transform="translate(0, 56)">
 <g transform="translate(38, 105)" class="key trans keypos-0">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key trans"/>
@@ -1173,8 +1169,8 @@ text {
 </g>
 </g>
 </g>
-<g transform="translate(30, 2500)" class="layer-Slow scrolling with trackball">
-<text x="0" y="28" class="label" id="Slow-scrolling-with-trackball">Slow scrolling with trackball:</text>
+<g transform="translate(30, 2500)" class="layer-Slow scroll">
+<text x="0" y="28" class="label" id="Slow-scroll">Slow scroll:</text>
 <g transform="translate(0, 56)">
 <g transform="translate(38, 105)" class="key trans keypos-0">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key trans"/>
@@ -1315,8 +1311,8 @@ text {
 </g>
 </g>
 </g>
-<g transform="translate(30, 2917)" class="layer-Still not sure; will put system bindings here.">
-<text x="0" y="28" class="label" id="Still-not-sure-will-put-system-bindings-here.">Still not sure; will put system bindings here.:</text>
+<g transform="translate(30, 2917)" class="layer-System">
+<text x="0" y="28" class="label" id="System">System:</text>
 <g transform="translate(0, 56)">
 <g transform="translate(38, 105)" class="key trans keypos-0">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key trans"/>
@@ -1587,10 +1583,9 @@ text {
 <g transform="translate(0, 56)">
 <g transform="translate(38, 38)" class="key  combo-separate keypos-0">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key  combo-separate"/>
-<text x="0" y="0" class="key  combo-separate tap">
-<tspan x="0" dy="-1.2em">Still</tspan><tspan x="0" dy="1.2em">not</tspan><tspan x="0" dy="1.2em">…</tspan>
-</text>
-</g>
+<a href="#System">
+<text x="0" y="0" class="key  combo-separate tap layer-activator">System</text>
+</a></g>
 <g transform="translate(19, 130)" class="key keypos-1">
 <rect rx="6" ry="6" x="-17" y="-17" width="34" height="34" class="key"/>
 </g>
