@@ -42,7 +42,7 @@ layers:
   - {t: (, s: )}
   - {t: DEL, h: Ctl+DEL}
   - '`'
-  - BSLASH
+  - \
   - '7'
   - '8'
   - '9'
