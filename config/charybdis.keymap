@@ -59,7 +59,7 @@
     compatible = "zmk,keymap";
 
     BASE {
-      display-name = "Base";
+      display-name = "Alpha";
       bindings = <
       // 0-9
       &mt ESCAPE Q         &kp W         &kp E         &kp R          &kp T             &kp Y         &kp U          &kp I         &kp O         &kp P
@@ -77,7 +77,7 @@
 
     NUMS {
       // Eventually split symbols out onto a mirrored layout on the left hand.
-      display-name = "Numerals and symbols not on main keyboard.";
+      display-name = "Numbers";
       bindings = <
       __  &ltgtmm   &parenmm    &mt LC(DEL) DEL              &kp GRAVE     &kp PIPE      &kp N7         &kp N8        &kp KP_N9     &kp PLUS
       __  &kp TAB   &kp SPACE   &kp ENTER                    &kp APOS      &kp SLASH     &kp N4         &kp N5        &kp N6        &kp MINUS
@@ -88,7 +88,7 @@
     };
 
     FUNC {
-      display-name = "F-keys, arrow keys";
+      display-name = "Navigation";
       bindings = <
       &kp F2        &kp F3        &uptd        &kp F4         &kp F5            &kp F6        &kp F7         &mt LC(PAGE_UP) PAGE_UP        &kp F8        &kp F9
       &kp F1  &lefttd    &downtd    &righttd     __          __      &mt LC(HOME) HOME      &mt LC(PAGE_DOWN) PAGE_DOWN        &mt LC(END) END     &kp F10
@@ -99,7 +99,7 @@
     };
 
     MOUSE {
-      display-name = "Mouse buttons";
+      display-name = "Mouse";
       bindings = <
       __        __        __        __         __            __        __         __        __        __
       __        __     __     __      __            &click_paste        &mkp LCLK      &mkp RCLK     &mkp MCLK     __
@@ -110,7 +110,7 @@
     };
 
     SCROLL {
-      display-name = "Scroll with trackball";
+      display-name = "Scroll";
       bindings = <
       __        __        __        __         __            __        __         __        __        __
       __        __        __        __         __            __        __         __        __        __
@@ -121,7 +121,7 @@
     };
 
     SLOW {
-      display-name = "Slow trackball movement";
+      display-name = "Slow movement";
       bindings = <
       __        __        __        __         __            __        __         __        __        __
       __        __        __        __         __            __        __         __        __        __
@@ -132,7 +132,7 @@
     };
 
     SLSC {
-      display-name = "Slow scrolling with trackball";
+      display-name = "Slow scroll";
       bindings = <
       __        __        __        __         __            __        __         __        __        __
       __        __        __        __         __            __        __         __        __        __
@@ -143,7 +143,7 @@
     };
 
     SYS {
-      display-name = "Still not sure; will put system bindings here.";
+      display-name = "System";
       bindings = <
       __        &kp PRINTSCREEN            &kp SCROLLLOCK &kp PAUSE_BREAK                      &kp KP_NUMLOCK            __        __  __  __        __
       __        &bt BT_CLR  &bt BT_PRV  &bt BT_NXT  __            __        __  &out OUT_TOG  &studio_unlock        __
