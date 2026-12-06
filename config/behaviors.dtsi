@@ -115,7 +115,7 @@
       mods = <(MOD_LSFT|MOD_RSFT)>;
     };
 
-    /* Sticky shift + Layer on hold
+    /* Sticky shift + Layer on hold */
     stickytap: stickytap {
       compatible = "zmk,behavior-hold-tap";
       bindings = <&mo>, <&sk>;
