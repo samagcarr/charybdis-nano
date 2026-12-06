@@ -9,8 +9,7 @@ draw_config:
   n_columns: 1
   dark_mode: auto
   separate_combo_diagrams: false
-  append_colon_to_layer_header: false
-  draw_key_side: true
+  draw_key_sides: true
   # svg_extra_style: |
   #   /* Gruvbox Dark Theme for Corne keymap - Portrait orientation */
   #
@@ -120,10 +119,10 @@ draw_config:
 parse_config:
   preprocess: true
   # Should add additional styling to disambiguatenn
-  mark_alternative_layer_activators: true
+  # mark_alternative_layer_activators: true
   zmk_combos: {}
   raw_binding_map: {
     "&bootloader": "Bootloader",
     "&caps_word": "Caps Word",
-    "&mkp": "Click"
+    "&click_paste": "Click Paste"
   }
