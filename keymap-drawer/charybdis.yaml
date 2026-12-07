@@ -259,9 +259,9 @@ layers:
   - PAUSE BREAK
   - KP NUMLOCK
   - {t: ▽, type: trans}
-  - {type: held}
-  - {type: held}
-  - {type: held}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - BT CLR
@@ -285,8 +285,8 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - {type: held}
+  - {type: held}
   - {t: ▽, type: trans}
   Top:
   - '&uc UC_LOGICAL_AND'
@@ -340,11 +340,11 @@ layers:
   - INSERT
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - REWIND
   - PREVIOUS
   - PLAY PAUSE
   - NEXT
-  - {t: ▽, type: trans}
+  - FAST FORWARD
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -352,7 +352,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - BRIGHTNESS DEC
-  - {t: ▽, type: trans}
+  - AL LOCK
   - BRIGHTNESS INC
   - {t: ▽, type: trans}
   - {type: held}
@@ -399,8 +399,6 @@ layers:
 combos:
 - p: [10, 11]
   k: TAB
-- p: [6, 7, 8]
-  k: System
 - p: [30, 31]
   k: Media, misc
 - p: [31, 32]
@@ -408,7 +406,7 @@ combos:
 - p: [33, 34]
   k: Front/Greek
 - p: [32, 33]
-  k: Top
+  k: System
 - p: [31, 34]
   k: Top
 - p: [15, 16]
