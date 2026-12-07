@@ -34,8 +34,8 @@ layers:
   - '&tabtd'
   - {t: '&sentence_space', h: Nums}
   - {t: BACKSPACE, h: Ctl+BACKSPACE, s: DELETE}
-  - {t: ENTER, h: Nums}
-  - {t: LEFT SHIFT, h: Nav}
+  - {t: ENTER, h: Nav}
+  - '&num_word 1'
   Nums:
   - {t: ▽, type: trans}
   - {t: <, s: '>'}
@@ -106,8 +106,8 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
   - {type: held}
+  - {t: ▽, type: trans}
   Mouse:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
