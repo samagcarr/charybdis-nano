@@ -181,9 +181,9 @@
     MEDIA {
       display-name = "Media, misc";
       bindings = <
-      __  __             __          __         __            __        &kp C_VOLUME_DOWN     &kp C_MUTE        &kp C_VOLUME_UP       __
-      __  &kp LG(LS(S))  &kp INSERT  __         __            __        &kp C_PREVIOUS        &kp C_PLAY_PAUSE  &kp C_NEXT            __
-      __  __             __          __         __            __        &kp C_BRIGHTNESS_DEC  __                 &kp C_BRIGHTNESS_INC  __
+      __  __             __          __         __            __            &kp C_VOLUME_DOWN     &kp C_MUTE        &kp C_VOLUME_UP       __
+      __  &kp LG(LS(S))  &kp INSERT  __         __            &kp C_REWIND  &kp C_PREVIOUS        &kp C_PLAY_PAUSE  &kp C_NEXT            &kp C_FAST_FORWARD
+      __  __             __          __         __            __            &kp C_BRIGHTNESS_DEC  &kp C_AL_LOCK     &kp C_BRIGHTNESS_INC  __
       __  __             __
       __  __
       >;
