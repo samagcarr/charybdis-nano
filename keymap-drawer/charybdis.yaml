@@ -440,7 +440,7 @@ combos:
 - p: [3, 13]
   k: _
 - p: [5, 15]
-  k: {t: '$$mdi:alpha-w-box$$', s: CAPSLOCK}
+  k: {t: '&auto_caps_word', s: CAPSLOCK}
 - p: [9, 19]
   k: ''''
 - p: [10, 20]

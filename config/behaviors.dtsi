@@ -222,11 +222,19 @@
       bindings = <&kp LC(V)>, <&kp LG(V)>;
     };
 
+    auto_caps_word: auto_caps_word {
+      compatible = "zmk,behavior-auto-caps-word";
+      #binding-cells = <0>;
+      continue-list = <UNDERSCORE BACKSPACE DELETE>;
+      display-name = "Auto Caps Word";
+      auto-activate-upper-count = <2>;
+    };
+
     /* Existing caps word behaviour on tap + Real caps lock on Shift-tap. Can be
 			 combined into a further mod-tap for layers.  */
     shiftcaps: shiftcaps {
       compatible = "zmk,behavior-mod-morph";
-      bindings = <&caps_word>, <&kp CAPSLOCK>;
+      bindings = <&auto_caps_word>, <&kp CAPSLOCK>;
 
       #binding-cells = <0>;
       mods = <(MOD_LSFT|MOD_RSFT)>;
