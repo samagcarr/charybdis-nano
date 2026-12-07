@@ -177,5 +177,15 @@
       >;
       sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
     };
+    MEDIA {
+      display-name = "Media";
+      bindings = <
+      __        __        __        __         __            __        &kp C_VOLUME_DOWN     &kp C_MUTE        &kp C_VOLUME_UP       __
+      __        __        __        __         __            __        &kp C_PREVIOUS        &kp C_PLAY_PAUSE  &kp C_NEXT            __
+      __        __        __        __         __            __        &kp C_BRIGHTNESS_DEC  &kp K_LOCK        &kp C_BRIGHTNESS_INC  __
+      __        __         __            __        __
+      >;
+      sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
+    };
   };
 };
