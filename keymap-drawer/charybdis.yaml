@@ -32,11 +32,11 @@ layers:
   - {t: ., h: '&mkp MB5'}
   - {t: /, h: Mouse}
   - '&tabtd'
-  - {t: '&sentence_space', h: Numbers}
+  - {t: '&sentence_space', h: Nums}
   - {t: BACKSPACE, h: Ctl+BACKSPACE, s: DELETE}
-  - {t: ENTER, h: Numbers}
-  - {t: LEFT SHIFT, h: Navigation}
-  Numbers:
+  - {t: ENTER, h: Nums}
+  - {t: LEFT SHIFT, h: Nav}
+  Nums:
   - {t: ▽, type: trans}
   - {t: <, s: '>'}
   - {t: (, s: )}
@@ -72,7 +72,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: KP DOT, s: ','}
   - KP 0
-  Navigation:
+  Nav:
   - F2
   - F3
   - '&uptd'
@@ -132,10 +132,10 @@ layers:
   - {type: held}
   - {t: ▽, type: trans}
   - Scroll
-  - Slow movement
+  - Slow
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - Slow movement
+  - Slow
   - Scroll
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -180,7 +180,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  Slow movement:
+  Slow:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -216,7 +216,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  Slow scroll:
+  SlSc:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -252,7 +252,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  System:
+  Sys:
   - '&bat_print'
   - PRINTSCREEN
   - SCROLLLOCK
@@ -288,7 +288,7 @@ layers:
   - {type: held}
   - {type: held}
   - {t: ▽, type: trans}
-  '8':
+  Top:
   - '&uc UC_LOGICAL_AND'
   - '&uc UC_LOGICAL_OR'
   - '&uc UC_INTERSECTION'
@@ -324,7 +324,7 @@ layers:
   - {type: held}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  '9':
+  Media:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -360,7 +360,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  '10':
+  Front:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -396,7 +396,7 @@ layers:
   - {t: ▽, type: trans}
   - {type: held}
   - {type: held}
-  '11':
+  Win:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -445,13 +445,21 @@ combos:
   k: ''''
 - p: [10, 20]
   k: '~'
+- p: [12, 13]
+  k: '~'
+- p: [13, 14]
+  k: '~'
+- p: [15, 16]
+  k: '~'
+- p: [16, 17]
+  k: '~'
 - p: [30, 31]
-  k: '9'
+  k: Media
 - p: [31, 32]
-  k: '8'
+  k: Top
 - p: [33, 34]
-  k: '10'
+  k: Front
 - p: [32, 33]
-  k: System
+  k: Sys
 - p: [31, 34]
-  k: '11'
+  k: Win
