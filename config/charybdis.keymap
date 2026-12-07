@@ -27,7 +27,6 @@
 
 // Tidier inactive keys
 #define __ &trans
-#define CONTINUE_LIST <UNDERSCORE BACKSPACE DELETE MINUS>
 
 &lt {
   tapping-term-ms = <170>; // hold time before a layer-tap activates the layer instead of sending the tap key
@@ -50,6 +49,7 @@
 };
 
 // Defaults for caps-word behaviour
+#define CONTINUE_LIST <UNDERSCORE BACKSPACE DELETE MINUS>
 &caps_word { continue-list = CONTINUE_LIST; };
 &auto_caps_word { continue-list = CONTINUE_LIST; };
 
@@ -97,9 +97,9 @@
       // Eventually split symbols out onto a mirrored layout on the left hand.
       display-name = "Nums";
       bindings = <
-      __  &ltgtmm   &parenmm    &mt LC(DEL) DEL              &kp GRAVE     &kp BACKSLASH &kp N7         &kp N8        &kp KP_N9     &kp EQUAL
-      __  &kp TAB   &sentence_space   &kp ENTER                    &kp APOS      &kp SLASH     &kp N4         &kp N5        &kp N6        &kp MINUS
-      __  &bracemm  &bracketmm  &mt LC(BACKSPACE) BACKSPACE  &kp TILDE     &kp UNDER     &kp N1         &kp N2        &kp N3        &kp KP_MULTIPLY
+      __  &ltgtmm   &parenmm    &mt LC(DEL) DEL              &kp GRAVE     &kp BACKSLASH &kp KP_N7         &kp KP_N8        &kp KP_N9     &kp PLUS
+      __  &kp TAB   &sentence_space   &kp ENTER                    &kp APOS      &kp KP_DIVIDE     &kp KP_N4         &kp KP_N5        &kp KP_N6        &kp MINUS
+      __  &bracemm  &bracketmm  &mt LC(BACKSPACE) BACKSPACE  &kp TILDE     &kp KP_MULTIPLY     &kp KP_N1         &kp KP_N2        &kp KP_N3        &kp EQUAL
       __     __  __
       &sdot  &kp KP_N0
       >;
