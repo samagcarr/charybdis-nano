@@ -365,10 +365,16 @@ combos:
   k: TAB
 - p: [6, 7, 8]
   k: System
-- p: [31, 32]
-  k: Top
 - p: [30, 31]
   k: Media
+- p: [31, 32]
+  k: Top
+- p: [33, 34]
+  k: Top
+- p: [32, 33]
+  k: Top
+- p: [31, 34]
+  k: Top
 - p: [15, 16]
   k: {t: '$$mdi:alpha-w-box$$', s: CAPSLOCK}
 - p: [1, 11]
