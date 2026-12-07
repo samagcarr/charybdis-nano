@@ -32,7 +32,7 @@ layers:
   - {t: ., h: '&mkp MB5'}
   - {t: /, h: Mouse}
   - '&tabtd'
-  - {t: SPACE, h: Numbers}
+  - {t: '&sentence_space', h: Numbers}
   - {t: BACKSPACE, h: Ctl+BACKSPACE, s: DELETE}
   - {t: ENTER, h: Numbers}
   - {t: LEFT SHIFT, h: Navigation}
@@ -319,6 +319,42 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {type: held}
+  - {type: held}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  Media:
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - VOLUME DOWN
+  - MUTE
+  - VOLUME UP
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - PREVIOUS
+  - PLAY PAUSE
+  - NEXT
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - BRIGHTNESS DEC
+  - LOCK
+  - BRIGHTNESS INC
+  - {t: ▽, type: trans}
   - {type: held}
   - {type: held}
   - {t: ▽, type: trans}
@@ -329,8 +365,10 @@ combos:
   k: TAB
 - p: [6, 7, 8]
   k: System
-- p: [30, 31]
+- p: [31, 32]
   k: Top
+- p: [30, 31]
+  k: Media
 - p: [15, 16]
   k: {t: '$$mdi:alpha-w-box$$', s: CAPSLOCK}
 - p: [1, 11]
