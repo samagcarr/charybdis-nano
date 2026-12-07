@@ -313,56 +313,49 @@ path.combo { stroke: #7f7f7f; }
 <text x="75" y="158" class="combo tap">TAB</text>
 </g>
 <g class="combo combopos-1">
-<path d="M938,50 l-50,2" class="combo"/>
-<path d="M938,50 l50,7" class="combo"/>
-<rect rx="6" ry="6" x="924" y="37" width="28" height="26" class="combo"/>
-<a href="#System">
-<text x="938" y="50" class="combo tap layer-activator">System</text>
-</a></g>
-<g class="combo combopos-2">
 <rect rx="6" ry="6" x="363" y="275" width="28" height="26" class="combo"/>
 <a href="#Media-misc">
 <text x="377" y="288" class="combo tap layer-activator">
 <tspan x="377" dy="-0.6em">Media,</tspan><tspan x="377" dy="1.2em">misc</tspan>
 </text>
 </a></g>
-<g class="combo combopos-3">
+<g class="combo combopos-2">
 <rect rx="6" ry="6" x="441" y="289" width="28" height="26" class="combo"/>
 <a href="#Top">
 <text x="455" y="302" class="combo tap layer-activator">Top</text>
 </a></g>
-<g class="combo combopos-4">
+<g class="combo combopos-3">
 <rect rx="6" ry="6" x="656" y="289" width="28" height="26" class="combo"/>
 <text x="670" y="302" class="combo tap">
 <tspan x="670" dy="-0.6em">Front/</tspan><tspan x="670" dy="1.2em">Greek</tspan>
 </text>
 </g>
-<g class="combo combopos-5">
+<g class="combo combopos-4">
 <rect rx="6" ry="6" x="548" y="300" width="28" height="26" class="combo"/>
-<a href="#Top">
-<text x="562" y="313" class="combo tap layer-activator">Top</text>
+<a href="#System">
+<text x="562" y="313" class="combo tap layer-activator">System</text>
 </a></g>
-<g class="combo combopos-6">
+<g class="combo combopos-5">
 <path d="M562,292 l-121,0" class="combo"/>
 <path d="M562,292 l121,0" class="combo"/>
 <rect rx="6" ry="6" x="548" y="279" width="28" height="26" class="combo"/>
 <a href="#Top">
 <text x="562" y="292" class="combo tap layer-activator">Top</text>
 </a></g>
-<g class="combo combopos-7">
+<g class="combo combopos-6">
 <rect rx="6" ry="6" x="811" y="114" width="28" height="26" class="combo"/>
 <use href="#mdi:alpha-w-box" xlink:href="#mdi:alpha-w-box" x="818" y="120" height="14" width="14.0" class="combo tap glyph mdi:alpha-w-box"/>
 <text x="825" y="116" class="combo shifted"><tspan style="font-size: 88%">CAPSLOCK</tspan></text>
 </g>
-<g class="combo combopos-8">
+<g class="combo combopos-7">
 <rect rx="6" ry="6" x="98" y="84" width="28" height="26" class="combo"/>
 <text x="112" y="98" class="combo tap">`</text>
 </g>
-<g class="combo combopos-9">
+<g class="combo combopos-8">
 <rect rx="6" ry="6" x="1036" y="144" width="28" height="26" class="combo"/>
 <text x="1050" y="158" class="combo tap">&#x27;</text>
 </g>
-<g class="combo combopos-10">
+<g class="combo combopos-9">
 <rect rx="6" ry="6" x="248" y="77" width="28" height="26" class="combo"/>
 <text x="262" y="90" class="combo tap">_</text>
 </g>
@@ -530,56 +523,49 @@ path.combo { stroke: #7f7f7f; }
 <text x="75" y="158" class="combo tap">TAB</text>
 </g>
 <g class="combo combopos-1">
-<path d="M938,50 l-50,2" class="combo"/>
-<path d="M938,50 l50,7" class="combo"/>
-<rect rx="6" ry="6" x="924" y="37" width="28" height="26" class="combo"/>
-<a href="#System">
-<text x="938" y="50" class="combo tap layer-activator">System</text>
-</a></g>
-<g class="combo combopos-2">
 <rect rx="6" ry="6" x="363" y="275" width="28" height="26" class="combo"/>
 <a href="#Media-misc">
 <text x="377" y="288" class="combo tap layer-activator">
 <tspan x="377" dy="-0.6em">Media,</tspan><tspan x="377" dy="1.2em">misc</tspan>
 </text>
 </a></g>
-<g class="combo combopos-3">
+<g class="combo combopos-2">
 <rect rx="6" ry="6" x="441" y="289" width="28" height="26" class="combo"/>
 <a href="#Top">
 <text x="455" y="302" class="combo tap layer-activator">Top</text>
 </a></g>
-<g class="combo combopos-4">
+<g class="combo combopos-3">
 <rect rx="6" ry="6" x="656" y="289" width="28" height="26" class="combo"/>
 <text x="670" y="302" class="combo tap">
 <tspan x="670" dy="-0.6em">Front/</tspan><tspan x="670" dy="1.2em">Greek</tspan>
 </text>
 </g>
-<g class="combo combopos-5">
+<g class="combo combopos-4">
 <rect rx="6" ry="6" x="548" y="300" width="28" height="26" class="combo"/>
-<a href="#Top">
-<text x="562" y="313" class="combo tap layer-activator">Top</text>
+<a href="#System">
+<text x="562" y="313" class="combo tap layer-activator">System</text>
 </a></g>
-<g class="combo combopos-6">
+<g class="combo combopos-5">
 <path d="M562,292 l-121,0" class="combo"/>
 <path d="M562,292 l121,0" class="combo"/>
 <rect rx="6" ry="6" x="548" y="279" width="28" height="26" class="combo"/>
 <a href="#Top">
 <text x="562" y="292" class="combo tap layer-activator">Top</text>
 </a></g>
-<g class="combo combopos-7">
+<g class="combo combopos-6">
 <rect rx="6" ry="6" x="811" y="114" width="28" height="26" class="combo"/>
 <use href="#mdi:alpha-w-box" xlink:href="#mdi:alpha-w-box" x="818" y="120" height="14" width="14.0" class="combo tap glyph mdi:alpha-w-box"/>
 <text x="825" y="116" class="combo shifted"><tspan style="font-size: 88%">CAPSLOCK</tspan></text>
 </g>
-<g class="combo combopos-8">
+<g class="combo combopos-7">
 <rect rx="6" ry="6" x="98" y="84" width="28" height="26" class="combo"/>
 <text x="112" y="98" class="combo tap">`</text>
 </g>
-<g class="combo combopos-9">
+<g class="combo combopos-8">
 <rect rx="6" ry="6" x="1036" y="144" width="28" height="26" class="combo"/>
 <text x="1050" y="158" class="combo tap">&#x27;</text>
 </g>
-<g class="combo combopos-10">
+<g class="combo combopos-9">
 <rect rx="6" ry="6" x="248" y="77" width="28" height="26" class="combo"/>
 <text x="262" y="90" class="combo tap">_</text>
 </g>
@@ -740,56 +726,49 @@ path.combo { stroke: #7f7f7f; }
 <text x="75" y="158" class="combo tap">TAB</text>
 </g>
 <g class="combo combopos-1">
-<path d="M938,50 l-50,2" class="combo"/>
-<path d="M938,50 l50,7" class="combo"/>
-<rect rx="6" ry="6" x="924" y="37" width="28" height="26" class="combo"/>
-<a href="#System">
-<text x="938" y="50" class="combo tap layer-activator">System</text>
-</a></g>
-<g class="combo combopos-2">
 <rect rx="6" ry="6" x="363" y="275" width="28" height="26" class="combo"/>
 <a href="#Media-misc">
 <text x="377" y="288" class="combo tap layer-activator">
 <tspan x="377" dy="-0.6em">Media,</tspan><tspan x="377" dy="1.2em">misc</tspan>
 </text>
 </a></g>
-<g class="combo combopos-3">
+<g class="combo combopos-2">
 <rect rx="6" ry="6" x="441" y="289" width="28" height="26" class="combo"/>
 <a href="#Top">
 <text x="455" y="302" class="combo tap layer-activator">Top</text>
 </a></g>
-<g class="combo combopos-4">
+<g class="combo combopos-3">
 <rect rx="6" ry="6" x="656" y="289" width="28" height="26" class="combo"/>
 <text x="670" y="302" class="combo tap">
 <tspan x="670" dy="-0.6em">Front/</tspan><tspan x="670" dy="1.2em">Greek</tspan>
 </text>
 </g>
-<g class="combo combopos-5">
+<g class="combo combopos-4">
 <rect rx="6" ry="6" x="548" y="300" width="28" height="26" class="combo"/>
-<a href="#Top">
-<text x="562" y="313" class="combo tap layer-activator">Top</text>
+<a href="#System">
+<text x="562" y="313" class="combo tap layer-activator">System</text>
 </a></g>
-<g class="combo combopos-6">
+<g class="combo combopos-5">
 <path d="M562,292 l-121,0" class="combo"/>
 <path d="M562,292 l121,0" class="combo"/>
 <rect rx="6" ry="6" x="548" y="279" width="28" height="26" class="combo"/>
 <a href="#Top">
 <text x="562" y="292" class="combo tap layer-activator">Top</text>
 </a></g>
-<g class="combo combopos-7">
+<g class="combo combopos-6">
 <rect rx="6" ry="6" x="811" y="114" width="28" height="26" class="combo"/>
 <use href="#mdi:alpha-w-box" xlink:href="#mdi:alpha-w-box" x="818" y="120" height="14" width="14.0" class="combo tap glyph mdi:alpha-w-box"/>
 <text x="825" y="116" class="combo shifted"><tspan style="font-size: 88%">CAPSLOCK</tspan></text>
 </g>
-<g class="combo combopos-8">
+<g class="combo combopos-7">
 <rect rx="6" ry="6" x="98" y="84" width="28" height="26" class="combo"/>
 <text x="112" y="98" class="combo tap">`</text>
 </g>
-<g class="combo combopos-9">
+<g class="combo combopos-8">
 <rect rx="6" ry="6" x="1036" y="144" width="28" height="26" class="combo"/>
 <text x="1050" y="158" class="combo tap">&#x27;</text>
 </g>
-<g class="combo combopos-10">
+<g class="combo combopos-9">
 <rect rx="6" ry="6" x="248" y="77" width="28" height="26" class="combo"/>
 <text x="262" y="90" class="combo tap">_</text>
 </g>
@@ -964,56 +943,49 @@ path.combo { stroke: #7f7f7f; }
 <text x="75" y="158" class="combo tap">TAB</text>
 </g>
 <g class="combo combopos-1">
-<path d="M938,50 l-50,2" class="combo"/>
-<path d="M938,50 l50,7" class="combo"/>
-<rect rx="6" ry="6" x="924" y="37" width="28" height="26" class="combo"/>
-<a href="#System">
-<text x="938" y="50" class="combo tap layer-activator">System</text>
-</a></g>
-<g class="combo combopos-2">
 <rect rx="6" ry="6" x="363" y="275" width="28" height="26" class="combo"/>
 <a href="#Media-misc">
 <text x="377" y="288" class="combo tap layer-activator">
 <tspan x="377" dy="-0.6em">Media,</tspan><tspan x="377" dy="1.2em">misc</tspan>
 </text>
 </a></g>
-<g class="combo combopos-3">
+<g class="combo combopos-2">
 <rect rx="6" ry="6" x="441" y="289" width="28" height="26" class="combo"/>
 <a href="#Top">
 <text x="455" y="302" class="combo tap layer-activator">Top</text>
 </a></g>
-<g class="combo combopos-4">
+<g class="combo combopos-3">
 <rect rx="6" ry="6" x="656" y="289" width="28" height="26" class="combo"/>
 <text x="670" y="302" class="combo tap">
 <tspan x="670" dy="-0.6em">Front/</tspan><tspan x="670" dy="1.2em">Greek</tspan>
 </text>
 </g>
-<g class="combo combopos-5">
+<g class="combo combopos-4">
 <rect rx="6" ry="6" x="548" y="300" width="28" height="26" class="combo"/>
-<a href="#Top">
-<text x="562" y="313" class="combo tap layer-activator">Top</text>
+<a href="#System">
+<text x="562" y="313" class="combo tap layer-activator">System</text>
 </a></g>
-<g class="combo combopos-6">
+<g class="combo combopos-5">
 <path d="M562,292 l-121,0" class="combo"/>
 <path d="M562,292 l121,0" class="combo"/>
 <rect rx="6" ry="6" x="548" y="279" width="28" height="26" class="combo"/>
 <a href="#Top">
 <text x="562" y="292" class="combo tap layer-activator">Top</text>
 </a></g>
-<g class="combo combopos-7">
+<g class="combo combopos-6">
 <rect rx="6" ry="6" x="811" y="114" width="28" height="26" class="combo"/>
 <use href="#mdi:alpha-w-box" xlink:href="#mdi:alpha-w-box" x="818" y="120" height="14" width="14.0" class="combo tap glyph mdi:alpha-w-box"/>
 <text x="825" y="116" class="combo shifted"><tspan style="font-size: 88%">CAPSLOCK</tspan></text>
 </g>
-<g class="combo combopos-8">
+<g class="combo combopos-7">
 <rect rx="6" ry="6" x="98" y="84" width="28" height="26" class="combo"/>
 <text x="112" y="98" class="combo tap">`</text>
 </g>
-<g class="combo combopos-9">
+<g class="combo combopos-8">
 <rect rx="6" ry="6" x="1036" y="144" width="28" height="26" class="combo"/>
 <text x="1050" y="158" class="combo tap">&#x27;</text>
 </g>
-<g class="combo combopos-10">
+<g class="combo combopos-9">
 <rect rx="6" ry="6" x="248" y="77" width="28" height="26" class="combo"/>
 <text x="262" y="90" class="combo tap">_</text>
 </g>
@@ -1165,56 +1137,49 @@ path.combo { stroke: #7f7f7f; }
 <text x="75" y="158" class="combo tap">TAB</text>
 </g>
 <g class="combo combopos-1">
-<path d="M938,50 l-50,2" class="combo"/>
-<path d="M938,50 l50,7" class="combo"/>
-<rect rx="6" ry="6" x="924" y="37" width="28" height="26" class="combo"/>
-<a href="#System">
-<text x="938" y="50" class="combo tap layer-activator">System</text>
-</a></g>
-<g class="combo combopos-2">
 <rect rx="6" ry="6" x="363" y="275" width="28" height="26" class="combo"/>
 <a href="#Media-misc">
 <text x="377" y="288" class="combo tap layer-activator">
 <tspan x="377" dy="-0.6em">Media,</tspan><tspan x="377" dy="1.2em">misc</tspan>
 </text>
 </a></g>
-<g class="combo combopos-3">
+<g class="combo combopos-2">
 <rect rx="6" ry="6" x="441" y="289" width="28" height="26" class="combo"/>
 <a href="#Top">
 <text x="455" y="302" class="combo tap layer-activator">Top</text>
 </a></g>
-<g class="combo combopos-4">
+<g class="combo combopos-3">
 <rect rx="6" ry="6" x="656" y="289" width="28" height="26" class="combo"/>
 <text x="670" y="302" class="combo tap">
 <tspan x="670" dy="-0.6em">Front/</tspan><tspan x="670" dy="1.2em">Greek</tspan>
 </text>
 </g>
-<g class="combo combopos-5">
+<g class="combo combopos-4">
 <rect rx="6" ry="6" x="548" y="300" width="28" height="26" class="combo"/>
-<a href="#Top">
-<text x="562" y="313" class="combo tap layer-activator">Top</text>
+<a href="#System">
+<text x="562" y="313" class="combo tap layer-activator">System</text>
 </a></g>
-<g class="combo combopos-6">
+<g class="combo combopos-5">
 <path d="M562,292 l-121,0" class="combo"/>
 <path d="M562,292 l121,0" class="combo"/>
 <rect rx="6" ry="6" x="548" y="279" width="28" height="26" class="combo"/>
 <a href="#Top">
 <text x="562" y="292" class="combo tap layer-activator">Top</text>
 </a></g>
-<g class="combo combopos-7">
+<g class="combo combopos-6">
 <rect rx="6" ry="6" x="811" y="114" width="28" height="26" class="combo"/>
 <use href="#mdi:alpha-w-box" xlink:href="#mdi:alpha-w-box" x="818" y="120" height="14" width="14.0" class="combo tap glyph mdi:alpha-w-box"/>
 <text x="825" y="116" class="combo shifted"><tspan style="font-size: 88%">CAPSLOCK</tspan></text>
 </g>
-<g class="combo combopos-8">
+<g class="combo combopos-7">
 <rect rx="6" ry="6" x="98" y="84" width="28" height="26" class="combo"/>
 <text x="112" y="98" class="combo tap">`</text>
 </g>
-<g class="combo combopos-9">
+<g class="combo combopos-8">
 <rect rx="6" ry="6" x="1036" y="144" width="28" height="26" class="combo"/>
 <text x="1050" y="158" class="combo tap">&#x27;</text>
 </g>
-<g class="combo combopos-10">
+<g class="combo combopos-9">
 <rect rx="6" ry="6" x="248" y="77" width="28" height="26" class="combo"/>
 <text x="262" y="90" class="combo tap">_</text>
 </g>
@@ -1366,56 +1331,49 @@ path.combo { stroke: #7f7f7f; }
 <text x="75" y="158" class="combo tap">TAB</text>
 </g>
 <g class="combo combopos-1">
-<path d="M938,50 l-50,2" class="combo"/>
-<path d="M938,50 l50,7" class="combo"/>
-<rect rx="6" ry="6" x="924" y="37" width="28" height="26" class="combo"/>
-<a href="#System">
-<text x="938" y="50" class="combo tap layer-activator">System</text>
-</a></g>
-<g class="combo combopos-2">
 <rect rx="6" ry="6" x="363" y="275" width="28" height="26" class="combo"/>
 <a href="#Media-misc">
 <text x="377" y="288" class="combo tap layer-activator">
 <tspan x="377" dy="-0.6em">Media,</tspan><tspan x="377" dy="1.2em">misc</tspan>
 </text>
 </a></g>
-<g class="combo combopos-3">
+<g class="combo combopos-2">
 <rect rx="6" ry="6" x="441" y="289" width="28" height="26" class="combo"/>
 <a href="#Top">
 <text x="455" y="302" class="combo tap layer-activator">Top</text>
 </a></g>
-<g class="combo combopos-4">
+<g class="combo combopos-3">
 <rect rx="6" ry="6" x="656" y="289" width="28" height="26" class="combo"/>
 <text x="670" y="302" class="combo tap">
 <tspan x="670" dy="-0.6em">Front/</tspan><tspan x="670" dy="1.2em">Greek</tspan>
 </text>
 </g>
-<g class="combo combopos-5">
+<g class="combo combopos-4">
 <rect rx="6" ry="6" x="548" y="300" width="28" height="26" class="combo"/>
-<a href="#Top">
-<text x="562" y="313" class="combo tap layer-activator">Top</text>
+<a href="#System">
+<text x="562" y="313" class="combo tap layer-activator">System</text>
 </a></g>
-<g class="combo combopos-6">
+<g class="combo combopos-5">
 <path d="M562,292 l-121,0" class="combo"/>
 <path d="M562,292 l121,0" class="combo"/>
 <rect rx="6" ry="6" x="548" y="279" width="28" height="26" class="combo"/>
 <a href="#Top">
 <text x="562" y="292" class="combo tap layer-activator">Top</text>
 </a></g>
-<g class="combo combopos-7">
+<g class="combo combopos-6">
 <rect rx="6" ry="6" x="811" y="114" width="28" height="26" class="combo"/>
 <use href="#mdi:alpha-w-box" xlink:href="#mdi:alpha-w-box" x="818" y="120" height="14" width="14.0" class="combo tap glyph mdi:alpha-w-box"/>
 <text x="825" y="116" class="combo shifted"><tspan style="font-size: 88%">CAPSLOCK</tspan></text>
 </g>
-<g class="combo combopos-8">
+<g class="combo combopos-7">
 <rect rx="6" ry="6" x="98" y="84" width="28" height="26" class="combo"/>
 <text x="112" y="98" class="combo tap">`</text>
 </g>
-<g class="combo combopos-9">
+<g class="combo combopos-8">
 <rect rx="6" ry="6" x="1036" y="144" width="28" height="26" class="combo"/>
 <text x="1050" y="158" class="combo tap">&#x27;</text>
 </g>
-<g class="combo combopos-10">
+<g class="combo combopos-9">
 <rect rx="6" ry="6" x="248" y="77" width="28" height="26" class="combo"/>
 <text x="262" y="90" class="combo tap">_</text>
 </g>
@@ -1566,56 +1524,49 @@ path.combo { stroke: #7f7f7f; }
 <text x="75" y="158" class="combo tap">TAB</text>
 </g>
 <g class="combo combopos-1">
-<path d="M938,50 l-50,2" class="combo"/>
-<path d="M938,50 l50,7" class="combo"/>
-<rect rx="6" ry="6" x="924" y="37" width="28" height="26" class="combo"/>
-<a href="#System">
-<text x="938" y="50" class="combo tap layer-activator">System</text>
-</a></g>
-<g class="combo combopos-2">
 <rect rx="6" ry="6" x="363" y="275" width="28" height="26" class="combo"/>
 <a href="#Media-misc">
 <text x="377" y="288" class="combo tap layer-activator">
 <tspan x="377" dy="-0.6em">Media,</tspan><tspan x="377" dy="1.2em">misc</tspan>
 </text>
 </a></g>
-<g class="combo combopos-3">
+<g class="combo combopos-2">
 <rect rx="6" ry="6" x="441" y="289" width="28" height="26" class="combo"/>
 <a href="#Top">
 <text x="455" y="302" class="combo tap layer-activator">Top</text>
 </a></g>
-<g class="combo combopos-4">
+<g class="combo combopos-3">
 <rect rx="6" ry="6" x="656" y="289" width="28" height="26" class="combo"/>
 <text x="670" y="302" class="combo tap">
 <tspan x="670" dy="-0.6em">Front/</tspan><tspan x="670" dy="1.2em">Greek</tspan>
 </text>
 </g>
-<g class="combo combopos-5">
+<g class="combo combopos-4">
 <rect rx="6" ry="6" x="548" y="300" width="28" height="26" class="combo"/>
-<a href="#Top">
-<text x="562" y="313" class="combo tap layer-activator">Top</text>
+<a href="#System">
+<text x="562" y="313" class="combo tap layer-activator">System</text>
 </a></g>
-<g class="combo combopos-6">
+<g class="combo combopos-5">
 <path d="M562,292 l-121,0" class="combo"/>
 <path d="M562,292 l121,0" class="combo"/>
 <rect rx="6" ry="6" x="548" y="279" width="28" height="26" class="combo"/>
 <a href="#Top">
 <text x="562" y="292" class="combo tap layer-activator">Top</text>
 </a></g>
-<g class="combo combopos-7">
+<g class="combo combopos-6">
 <rect rx="6" ry="6" x="811" y="114" width="28" height="26" class="combo"/>
 <use href="#mdi:alpha-w-box" xlink:href="#mdi:alpha-w-box" x="818" y="120" height="14" width="14.0" class="combo tap glyph mdi:alpha-w-box"/>
 <text x="825" y="116" class="combo shifted"><tspan style="font-size: 88%">CAPSLOCK</tspan></text>
 </g>
-<g class="combo combopos-8">
+<g class="combo combopos-7">
 <rect rx="6" ry="6" x="98" y="84" width="28" height="26" class="combo"/>
 <text x="112" y="98" class="combo tap">`</text>
 </g>
-<g class="combo combopos-9">
+<g class="combo combopos-8">
 <rect rx="6" ry="6" x="1036" y="144" width="28" height="26" class="combo"/>
 <text x="1050" y="158" class="combo tap">&#x27;</text>
 </g>
-<g class="combo combopos-10">
+<g class="combo combopos-9">
 <rect rx="6" ry="6" x="248" y="77" width="28" height="26" class="combo"/>
 <text x="262" y="90" class="combo tap">_</text>
 </g>
@@ -1652,14 +1603,17 @@ path.combo { stroke: #7f7f7f; }
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key trans"/>
 <text x="0" y="0" class="key trans tap">▽</text>
 </g>
-<g transform="translate(862, 52)" class="key held keypos-6">
-<rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key held"/>
+<g transform="translate(862, 52)" class="key trans keypos-6">
+<rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key trans"/>
+<text x="0" y="0" class="key trans tap">▽</text>
 </g>
-<g transform="translate(938, 38)" class="key held keypos-7">
-<rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key held"/>
+<g transform="translate(938, 38)" class="key trans keypos-7">
+<rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key trans"/>
+<text x="0" y="0" class="key trans tap">▽</text>
 </g>
-<g transform="translate(1012, 60)" class="key held keypos-8">
-<rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key held"/>
+<g transform="translate(1012, 60)" class="key trans keypos-8">
+<rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key trans"/>
+<text x="0" y="0" class="key trans tap">▽</text>
 </g>
 <g transform="translate(1088, 105)" class="key trans keypos-9">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key trans"/>
@@ -1761,13 +1715,11 @@ path.combo { stroke: #7f7f7f; }
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key trans"/>
 <text x="0" y="0" class="key trans tap">▽</text>
 </g>
-<g transform="translate(494, 313) rotate(20.0)" class="key trans keypos-32">
-<rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key trans"/>
-<text x="0" y="0" class="key trans tap">▽</text>
+<g transform="translate(494, 313) rotate(20.0)" class="key held keypos-32">
+<rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key held"/>
 </g>
-<g transform="translate(631, 313) rotate(-20.0)" class="key trans keypos-33">
-<rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key trans"/>
-<text x="0" y="0" class="key trans tap">▽</text>
+<g transform="translate(631, 313) rotate(-20.0)" class="key held keypos-33">
+<rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key held"/>
 </g>
 <g transform="translate(708, 292) rotate(-10.0)" class="key trans keypos-34">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key trans"/>
@@ -1778,56 +1730,49 @@ path.combo { stroke: #7f7f7f; }
 <text x="75" y="158" class="combo tap">TAB</text>
 </g>
 <g class="combo combopos-1">
-<path d="M938,50 l-50,2" class="combo"/>
-<path d="M938,50 l50,7" class="combo"/>
-<rect rx="6" ry="6" x="924" y="37" width="28" height="26" class="combo"/>
-<a href="#System">
-<text x="938" y="50" class="combo tap layer-activator">System</text>
-</a></g>
-<g class="combo combopos-2">
 <rect rx="6" ry="6" x="363" y="275" width="28" height="26" class="combo"/>
 <a href="#Media-misc">
 <text x="377" y="288" class="combo tap layer-activator">
 <tspan x="377" dy="-0.6em">Media,</tspan><tspan x="377" dy="1.2em">misc</tspan>
 </text>
 </a></g>
-<g class="combo combopos-3">
+<g class="combo combopos-2">
 <rect rx="6" ry="6" x="441" y="289" width="28" height="26" class="combo"/>
 <a href="#Top">
 <text x="455" y="302" class="combo tap layer-activator">Top</text>
 </a></g>
-<g class="combo combopos-4">
+<g class="combo combopos-3">
 <rect rx="6" ry="6" x="656" y="289" width="28" height="26" class="combo"/>
 <text x="670" y="302" class="combo tap">
 <tspan x="670" dy="-0.6em">Front/</tspan><tspan x="670" dy="1.2em">Greek</tspan>
 </text>
 </g>
-<g class="combo combopos-5">
+<g class="combo combopos-4">
 <rect rx="6" ry="6" x="548" y="300" width="28" height="26" class="combo"/>
-<a href="#Top">
-<text x="562" y="313" class="combo tap layer-activator">Top</text>
+<a href="#System">
+<text x="562" y="313" class="combo tap layer-activator">System</text>
 </a></g>
-<g class="combo combopos-6">
+<g class="combo combopos-5">
 <path d="M562,292 l-121,0" class="combo"/>
 <path d="M562,292 l121,0" class="combo"/>
 <rect rx="6" ry="6" x="548" y="279" width="28" height="26" class="combo"/>
 <a href="#Top">
 <text x="562" y="292" class="combo tap layer-activator">Top</text>
 </a></g>
-<g class="combo combopos-7">
+<g class="combo combopos-6">
 <rect rx="6" ry="6" x="811" y="114" width="28" height="26" class="combo"/>
 <use href="#mdi:alpha-w-box" xlink:href="#mdi:alpha-w-box" x="818" y="120" height="14" width="14.0" class="combo tap glyph mdi:alpha-w-box"/>
 <text x="825" y="116" class="combo shifted"><tspan style="font-size: 88%">CAPSLOCK</tspan></text>
 </g>
-<g class="combo combopos-8">
+<g class="combo combopos-7">
 <rect rx="6" ry="6" x="98" y="84" width="28" height="26" class="combo"/>
 <text x="112" y="98" class="combo tap">`</text>
 </g>
-<g class="combo combopos-9">
+<g class="combo combopos-8">
 <rect rx="6" ry="6" x="1036" y="144" width="28" height="26" class="combo"/>
 <text x="1050" y="158" class="combo tap">&#x27;</text>
 </g>
-<g class="combo combopos-10">
+<g class="combo combopos-9">
 <rect rx="6" ry="6" x="248" y="77" width="28" height="26" class="combo"/>
 <text x="262" y="90" class="combo tap">_</text>
 </g>
@@ -2031,56 +1976,49 @@ path.combo { stroke: #7f7f7f; }
 <text x="75" y="158" class="combo tap">TAB</text>
 </g>
 <g class="combo combopos-1">
-<path d="M938,50 l-50,2" class="combo"/>
-<path d="M938,50 l50,7" class="combo"/>
-<rect rx="6" ry="6" x="924" y="37" width="28" height="26" class="combo"/>
-<a href="#System">
-<text x="938" y="50" class="combo tap layer-activator">System</text>
-</a></g>
-<g class="combo combopos-2">
 <rect rx="6" ry="6" x="363" y="275" width="28" height="26" class="combo"/>
 <a href="#Media-misc">
 <text x="377" y="288" class="combo tap layer-activator">
 <tspan x="377" dy="-0.6em">Media,</tspan><tspan x="377" dy="1.2em">misc</tspan>
 </text>
 </a></g>
-<g class="combo combopos-3">
+<g class="combo combopos-2">
 <rect rx="6" ry="6" x="441" y="289" width="28" height="26" class="combo"/>
 <a href="#Top">
 <text x="455" y="302" class="combo tap layer-activator">Top</text>
 </a></g>
-<g class="combo combopos-4">
+<g class="combo combopos-3">
 <rect rx="6" ry="6" x="656" y="289" width="28" height="26" class="combo"/>
 <text x="670" y="302" class="combo tap">
 <tspan x="670" dy="-0.6em">Front/</tspan><tspan x="670" dy="1.2em">Greek</tspan>
 </text>
 </g>
-<g class="combo combopos-5">
+<g class="combo combopos-4">
 <rect rx="6" ry="6" x="548" y="300" width="28" height="26" class="combo"/>
-<a href="#Top">
-<text x="562" y="313" class="combo tap layer-activator">Top</text>
+<a href="#System">
+<text x="562" y="313" class="combo tap layer-activator">System</text>
 </a></g>
-<g class="combo combopos-6">
+<g class="combo combopos-5">
 <path d="M562,292 l-121,0" class="combo"/>
 <path d="M562,292 l121,0" class="combo"/>
 <rect rx="6" ry="6" x="548" y="279" width="28" height="26" class="combo"/>
 <a href="#Top">
 <text x="562" y="292" class="combo tap layer-activator">Top</text>
 </a></g>
-<g class="combo combopos-7">
+<g class="combo combopos-6">
 <rect rx="6" ry="6" x="811" y="114" width="28" height="26" class="combo"/>
 <use href="#mdi:alpha-w-box" xlink:href="#mdi:alpha-w-box" x="818" y="120" height="14" width="14.0" class="combo tap glyph mdi:alpha-w-box"/>
 <text x="825" y="116" class="combo shifted"><tspan style="font-size: 88%">CAPSLOCK</tspan></text>
 </g>
-<g class="combo combopos-8">
+<g class="combo combopos-7">
 <rect rx="6" ry="6" x="98" y="84" width="28" height="26" class="combo"/>
 <text x="112" y="98" class="combo tap">`</text>
 </g>
-<g class="combo combopos-9">
+<g class="combo combopos-8">
 <rect rx="6" ry="6" x="1036" y="144" width="28" height="26" class="combo"/>
 <text x="1050" y="158" class="combo tap">&#x27;</text>
 </g>
-<g class="combo combopos-10">
+<g class="combo combopos-9">
 <rect rx="6" ry="6" x="248" y="77" width="28" height="26" class="combo"/>
 <text x="262" y="90" class="combo tap">_</text>
 </g>
@@ -2248,56 +2186,49 @@ path.combo { stroke: #7f7f7f; }
 <text x="75" y="158" class="combo tap">TAB</text>
 </g>
 <g class="combo combopos-1">
-<path d="M938,50 l-50,2" class="combo"/>
-<path d="M938,50 l50,7" class="combo"/>
-<rect rx="6" ry="6" x="924" y="37" width="28" height="26" class="combo"/>
-<a href="#System">
-<text x="938" y="50" class="combo tap layer-activator">System</text>
-</a></g>
-<g class="combo combopos-2">
 <rect rx="6" ry="6" x="363" y="275" width="28" height="26" class="combo"/>
 <a href="#Media-misc">
 <text x="377" y="288" class="combo tap layer-activator">
 <tspan x="377" dy="-0.6em">Media,</tspan><tspan x="377" dy="1.2em">misc</tspan>
 </text>
 </a></g>
-<g class="combo combopos-3">
+<g class="combo combopos-2">
 <rect rx="6" ry="6" x="441" y="289" width="28" height="26" class="combo"/>
 <a href="#Top">
 <text x="455" y="302" class="combo tap layer-activator">Top</text>
 </a></g>
-<g class="combo combopos-4">
+<g class="combo combopos-3">
 <rect rx="6" ry="6" x="656" y="289" width="28" height="26" class="combo"/>
 <text x="670" y="302" class="combo tap">
 <tspan x="670" dy="-0.6em">Front/</tspan><tspan x="670" dy="1.2em">Greek</tspan>
 </text>
 </g>
-<g class="combo combopos-5">
+<g class="combo combopos-4">
 <rect rx="6" ry="6" x="548" y="300" width="28" height="26" class="combo"/>
-<a href="#Top">
-<text x="562" y="313" class="combo tap layer-activator">Top</text>
+<a href="#System">
+<text x="562" y="313" class="combo tap layer-activator">System</text>
 </a></g>
-<g class="combo combopos-6">
+<g class="combo combopos-5">
 <path d="M562,292 l-121,0" class="combo"/>
 <path d="M562,292 l121,0" class="combo"/>
 <rect rx="6" ry="6" x="548" y="279" width="28" height="26" class="combo"/>
 <a href="#Top">
 <text x="562" y="292" class="combo tap layer-activator">Top</text>
 </a></g>
-<g class="combo combopos-7">
+<g class="combo combopos-6">
 <rect rx="6" ry="6" x="811" y="114" width="28" height="26" class="combo"/>
 <use href="#mdi:alpha-w-box" xlink:href="#mdi:alpha-w-box" x="818" y="120" height="14" width="14.0" class="combo tap glyph mdi:alpha-w-box"/>
 <text x="825" y="116" class="combo shifted"><tspan style="font-size: 88%">CAPSLOCK</tspan></text>
 </g>
-<g class="combo combopos-8">
+<g class="combo combopos-7">
 <rect rx="6" ry="6" x="98" y="84" width="28" height="26" class="combo"/>
 <text x="112" y="98" class="combo tap">`</text>
 </g>
-<g class="combo combopos-9">
+<g class="combo combopos-8">
 <rect rx="6" ry="6" x="1036" y="144" width="28" height="26" class="combo"/>
 <text x="1050" y="158" class="combo tap">&#x27;</text>
 </g>
-<g class="combo combopos-10">
+<g class="combo combopos-9">
 <rect rx="6" ry="6" x="248" y="77" width="28" height="26" class="combo"/>
 <text x="262" y="90" class="combo tap">_</text>
 </g>
@@ -2449,56 +2380,49 @@ path.combo { stroke: #7f7f7f; }
 <text x="75" y="158" class="combo tap">TAB</text>
 </g>
 <g class="combo combopos-1">
-<path d="M938,50 l-50,2" class="combo"/>
-<path d="M938,50 l50,7" class="combo"/>
-<rect rx="6" ry="6" x="924" y="37" width="28" height="26" class="combo"/>
-<a href="#System">
-<text x="938" y="50" class="combo tap layer-activator">System</text>
-</a></g>
-<g class="combo combopos-2">
 <rect rx="6" ry="6" x="363" y="275" width="28" height="26" class="combo"/>
 <a href="#Media-misc">
 <text x="377" y="288" class="combo tap layer-activator">
 <tspan x="377" dy="-0.6em">Media,</tspan><tspan x="377" dy="1.2em">misc</tspan>
 </text>
 </a></g>
-<g class="combo combopos-3">
+<g class="combo combopos-2">
 <rect rx="6" ry="6" x="441" y="289" width="28" height="26" class="combo"/>
 <a href="#Top">
 <text x="455" y="302" class="combo tap layer-activator">Top</text>
 </a></g>
-<g class="combo combopos-4">
+<g class="combo combopos-3">
 <rect rx="6" ry="6" x="656" y="289" width="28" height="26" class="combo"/>
 <text x="670" y="302" class="combo tap">
 <tspan x="670" dy="-0.6em">Front/</tspan><tspan x="670" dy="1.2em">Greek</tspan>
 </text>
 </g>
-<g class="combo combopos-5">
+<g class="combo combopos-4">
 <rect rx="6" ry="6" x="548" y="300" width="28" height="26" class="combo"/>
-<a href="#Top">
-<text x="562" y="313" class="combo tap layer-activator">Top</text>
+<a href="#System">
+<text x="562" y="313" class="combo tap layer-activator">System</text>
 </a></g>
-<g class="combo combopos-6">
+<g class="combo combopos-5">
 <path d="M562,292 l-121,0" class="combo"/>
 <path d="M562,292 l121,0" class="combo"/>
 <rect rx="6" ry="6" x="548" y="279" width="28" height="26" class="combo"/>
 <a href="#Top">
 <text x="562" y="292" class="combo tap layer-activator">Top</text>
 </a></g>
-<g class="combo combopos-7">
+<g class="combo combopos-6">
 <rect rx="6" ry="6" x="811" y="114" width="28" height="26" class="combo"/>
 <use href="#mdi:alpha-w-box" xlink:href="#mdi:alpha-w-box" x="818" y="120" height="14" width="14.0" class="combo tap glyph mdi:alpha-w-box"/>
 <text x="825" y="116" class="combo shifted"><tspan style="font-size: 88%">CAPSLOCK</tspan></text>
 </g>
-<g class="combo combopos-8">
+<g class="combo combopos-7">
 <rect rx="6" ry="6" x="98" y="84" width="28" height="26" class="combo"/>
 <text x="112" y="98" class="combo tap">`</text>
 </g>
-<g class="combo combopos-9">
+<g class="combo combopos-8">
 <rect rx="6" ry="6" x="1036" y="144" width="28" height="26" class="combo"/>
 <text x="1050" y="158" class="combo tap">&#x27;</text>
 </g>
-<g class="combo combopos-10">
+<g class="combo combopos-9">
 <rect rx="6" ry="6" x="248" y="77" width="28" height="26" class="combo"/>
 <text x="262" y="90" class="combo tap">_</text>
 </g>
