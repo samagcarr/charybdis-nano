@@ -340,11 +340,11 @@ layers:
   - INSERT
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - REWIND
   - PREVIOUS
   - PLAY PAUSE
   - NEXT
-  - {t: ▽, type: trans}
+  - FAST FORWARD
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -352,7 +352,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - BRIGHTNESS DEC
-  - {t: ▽, type: trans}
+  - AL LOCK
   - BRIGHTNESS INC
   - {t: ▽, type: trans}
   - {type: held}
