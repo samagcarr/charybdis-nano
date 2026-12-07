@@ -49,6 +49,34 @@
       key-positions = <10 20>;
     };
 
+    // Easy-to-press horizontal combos
+    combo_df {
+      timeout-ms = <COMBO_TERM>;
+      require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
+      bindings = <&kp TILDE>;
+      key-positions = <12 13>;
+    };
+
+    combo_fg {
+      timeout-ms = <COMBO_TERM>;
+      require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
+      bindings = <&kp TILDE>;
+      key-positions = <13 14>;
+    };
+
+    combo_hj {
+      timeout-ms = <COMBO_TERM>;
+      require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
+      bindings = <&kp TILDE>;
+      key-positions = <15 16>;
+    };
+
+    combo_jk {
+      timeout-ms = <COMBO_TERM>;
+      require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
+      bindings = <&kp TILDE>;
+      key-positions = <16 17>;
+    };
     // Thumb combos
     /* Combos by which pairs of thumb keys they use; from leftmost. */
     combo_thumb_12 {

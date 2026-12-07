@@ -90,7 +90,7 @@
 
     NUMS {
       // Eventually split symbols out onto a mirrored layout on the left hand.
-      display-name = "Numbers";
+      display-name = "Nums";
       bindings = <
       __  &ltgtmm   &parenmm    &mt LC(DEL) DEL              &kp GRAVE     &kp BACKSLASH &kp N7         &kp N8        &kp KP_N9     &kp EQUAL
       __  &kp TAB   &sentence_space   &kp ENTER                    &kp APOS      &kp SLASH     &kp N4         &kp N5        &kp N6        &kp MINUS
@@ -101,7 +101,7 @@
     };
 
     FUNC {
-      display-name = "Navigation";
+      display-name = "Nav";
       bindings = <
       &kp F2        &kp F3        &uptd        &kp F4         &kp F5            &kp F6        &kp F7         &mt LC(PAGE_UP) PAGE_UP        &kp F8        &kp F9
       &kp F1  &lefttd    &downtd    &righttd     __          __      &mt LC(HOME) HOME      &mt LC(PAGE_DOWN) PAGE_DOWN        &mt LC(END) END     &kp F10
@@ -134,7 +134,7 @@
     };
 
     SLOW {
-      display-name = "Slow movement";
+      display-name = "Slow";
       bindings = <
       __        __        __        __         __            __        __         __        __        __
       __        __        __        __         __            __        __         __        __        __
@@ -145,7 +145,7 @@
     };
 
     SLSC {
-      display-name = "Slow scroll";
+      display-name = "SlSc";
       bindings = <
       __        __        __        __         __            __        __         __        __        __
       __        __        __        __         __            __        __         __        __        __
@@ -156,7 +156,7 @@
     };
 
     SYS {
-      display-name = "System";
+      display-name = "Sys";
       bindings = <
       &bat_print  &kp PRINTSCREEN  &kp SCROLLLOCK  &kp PAUSE_BREAK  &kp KP_NUMLOCK            __        __  __            __              __
       __          &bt BT_CLR       &bt BT_PRV      &bt BT_NXT       __                        __        __  &out OUT_TOG  &studio_unlock  __
@@ -167,7 +167,7 @@
     };
 
     TOP {
-      /* display-name = "Top"; */
+      display-name = "Top";
       bindings = <
       &uc UC_LOGICAL_AND                      &uc UC_LOGICAL_OR                         &uc UC_INTERSECTION  &uc UC_UNION                   &uc UC_SUBSET_OF        &uc UC_SUPERSET_OF            &uc UC_FOR_ALL                   &uc UC_INFINITY          &uc UC_THERE_EXISTS        &uc UC_PARTIAL_DIFFERENTIAL
       &uc UC_UP_TACK                          &uc UC_DOWN_TACK                          &uc UC_RIGHT_TACK    &uc UC_LEFT_TACK               &uc UC_UPWARDS_ARROW    &uc UC_DOWNWARDS_ARROW        &uc UC_LEFTWARDS_ARROW           &uc UC_RIGHTWARDS_ARROW  &uc UC_LEFT_RIGHT_ARROW    __
@@ -179,7 +179,7 @@
     };
 
     MEDIA {
-      /* display-name = "Media, misc"; */
+      display-name = "Media";
       bindings = <
       __  __             __          __         __            __            &kp C_VOLUME_DOWN     &kp C_MUTE        &kp C_VOLUME_UP       __
       __  &kp LG(LS(S))  &kp INSERT  __         __            &kp C_REWIND  &kp C_PREVIOUS        &kp C_PLAY_PAUSE  &kp C_NEXT            &kp C_FAST_FORWARD
@@ -191,7 +191,7 @@
     };
 
     FRONT {
-      /* display-name = "Front/Greek"; */
+      display-name = "Front";
       bindings = <
       __        __        __        __         __            __        __         __        __        __
       __        __        __        __         __            __        __         __        __        __
@@ -202,7 +202,7 @@
     };
 
     WIN {
-      /* display-name = "Windows"; */
+      display-name = "Win";
       bindings = <
       __        __        __        __         __            __        __         __        __        __
       __        __        __        __         __            __        __         __        __        __
