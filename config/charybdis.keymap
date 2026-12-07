@@ -81,7 +81,7 @@
       // 20-29
       &lt MOUSE Z      &kp X         &kp C          &kp V          &kp B             &kp N         &kp M          &mouse_tap MB4 COMMA     &mouse_tap MB5 PERIOD       &lt MOUSE SLASH
       // 30-32
-      &tabtd     &lt NUMS SPACE    &backspace_tap 0 0
+      &tabtd     &spht NUMS 0    &backspace_tap 0 0
       // 33-34
       &lt NUMS ENTER    &stickytap FUNC LEFT_SHIFT
       >;

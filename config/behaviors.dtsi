@@ -127,6 +127,17 @@
       flavor = "tap-preferred";
     };
 
+    /* Sentence space on press, layer on hold */
+    spht: space_layer_tap {
+      compatible = "zmk,behavior-hold-tap";
+      bindings = <&mo>, <&sentence_space>;
+
+      #binding-cells = <2>;
+      tapping-term-ms = <170>;
+      quick-tap-ms = <100>;
+      flavor = "tap-preferred";
+    };
+
     /* Parens, brackets, etc. as mod-morph pairs; shift to close.*/
     bracketmm: bracketmm {
       compatible = "zmk,behavior-mod-morph";
