@@ -397,7 +397,7 @@ layers:
   - {type: held}
   - {type: held}
 combos:
-- p: [10, 11]
+- p: [0, 10]
   k: TAB
 - p: [30, 31]
   k: Media, misc
@@ -409,11 +409,11 @@ combos:
   k: System
 - p: [31, 34]
   k: Top
-- p: [15, 16]
+- p: [5, 15]
   k: {t: '$$mdi:alpha-w-box$$', s: CAPSLOCK}
 - p: [1, 11]
   k: '`'
-- p: [19, 18]
+- p: [9, 19]
   k: ''''
 - p: [3, 13]
   k: _
