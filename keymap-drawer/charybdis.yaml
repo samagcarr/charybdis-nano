@@ -288,7 +288,7 @@ layers:
   - {type: held}
   - {type: held}
   - {t: ▽, type: trans}
-  Top:
+  '8':
   - '&uc UC_LOGICAL_AND'
   - '&uc UC_LOGICAL_OR'
   - '&uc UC_INTERSECTION'
@@ -324,7 +324,7 @@ layers:
   - {type: held}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  Media, misc:
+  '9':
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -360,7 +360,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  Front/Greek:
+  '10':
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -395,25 +395,63 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {type: held}
+  - {type: held}
+  '11':
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {type: held}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   - {type: held}
 combos:
 - p: [0, 10]
   k: TAB
+- p: [1, 11]
+  k: '`'
+- p: [3, 13]
+  k: _
+- p: [5, 15]
+  k: {t: '$$mdi:alpha-w-box$$', s: CAPSLOCK}
+- p: [9, 19]
+  k: ''''
+- p: [10, 20]
+  k: '~'
 - p: [30, 31]
-  k: Media, misc
+  k: '9'
 - p: [31, 32]
-  k: Top
+  k: '8'
 - p: [33, 34]
-  k: Front/Greek
+  k: '10'
 - p: [32, 33]
   k: System
 - p: [31, 34]
-  k: Top
-- p: [5, 15]
-  k: {t: '$$mdi:alpha-w-box$$', s: CAPSLOCK}
-- p: [1, 11]
-  k: '`'
-- p: [9, 19]
-  k: ''''
-- p: [3, 13]
-  k: _
+  k: '11'
