@@ -167,7 +167,7 @@
     };
 
     TOP {
-      display-name = "Top";
+      /* display-name = "Top"; */
       bindings = <
       &uc UC_LOGICAL_AND                      &uc UC_LOGICAL_OR                         &uc UC_INTERSECTION  &uc UC_UNION                   &uc UC_SUBSET_OF        &uc UC_SUPERSET_OF            &uc UC_FOR_ALL                   &uc UC_INFINITY          &uc UC_THERE_EXISTS        &uc UC_PARTIAL_DIFFERENTIAL
       &uc UC_UP_TACK                          &uc UC_DOWN_TACK                          &uc UC_RIGHT_TACK    &uc UC_LEFT_TACK               &uc UC_UPWARDS_ARROW    &uc UC_DOWNWARDS_ARROW        &uc UC_LEFTWARDS_ARROW           &uc UC_RIGHTWARDS_ARROW  &uc UC_LEFT_RIGHT_ARROW    __
@@ -179,7 +179,7 @@
     };
 
     MEDIA {
-      display-name = "Media, misc";
+      /* display-name = "Media, misc"; */
       bindings = <
       __  __             __          __         __            __            &kp C_VOLUME_DOWN     &kp C_MUTE        &kp C_VOLUME_UP       __
       __  &kp LG(LS(S))  &kp INSERT  __         __            &kp C_REWIND  &kp C_PREVIOUS        &kp C_PLAY_PAUSE  &kp C_NEXT            &kp C_FAST_FORWARD
@@ -191,7 +191,18 @@
     };
 
     FRONT {
-      display-name = "Front/Greek";
+      /* display-name = "Front/Greek"; */
+      bindings = <
+      __        __        __        __         __            __        __         __        __        __
+      __        __        __        __         __            __        __         __        __        __
+      __        __        __        __         __            __        __         __        __        __
+      __        __         __            __        __
+      >;
+      sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
+    };
+
+    WIN {
+      /* display-name = "Windows"; */
       bindings = <
       __        __        __        __         __            __        __         __        __        __
       __        __        __        __         __            __        __         __        __        __
