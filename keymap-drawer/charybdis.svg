@@ -316,7 +316,7 @@ path.combo { stroke: #7f7f7f; }
 <g transform="translate(417, 292) rotate(10.0)" class="key keypos-31">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key side"/>
 <rect rx="4" ry="4" x="-30" y="-34" width="59" height="59" class="key"/>
-<text x="0" y="-4" class="key tap">SPACE</text>
+<text x="0" y="-4" class="key tap"><tspan style="font-size: 64%">&amp;sentence_…</tspan></text>
 <a href="#Numbers">
 <text x="0" y="34" class="key hold layer-activator">Numbers</text>
 </a></g>
@@ -449,7 +449,7 @@ path.combo { stroke: #7f7f7f; }
 <g transform="translate(188, 112)" class="key keypos-12">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key side"/>
 <rect rx="4" ry="4" x="-30" y="-34" width="59" height="59" class="key"/>
-<text x="0" y="-4" class="key tap">SPACE</text>
+<text x="0" y="-4" class="key tap"><tspan style="font-size: 64%">&amp;sentence_…</tspan></text>
 </g>
 <g transform="translate(262, 128)" class="key keypos-13">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key side"/>
