@@ -9,7 +9,7 @@ draw_config:
   n_columns: 1
   dark_mode: auto
   separate_combo_diagrams: false
-  draw_key_sides: true
+  # draw_key_sides: true
   # svg_extra_style: |
   #   /* Gruvbox Dark Theme for Corne keymap - Portrait orientation */
   #
