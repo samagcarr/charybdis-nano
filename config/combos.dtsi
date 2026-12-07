@@ -94,20 +94,43 @@
       key-positions = <6 7 8>;
     };
 
-    combo_layer_top {
-      timeout-ms = <COMBO_TERM>;
-      require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
-      bindings = <&mo TOP>;
-      key-positions = <31 32>;
-    };
-
-    combo_layer_media {
+    /* Combos by which pairs of thumb keys they use; from leftmost. */
+    combo_thumb_12 {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
       bindings = <&mo MEDIA>;
       key-positions = <30 31>;
     };
 
+    combo_thumb_23 {
+      timeout-ms = <COMBO_TERM>;
+      require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
+      bindings = <&mo TOP>;
+      key-positions = <31 32>;
+    };
+
+    combo_thumb_45 {
+      timeout-ms = <COMBO_TERM>;
+      require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
+      bindings = <&mo TOP>;
+      key-positions = <33 34>;
+    };
+
+    // Centremost keys
+    combo_thumb_34 {
+      timeout-ms = <COMBO_TERM>;
+      require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
+      bindings = <&mo TOP>;
+      key-positions = <32 33>;
+    };
+
+    // Middle key on left thumb, right key on right thumb.
+    combo_thumb_25 {
+      timeout-ms = <COMBO_TERM>;
+      require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
+      bindings = <&mo TOP>;
+      key-positions = <31 34>;
+    };
 
         /* combo_layer_dan { */
         /*     timeout-ms = <COMBO_TERM>; */
