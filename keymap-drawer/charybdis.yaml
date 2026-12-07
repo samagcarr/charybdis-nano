@@ -32,7 +32,7 @@ layers:
   - {t: ., h: '&mkp MB5'}
   - {t: /, h: Mouse}
   - '&tabtd'
-  - {t: SPACE, h: Numbers}
+  - {t: '&sentence_space', h: Numbers}
   - {t: BACKSPACE, h: Ctl+BACKSPACE, s: DELETE}
   - {t: ENTER, h: Numbers}
   - {t: LEFT SHIFT, h: Navigation}
