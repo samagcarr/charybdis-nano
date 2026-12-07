@@ -11,6 +11,9 @@
 // Auto-capitalize after ". "
 #include <behaviors/sentence_case.dtsi>
 
+// Generic, layer-based version of caps word; used for number layer.
+#include <behaviors/num_word.dtsi>
+
 #define ZMK_POINTING_DEFAULT_SCRL_VAL 150
 #include <dt-bindings/zmk/pointing.h>
 
@@ -83,7 +86,7 @@
       // 30-32
       &tabtd     &spht NUMS 0    &backspace_tap 0 0
       // 33-34
-      &lt NUMS ENTER    &stickytap FUNC LEFT_SHIFT
+      &lt FUNC ENTER    &num_word NUMS
       >;
       sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
     };

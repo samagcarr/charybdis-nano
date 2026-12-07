@@ -42,6 +42,10 @@ manifest:
       remote: urob
       revision: main
 
+    - name: zmk-auto-layer
+      remote: urob
+      revision: main
+
     - name: zmk-dongle-display
       remote: englmaxi
       revision: main
