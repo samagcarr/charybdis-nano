@@ -24,6 +24,9 @@ manifest:
     - name: rafaelromao
       url-base: https://github.com/rafaelromao
 
+    - name: tomori-k
+      url-base: https://github.com/tomori-k
+
   projects:
     - name: zmk
       remote: zmkfirmware
@@ -64,6 +67,10 @@ manifest:
 
     - name: zmk-sentence-case
       remote: rafaelromao
+      revision: main
+
+    - name: zmk-behavior-auto-capsword
+      remote: tomori-k
       revision: main
 
   self:

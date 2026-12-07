@@ -50,7 +50,7 @@
 };
 
 // Defaults for caps-word behaviour
-&caps_word { continue-list = <CONTINUE_LIST>; };
+&caps_word { continue-list = CONTINUE_LIST; };
 
 / {
   macros {
