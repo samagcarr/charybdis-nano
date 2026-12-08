@@ -168,10 +168,11 @@
     SYS {
       display-name = "Sys";
       bindings = <
-      &bat_print  &kp PRINTSCREEN  &kp SCROLLLOCK  &kp PAUSE_BREAK  &kp KP_NUMLOCK            __        __  __            __              __
-      __          &bt BT_CLR       &bt BT_PRV      &bt BT_NXT       __                        __        __  &out OUT_TOG  &studio_unlock  __
-      __        __            __           __           __            __        __  &bootloader   __        __
-      __        __         __                                         __        __
+      &bat_print  &bt BT_SEL 0  &bt BT_SEL 1 &bt BT_SEL 2  __            __        __  __            __              __
+      __          &bt BT_CLR    &bt BT_PRV   &bt BT_NXT    __            __        __  &out OUT_TOG  &studio_unlock  __
+      __          &bt BT_SEL 3  &bootloader  &bt BT_SEL 4  __            __        __  &bootloader   __        __
+      __        __         __
+      __        __
       >;
       sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
     };
@@ -225,9 +226,9 @@
     FUNC {
       display-name = "Func";
       bindings = <
-      __  __  __  __  __    __  &kp F7  &kp F8  &kp F9  &kp F10
-      __  __  __  __  __    __  &kp F4  &kp F5  &kp F6  &kp F11
-      __  __  __  __  __    __  &kp F1  &kp F2  &kp F3  &kp F12
+      __  __  __  __  __    &kp KP_NUMLOCK   &kp F7  &kp F8  &kp F9  &kp F10
+      __  __  __  __  __    &kp SCROLLLOCK   &kp F4  &kp F5  &kp F6  &kp F11
+      __  __  __  __  __    &kp PAUSE_BREAK  &kp F1  &kp F2  &kp F3  &kp F12
       __  __  __
       __  __
       >;
