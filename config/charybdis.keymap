@@ -125,7 +125,7 @@
       __        __        __        __         __            __        __         __        __        __
       __        __     __     __      __            &click_paste        &mkp LCLK      &mkp RCLK     &mkp MCLK     __
       __        __        &mo SCROLL    &mo SLOW      __            __        &mo SLOW     &mo SCROLL     __        __
-      &mkp MCLK        &mkp RCLK         &mkp LCLK
+      __        __    __
       __        __
       >;
       sensor-bindings = <&scroll_encoder>;
