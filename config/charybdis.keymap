@@ -192,10 +192,10 @@
     MEDIA {
       display-name = "Media";
       bindings = <
-      __  __             __          __         __            __            &kp C_VOLUME_DOWN     &kp C_MUTE        &kp C_VOLUME_UP       __
-      __  &kp LG(LS(S))  &kp INSERT  __         __            &kp C_REWIND  &kp C_PREVIOUS        &kp C_PLAY_PAUSE  &kp C_NEXT            &kp C_FAST_FORWARD
-      __  __             __          __         __            __            &kp C_BRIGHTNESS_DEC  &kp C_AL_LOCK     &kp C_BRIGHTNESS_INC  __
-      __  __             __
+      __  __  __  __  __    __            &kp C_VOLUME_DOWN     &kp C_MUTE        &kp C_VOLUME_UP       __
+      __  __  __  __  __    &kp C_REWIND  &kp C_PREVIOUS        &kp C_PLAY_PAUSE  &kp C_NEXT            &kp C_FAST_FORWARD
+      __  __  __  __  __    __            &kp C_BRIGHTNESS_DEC  __                &kp C_BRIGHTNESS_INC  __
+      __  __  __
       __  __
       >;
       sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
@@ -226,9 +226,9 @@
     FUNC {
       display-name = "Func";
       bindings = <
-      __  __  __  __  &kp PRINTSCREEN    &kp KP_NUMLOCK   &kp F7  &kp F8  &kp F9  &kp F10
-      __  __  __  __  __                 &kp SCROLLLOCK   &kp F4  &kp F5  &kp F6  &kp F11
-      __  __  __  __  __                 &kp PAUSE_BREAK  &kp F1  &kp F2  &kp F3  &kp F12
+      __  __             __  __  &kp PRINTSCREEN    &kp KP_NUMLOCK   &kp F7  &kp F8  &kp F9  &kp F10
+      __  &kp LG(LS(S))  __  __  &kp INSERT         &kp SCROLLLOCK   &kp F4  &kp F5  &kp F6  &kp F11
+      __  __             __  __  __                 &kp PAUSE_BREAK  &kp F1  &kp F2  &kp F3  &kp F12
       __  __  __
       __  __
       >;
