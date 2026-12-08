@@ -101,28 +101,28 @@
     combo_4_down {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
-      bindings = <&none>;
+      bindings = <&parenmm>;
       key-positions = <13 23>;
     };
 
     combo_5_down {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
-      bindings = <&none>;
+      bindings = <&ltgtmm>;
       key-positions = <14 24>;
     };
 
     combo_6_down {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
-      bindings = <&none>;
+      bindings = <&bracemm>;
       key-positions = <15 25>;
     };
 
     combo_7_down {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
-      bindings = <&none>;
+      bindings = <&bracketmm>;
       key-positions = <16 26>;
     };
 
