@@ -30,7 +30,7 @@
     combo_4_up {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
-      bindings = <&kp UNDERSCORE>;
+      bindings = <&kp DOLLAR>;
       key-positions = <3 13>;
     };
 
@@ -44,14 +44,35 @@
     combo_6_up {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
-      bindings = <&shiftcaps>;
+      bindings = <&kp CARET>;
       key-positions = <5 15>;
+    };
+
+    combo_7_up {
+      timeout-ms = <COMBO_TERM>;
+      require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
+      bindings = <&kp AMPERSAND>;
+      key-positions = <6 16>;
+    };
+
+    combo_8_up {
+      timeout-ms = <COMBO_TERM>;
+      require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
+      bindings = <&kp ASTERISK>;
+      key-positions = <7 17>;
+    };
+
+    combo_9_up {
+      timeout-ms = <COMBO_TERM>;
+      require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
+      bindings = <&kp UNDERSCORE>;
+      key-positions = <8 18>;
     };
 
     combo_10_up {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
-      bindings = <&kp SINGLE_QUOTE>;
+      bindings = <&kp BACKSLASH>;
       key-positions = <9 19>;
     };
 
@@ -68,6 +89,62 @@
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
       bindings = <&kp GRAVE>;
       key-positions = <11 21>;
+    };
+
+    combo_3_down {
+      timeout-ms = <COMBO_TERM>;
+      require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
+      bindings = <&kp TILDE>;
+      key-positions = <12 22>;
+    };
+
+    combo_4_down {
+      timeout-ms = <COMBO_TERM>;
+      require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
+      bindings = <&kp GRAVE>;
+      key-positions = <13 23>;
+    };
+
+    combo_5_down {
+      timeout-ms = <COMBO_TERM>;
+      require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
+      bindings = <&kp GRAVE>;
+      key-positions = <14 24>;
+    };
+
+    combo_6_down {
+      timeout-ms = <COMBO_TERM>;
+      require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
+      bindings = <&shiftcaps>;
+      key-positions = <15 25>;
+    };
+
+    combo_7_down {
+      timeout-ms = <COMBO_TERM>;
+      require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
+      bindings = <&kp GRAVE>;
+      key-positions = <16 26>;
+    };
+
+    combo_8_down {
+      timeout-ms = <COMBO_TERM>;
+      require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
+      bindings = <&kp BACKSLASH>;
+      key-positions = <17 27>;
+    };
+
+    combo_9_down {
+      timeout-ms = <COMBO_TERM>;
+      require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
+      bindings = <&kp DOUBLE_QUOTES>;
+      key-positions = <18 28>;
+    };
+
+    combo_10_down {
+      timeout-ms = <COMBO_TERM>;
+      require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
+      bindings = <&kp APOSTROPHE>;
+      key-positions = <19 29>;
     };
 
     // Easy-to-press horizontal combos
