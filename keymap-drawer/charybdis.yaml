@@ -31,42 +31,42 @@ layers:
   - {t: ',', h: '&mkp MB4'}
   - {t: ., h: '&mkp MB5'}
   - {t: /, h: Mouse}
-  - '&tabtd'
+  - {t: '&tabtd', h: Media}
   - {t: '&sentence_space', h: Nums}
   - {t: BACKSPACE, h: Ctl+BACKSPACE, s: DELETE}
-  - {t: ENTER, h: Nav}
-  - '&num_word 1'
+  - {t: ENTER, h: Func}
+  - {t: '&num_word 1', h: Nav}
   Nums:
   - {t: ▽, type: trans}
-  - {t: <, s: '>'}
-  - {t: (, s: )}
-  - {t: DEL, h: Ctl+DEL}
-  - '`'
   - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - KP DIVIDE
   - KP 7
   - KP 8
   - KP 9
   - KP PLUS
   - {t: ▽, type: trans}
-  - TAB
-  - '&sentence_space'
-  - ENTER
-  - ''''
-  - KP DIVIDE
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - KP MULTIPLY
   - KP 4
   - KP 5
   - KP 6
   - KP MINUS
   - {t: ▽, type: trans}
-  - {t: '{', s: '}'}
-  - {t: '[', s: ']'}
-  - {t: BACKSPACE, h: Ctl+BACKSPACE}
-  - '~'
-  - KP MULTIPLY
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - KP EQUAL
   - KP 1
   - KP 2
   - KP 3
-  - KP EQUAL
+  - KP ENTER
   - {t: ▽, type: trans}
   - {type: held}
   - {t: ▽, type: trans}
@@ -106,8 +106,8 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {type: held}
   - {t: ▽, type: trans}
+  - {type: held}
   Mouse:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -320,10 +320,10 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
   - {type: held}
   - {type: held}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   Media:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -355,9 +355,9 @@ layers:
   - AL LOCK
   - BRIGHTNESS INC
   - {t: ▽, type: trans}
+  - {type: held}
   - {t: ▽, type: trans}
-  - {type: held}
-  - {type: held}
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   Front:
@@ -394,8 +394,8 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - {type: held}
+  - {type: held}
   Win:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -428,10 +428,10 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {type: held}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {type: held}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   Func:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -463,10 +463,10 @@ layers:
   - F2
   - F3
   - F12
-  - {type: held}
-  - {type: held}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {type: held}
   - {t: ▽, type: trans}
 combos:
 - p: [0, 10]
@@ -518,12 +518,12 @@ combos:
 - p: [16, 17]
   k: ''
 - p: [30, 31]
-  k: Func
-- p: [31, 32]
   k: Media
-- p: [33, 34]
+- p: [31, 32]
   k: Top
+- p: [33, 34]
+  k: Front
 - p: [32, 33]
   k: Sys
 - p: [31, 34]
-  k: Win
+  k: Func
