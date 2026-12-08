@@ -226,9 +226,9 @@
     FUNC {
       display-name = "Func";
       bindings = <
-      __  __  __  __  __    &kp KP_NUMLOCK   &kp F7  &kp F8  &kp F9  &kp F10
-      __  __  __  __  __    &kp SCROLLLOCK   &kp F4  &kp F5  &kp F6  &kp F11
-      __  __  __  __  __    &kp PAUSE_BREAK  &kp F1  &kp F2  &kp F3  &kp F12
+      __  __  __  __  &kp PRINTSCREEN    &kp KP_NUMLOCK   &kp F7  &kp F8  &kp F9  &kp F10
+      __  __  __  __  __                 &kp SCROLLLOCK   &kp F4  &kp F5  &kp F6  &kp F11
+      __  __  __  __  __                 &kp PAUSE_BREAK  &kp F1  &kp F2  &kp F3  &kp F12
       __  __  __
       __  __
       >;
