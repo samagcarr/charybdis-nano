@@ -269,8 +269,8 @@ layers:
   - BT NXT
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - OUT TOG
+  - BT PRV
+  - BT NXT
   - '&studio_unlock'
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -279,7 +279,7 @@ layers:
   - {t: BT, h: '4'}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - OUT TOG
   - Bootloader
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
