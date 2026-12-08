@@ -139,9 +139,9 @@ layers:
   - Scroll
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - '&mkp MCLK'
-  - '&mkp RCLK'
-  - '&mkp LCLK'
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   Scroll:
@@ -428,10 +428,10 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
+  - {type: held}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - {type: held}
   Func:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -518,7 +518,7 @@ combos:
 - p: [16, 17]
   k: ''
 - p: [30, 31]
-  k: Media
+  k: Func
 - p: [31, 32]
   k: Top
 - p: [33, 34]
@@ -526,4 +526,4 @@ combos:
 - p: [32, 33]
   k: Sys
 - p: [31, 34]
-  k: Func
+  k: Win
