@@ -139,9 +139,9 @@ layers:
   - Scroll
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - '&mkp MCLK'
-  - '&mkp RCLK'
-  - '&mkp LCLK'
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   Scroll:
@@ -254,10 +254,10 @@ layers:
   - {t: ▽, type: trans}
   Sys:
   - '&bat_print'
-  - PRINTSCREEN
-  - SCROLLLOCK
-  - PAUSE BREAK
-  - KP NUMLOCK
+  - {t: BT, h: '0'}
+  - {t: BT, h: '1'}
+  - {t: BT, h: '2'}
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -274,9 +274,9 @@ layers:
   - '&studio_unlock'
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - {t: BT, h: '3'}
+  - Bootloader
+  - {t: BT, h: '4'}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -428,17 +428,17 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
+  - {type: held}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - {type: held}
   Func:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - KP NUMLOCK
   - F7
   - F8
   - F9
@@ -448,7 +448,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - SCROLLLOCK
   - F4
   - F5
   - F6
@@ -458,7 +458,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - PAUSE BREAK
   - F1
   - F2
   - F3
@@ -518,7 +518,7 @@ combos:
 - p: [16, 17]
   k: ''
 - p: [30, 31]
-  k: Media
+  k: Func
 - p: [31, 32]
   k: Top
 - p: [33, 34]
@@ -526,4 +526,4 @@ combos:
 - p: [32, 33]
   k: Sys
 - p: [31, 34]
-  k: Func
+  k: Win
