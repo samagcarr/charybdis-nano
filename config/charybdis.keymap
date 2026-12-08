@@ -86,9 +86,10 @@
       // 20-29
       &lt MOUSE Z      &kp X         &kp C          &kp V          &kp B             &kp N         &kp M          &mouse_tap MB4 COMMA     &mouse_tap MB5 PERIOD       &lt MOUSE SLASH
       // 30-32
-      &tabtd     &spht NUMS 0    &backspace_tap 0 0
+      &tabtap MEDIA 0
+      &spht NUMS 0    &backspace_tap 0 0
       // 33-34
-      &lt NAV ENTER    &num_word NUMS
+      &lt FUNC ENTER    &numtap NAV NUMS
       >;
       sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
     };
@@ -97,10 +98,10 @@
       // Eventually split symbols out onto a mirrored layout on the left hand.
       display-name = "Nums";
       bindings = <
-      __  __   __         &mt LC(DEL) DEL              __     __               &kp KP_N7         &kp KP_N8        &kp KP_N9        &kp KP_PLUS
-      __  &kp TAB   &sentence_space  &kp ENTER                    __      &kp KP_DIVIDE    &kp KP_N4         &kp KP_N5        &kp KP_N6        &kp KP_MINUS
-      __  __  __       &mt LC(BACKSPACE) BACKSPACE  __     &kp KP_MULTIPLY  &kp KP_N1         &kp KP_N2        &kp KP_N3        &kp KP_EQUAL
-      __     __  __
+      __  __  __  __  __     &kp KP_DIVIDE    &kp KP_N7         &kp KP_N8        &kp KP_N9        &kp KP_PLUS
+      __  __  __  __  __     &kp KP_MULTIPLY  &kp KP_N4         &kp KP_N5        &kp KP_N6        &kp KP_MINUS
+      __  __  __  __  __     &kp KP_EQUAL     &kp KP_N1         &kp KP_N2        &kp KP_N3        &kp KP_ENTER
+      __  __  __
       &sdot  &kp KP_N0
       >;
       sensor-bindings = <&inc_dec_kp C_BRI_UP C_BRI_DN>;

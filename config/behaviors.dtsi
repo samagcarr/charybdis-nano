@@ -127,6 +127,18 @@
       flavor = "tap-preferred";
     };
 
+    /* Num layer on tap, layer on hold */
+    numtap: numtap {
+      compatible = "zmk,behavior-hold-tap";
+      bindings = <&mo>, <&num_word>;
+
+      #binding-cells = <2>;
+      tapping-term-ms = <170>;
+      quick-tap-ms = <100>;
+      flavor = "tap-preferred";
+    };
+
+
     /* Sentence space on press, layer on hold
     Consider adding sticky shift guard behaviour */
     spht: space_layer_tap {
@@ -189,6 +201,18 @@
 			#binding-cells = <0>;
 			bindings = <&lt FUNC LA(TAB)>, <&swapper>;
 		};
+
+    /* tabtd (above) on tap, layer on hold */
+    tabtap: tabtap {
+      compatible = "zmk,behavior-hold-tap";
+      bindings = <&mo>, <&tabtd>;
+
+      #binding-cells = <2>;
+      tapping-term-ms = <170>;
+      quick-tap-ms = <100>;
+      flavor = "tap-preferred";
+    };
+
 
     /* Arrow keys - still a work in progress */
     lefttd: lefttd {

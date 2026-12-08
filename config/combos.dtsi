@@ -180,21 +180,21 @@
     combo_thumb_12 {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
-      bindings = <&mo FUNC>;
+      bindings = <&mo MEDIA>;
       key-positions = <30 31>;
     };
 
     combo_thumb_23 {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
-      bindings = <&mo MEDIA>;
+      bindings = <&mo TOP>;
       key-positions = <31 32>;
     };
 
     combo_thumb_45 {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
-      bindings = <&mo TOP>;
+      bindings = <&mo FRONT>;
       key-positions = <33 34>;
     };
 
@@ -210,7 +210,7 @@
     combo_thumb_25 {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
-      bindings = <&mo WIN>;
+      bindings = <&mo FUNC>;
       key-positions = <31 34>;
     };
   };
