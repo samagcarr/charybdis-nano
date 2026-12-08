@@ -38,10 +38,10 @@ layers:
   - '&num_word 1'
   Nums:
   - {t: ▽, type: trans}
-  - {t: <, s: '>'}
-  - {t: (, s: )}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   - {t: DEL, h: Ctl+DEL}
-  - '`'
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - KP 7
   - KP 8
@@ -51,17 +51,17 @@ layers:
   - TAB
   - '&sentence_space'
   - ENTER
-  - ''''
+  - {t: ▽, type: trans}
   - KP DIVIDE
   - KP 4
   - KP 5
   - KP 6
   - KP MINUS
   - {t: ▽, type: trans}
-  - {t: '{', s: '}'}
-  - {t: '[', s: ']'}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   - {t: BACKSPACE, h: Ctl+BACKSPACE}
-  - '~'
+  - {t: ▽, type: trans}
   - KP MULTIPLY
   - KP 1
   - KP 2
@@ -496,13 +496,13 @@ combos:
 - p: [12, 22]
   k: '`'
 - p: [13, 23]
-  k: ''
+  k: {t: (, s: )}
 - p: [14, 24]
-  k: ''
+  k: {t: <, s: '>'}
 - p: [15, 25]
-  k: ''
+  k: {t: '{', s: '}'}
 - p: [16, 26]
-  k: ''
+  k: {t: '[', s: ']'}
 - p: [17, 27]
   k: ''''
 - p: [18, 28]
