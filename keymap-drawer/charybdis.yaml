@@ -254,10 +254,10 @@ layers:
   - {t: ▽, type: trans}
   Sys:
   - '&bat_print'
-  - PRINTSCREEN
-  - SCROLLLOCK
-  - PAUSE BREAK
-  - KP NUMLOCK
+  - {t: BT, h: '0'}
+  - {t: BT, h: '1'}
+  - {t: BT, h: '2'}
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -269,17 +269,17 @@ layers:
   - BT NXT
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - OUT TOG
+  - BT PRV
+  - BT NXT
   - '&studio_unlock'
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
+  - {t: BT, h: '3'}
+  - Bootloader
+  - {t: BT, h: '4'}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - OUT TOG
   - Bootloader
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -438,7 +438,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - KP NUMLOCK
   - F7
   - F8
   - F9
@@ -448,7 +448,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - SCROLLLOCK
   - F4
   - F5
   - F6
@@ -458,7 +458,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - PAUSE BREAK
   - F1
   - F2
   - F3
