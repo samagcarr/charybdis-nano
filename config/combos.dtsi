@@ -5,7 +5,7 @@
   combos {
     compatible = "zmk,combos";
 
-    // Top+middle combos, by column from left
+    // Top+middle combos, by column from left - number row symbols
     combo_1_up {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
@@ -76,7 +76,7 @@
       key-positions = <9 19>;
     };
 
-    // Middle + bottom combos
+    // Middle + bottom combos - extra symbols, useful keys
     combo_1_down {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
@@ -101,7 +101,7 @@
     combo_4_down {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
-      bindings = <&kp GRAVE>;
+      bindings = <&none>;
       key-positions = <13 23>;
     };
 
@@ -122,14 +122,14 @@
     combo_7_down {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
-      bindings = <&kp GRAVE>;
+      bindings = <&kp none>;
       key-positions = <16 26>;
     };
 
     combo_8_down {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
-      bindings = <&kp BACKSLASH>;
+      bindings = <&kp none>;
       key-positions = <17 27>;
     };
 
