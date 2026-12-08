@@ -180,7 +180,7 @@
     combo_thumb_12 {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
-      bindings = <&mo MEDIA>;
+      bindings = <&mo FUNC>;
       key-positions = <30 31>;
     };
 
@@ -210,7 +210,7 @@
     combo_thumb_25 {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
-      bindings = <&mo FUNC>;
+      bindings = <&mo WIN>;
       key-positions = <31 34>;
     };
   };
