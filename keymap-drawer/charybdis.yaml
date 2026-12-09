@@ -285,9 +285,9 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {type: held}
-  - {type: held}
   - {t: ▽, type: trans}
+  - {type: held}
+  - {type: held}
   Top:
   - '&uc UC_LOGICAL_AND'
   - '&uc UC_LOGICAL_OR'
@@ -394,8 +394,8 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {type: held}
-  - {type: held}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   Win:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -522,7 +522,7 @@ combos:
 - p: [31, 32]
   k: Top
 - p: [33, 34]
-  k: Front
+  k: Sys
 - p: [32, 33]
   k: Sys
 - p: [31, 34]
