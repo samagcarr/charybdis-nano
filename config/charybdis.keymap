@@ -6,7 +6,7 @@
 #include <behaviors/unicode.dtsi> // &uc
 #include <zmk-unicode/keys-extra.h>  // All glyphs except CJK
 
-#include <behaviors/bat_print.dtsi> // &bat_print
+#include <behaviors/bat_print.dtsi> // &bat_print - central, then peripheral
 
 // Auto-capitalize after ". "
 #include <behaviors/sentence_case.dtsi>
