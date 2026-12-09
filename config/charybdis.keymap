@@ -122,11 +122,11 @@
     MOUSE {
       display-name = "Mouse";
       bindings = <
-      __        __        __        __         __            __        __         __        __        __
-      __        __     __     __      __            &click_paste        &mkp LCLK      &mkp RCLK     &mkp MCLK     __
-      __        __        &mo SCROLL    &mo SLOW      __            __        &mo SLOW     &mo SCROLL     __        __
-      __        __    __
-      __        __
+      __  __  __          __        __    __            __         __          __         __
+      __  __  __          __        __    &click_paste  &mkp LCLK  &mkp RCLK   &mkp MCLK  __
+      __  __  &mo SCROLL  &mo SLOW  __    __            &mo SLOW   &mo SCROLL  __         __
+      __  __  __
+      __  __
       >;
       sensor-bindings = <&scroll_encoder>;
     };
@@ -149,7 +149,8 @@
       __        __        __        __         __            __        __         __        __        __
       __        __        __        __         __            __        __         __        __        __
       __        __        __        __         __            __        __         __        __        __
-      __        __         __            __        __
+      __        __        __
+      __        __
       >;
       sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
     };
@@ -160,7 +161,8 @@
       __        __        __        __         __            __        __         __        __        __
       __        __        __        __         __            __        __         __        __        __
       __        __        __        __         __            __        __         __        __        __
-      __        __         __            __        __
+      __        __        __
+      __        __
       >;
       sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
     };
@@ -168,11 +170,11 @@
     SYS {
       display-name = "Sys";
       bindings = <
-      &bat_print  &bt BT_SEL 0  &bt BT_SEL 1 &bt BT_SEL 2  __            __        __             __           __              __
-      __          &bt BT_CLR    &bt BT_PRV   &bt BT_NXT    __            __        &bt BT_PRV    &bt BT_NXT    &studio_unlock  __
-      __          &bt BT_SEL 3  &bootloader  &bt BT_SEL 4  __            __        &out OUT_TOG  &bootloader   __              __
-      __        __         __
-      __        __
+      &bat_print  __          __           __          __            __        __            __           __  __
+      __          &bt BT_CLR  &bt BT_PRV   &bt BT_NXT  __            __        __            __           __  __
+      __          __          &bootloader  __          __            __        &out OUT_TOG  &bootloader  __  __
+      __          __         __
+      __          __
       >;
       sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
     };

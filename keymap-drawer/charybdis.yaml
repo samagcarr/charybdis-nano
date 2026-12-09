@@ -254,9 +254,9 @@ layers:
   - {t: ▽, type: trans}
   Sys:
   - '&bat_print'
-  - {t: BT, h: '0'}
-  - {t: BT, h: '1'}
-  - {t: BT, h: '2'}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -269,14 +269,14 @@ layers:
   - BT NXT
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - BT PRV
-  - BT NXT
-  - '&studio_unlock'
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: BT, h: '3'}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   - Bootloader
-  - {t: BT, h: '4'}
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - OUT TOG
@@ -285,9 +285,9 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
+  - {type: held}
+  - {type: held}
   - {t: ▽, type: trans}
-  - {type: held}
-  - {type: held}
   Top:
   - '&uc UC_LOGICAL_AND'
   - '&uc UC_LOGICAL_OR'
@@ -394,8 +394,8 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - {type: held}
+  - {type: held}
   Win:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -522,7 +522,7 @@ combos:
 - p: [31, 32]
   k: Top
 - p: [33, 34]
-  k: Sys
+  k: Front
 - p: [32, 33]
   k: Sys
 - p: [31, 34]
