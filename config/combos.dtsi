@@ -195,7 +195,7 @@
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
       //      bindings = <&mo FRONT>;
-      bindings = <&mo SYS>;
+      bindings = <&mo FRONT>;
       key-positions = <33 34>;
     };
 
