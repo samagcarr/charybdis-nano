@@ -194,7 +194,8 @@
     combo_thumb_45 {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
-      bindings = <&mo FRONT>;
+      //      bindings = <&mo FRONT>;
+      bindings = <&mo SYS>;
       key-positions = <33 34>;
     };
 
