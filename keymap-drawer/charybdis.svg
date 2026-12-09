@@ -2753,15 +2753,13 @@ path.combo { stroke: #7f7f7f; }
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key trans"/>
 <text x="0" y="0" class="key trans tap">▽</text>
 </g>
-<g transform="translate(112, 135)" class="key keypos-11">
-<rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key"/>
-<text x="0" y="0" class="key tap">
-<tspan x="0" dy="-0.6em">Gui+Sft</tspan><tspan x="0" dy="1.2em">+S</tspan>
-</text>
+<g transform="translate(112, 135)" class="key trans keypos-11">
+<rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key trans"/>
+<text x="0" y="0" class="key trans tap">▽</text>
 </g>
-<g transform="translate(188, 112)" class="key keypos-12">
-<rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key"/>
-<text x="0" y="0" class="key tap">INSERT</text>
+<g transform="translate(188, 112)" class="key trans keypos-12">
+<rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key trans"/>
+<text x="0" y="0" class="key trans tap">▽</text>
 </g>
 <g transform="translate(262, 128)" class="key trans keypos-13">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key trans"/>
@@ -2825,11 +2823,9 @@ path.combo { stroke: #7f7f7f; }
 <tspan x="0" dy="-0.6em" style="font-size: 70%">BRIGHTNESS</tspan><tspan x="0" dy="1.2em" style="font-size: 70%">DEC</tspan>
 </text>
 </g>
-<g transform="translate(938, 188)" class="key keypos-27">
-<rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key"/>
-<text x="0" y="0" class="key tap">
-<tspan x="0" dy="-0.6em">AL</tspan><tspan x="0" dy="1.2em">LOCK</tspan>
-</text>
+<g transform="translate(938, 188)" class="key trans keypos-27">
+<rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key trans"/>
+<text x="0" y="0" class="key trans tap">▽</text>
 </g>
 <g transform="translate(1012, 210)" class="key keypos-28">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key"/>
@@ -3572,9 +3568,11 @@ path.combo { stroke: #7f7f7f; }
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key trans"/>
 <text x="0" y="0" class="key trans tap">▽</text>
 </g>
-<g transform="translate(112, 135)" class="key trans keypos-11">
-<rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key trans"/>
-<text x="0" y="0" class="key trans tap">▽</text>
+<g transform="translate(112, 135)" class="key keypos-11">
+<rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key"/>
+<text x="0" y="0" class="key tap">
+<tspan x="0" dy="-0.6em">Gui+Sft</tspan><tspan x="0" dy="1.2em">+S</tspan>
+</text>
 </g>
 <g transform="translate(188, 112)" class="key trans keypos-12">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key trans"/>
@@ -3584,9 +3582,9 @@ path.combo { stroke: #7f7f7f; }
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key trans"/>
 <text x="0" y="0" class="key trans tap">▽</text>
 </g>
-<g transform="translate(338, 128)" class="key trans keypos-14">
-<rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key trans"/>
-<text x="0" y="0" class="key trans tap">▽</text>
+<g transform="translate(338, 128)" class="key keypos-14">
+<rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key"/>
+<text x="0" y="0" class="key tap">INSERT</text>
 </g>
 <g transform="translate(788, 128)" class="key keypos-15">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key"/>

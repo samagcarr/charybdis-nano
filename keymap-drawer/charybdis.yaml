@@ -336,8 +336,8 @@ layers:
   - VOLUME UP
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - Gui+Sft+S
-  - INSERT
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - REWIND
@@ -352,7 +352,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - BRIGHTNESS DEC
-  - AL LOCK
+  - {t: ▽, type: trans}
   - BRIGHTNESS INC
   - {t: ▽, type: trans}
   - {type: held}
@@ -444,10 +444,10 @@ layers:
   - F9
   - F10
   - {t: ▽, type: trans}
+  - Gui+Sft+S
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - INSERT
   - SCROLLLOCK
   - F4
   - F5
