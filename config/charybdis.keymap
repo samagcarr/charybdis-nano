@@ -14,6 +14,10 @@
 // Generic, layer-based version of caps word; used for number layer. https://github.com/urob/zmk-auto-layer
 #include <behaviors/num_word.dtsi>
 
+// Record macros entirely on keyboard
+#include <behaviors/zbdm.dtsi>
+#include <dt-bindings/zmk/zbdm.h>
+
 #define ZMK_POINTING_DEFAULT_SCRL_VAL 150
 #include <dt-bindings/zmk/pointing.h>
 
@@ -170,7 +174,7 @@
     SYS {
       display-name = "Sys";
       bindings = <
-      &bat_print  __          __           __          __            __        __            __           __  __
+      &bat_print  __          __           __          __            __        &zbdm ZBDM_TOGGLE 0            &zbdm ZBDM_PLAY 0           __  __
       __          &bt BT_CLR  &bt BT_PRV   &bt BT_NXT  __            __        __            __           __  __
       __          __          &bootloader  __          __            __        &out OUT_TOG  &bootloader  __  __
       __          __         __

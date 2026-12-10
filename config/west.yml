@@ -30,6 +30,9 @@ manifest:
     - name: bunnyspa
       url-base: https://github.com/bunnyspa
 
+    - name: zbdm
+      url-base: https://github.com/markfeinstein
+
   projects:
     - name: zmk
       remote: zmkfirmware
@@ -79,6 +82,11 @@ manifest:
     - name: zmk-behavior-auto-capsword
       remote: tomori-k
       revision: main
+
+    - name: zmk-behavior-dynamic-macro
+      remote: zbdm
+      revision: main
+      path: modules/zmk/zmk-behavior-dynamic-macro
 
   self:
     path: config
