@@ -5,6 +5,7 @@
 
 #include <input/processors/threshold.dtsi>
 
+
 / {
 	chosen {
 		zmk,sensors = &sensors;
