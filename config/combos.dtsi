@@ -5,6 +5,29 @@
   combos {
     compatible = "zmk,combos";
 
+    // Gesture combos
+    // Two fingers
+    combo_gesture_two {
+      timeout-ms = <COMBO_TERM>;
+      require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
+      bindings = <&gesture GESTURE_SWIPE2>;
+      key-positions = <12 13>;
+    };
+
+    combo_gesture_three {
+      timeout-ms = <COMBO_TERM>;
+      require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
+      bindings = <&gesture GESTURE_SWIPE3>;
+      key-positions = <11 12 13>;
+    };
+
+    combo_gesture_four {
+      timeout-ms = <COMBO_TERM>;
+      require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
+      bindings = <&gesture GESTURE_SWIPE3>;
+      key-positions = <10 11 12 13>;
+    };
+
     // Top+middle combos, by column from left - number row symbols
     combo_1_up {
       timeout-ms = <COMBO_TERM>;
@@ -147,13 +170,15 @@
       key-positions = <19 29>;
     };
 
-    // Easy-to-press horizontal combos
-    combo_df {
-      timeout-ms = <COMBO_TERM>;
-      require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
-      bindings = <&none>;
-      key-positions = <12 13>;
-    };
+    // Easy-to-press horizontal combos - should add SD, L;
+
+    // replaced by gestures
+    /* combo_df { */
+    /*   timeout-ms = <COMBO_TERM>; */
+    /*   require-prior-idle-ms = <COMBO_PRIOR_IDLE>; */
+    /*   bindings = <&none>; */
+    /*   key-positions = <12 13>; */
+    /* }; */
 
     combo_fg {
       timeout-ms = <COMBO_TERM>;

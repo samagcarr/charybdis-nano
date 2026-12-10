@@ -188,7 +188,7 @@
     swapper: swapper {
       compatible = "zmk,behavior-tri-state";
       #binding-cells = <0>;
-      timeout-ms = <1500>; // Fire behavior x ms after release, *or* when a non-ignored key is pressed
+//      timeout-ms = <1500>; // Fire behavior x ms after release, *or* when a non-ignored key is pressed
       // Ignore tab combo, ctrl, shift, itself
       ignored-key-positions = <10 11 12 13 16 30>;
 

@@ -33,6 +33,9 @@ manifest:
     - name: zbdm
       url-base: https://github.com/markfeinstein
 
+    - name: minhe7735
+      url-base: https://github.com/minhe7735
+
   projects:
     - name: zmk
       remote: zmkfirmware
@@ -87,6 +90,10 @@ manifest:
       remote: zbdm
       revision: main
       path: modules/zmk/zmk-behavior-dynamic-macro
+
+    - name: zmk-trackball-gestures-module
+      remote: minhe7735
+      revision: master
 
   self:
     path: config
