@@ -35,7 +35,7 @@ if CHARYBDIS_TRACKBALL_VARIANTS
     default y
   config ZMK_POINTING
     default y
-  config CONFIG_ZMK_INPUT_PROCESSOR_THRESHOLD
+  config ZMK_INPUT_PROCESSOR_THRESHOLD
     default y
   config SPI
     default y

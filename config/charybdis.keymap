@@ -31,14 +31,14 @@
 &lt {
   tapping-term-ms = <170>; // hold time before a layer-tap activates the layer instead of sending the tap key
   quick-tap-ms = <100>;
-  global-quick-tap;
+  /* global-quick-tap; */
   flavor = "tap-preferred";
 };
 
 // Default mod-tap settings
 &mt {
   quick-tap-ms = <100>;
-  global-quick-tap;
+  /* global-quick-tap; */
   flavor = "tap-preferred";
   tapping-term-ms = <170>;
 };
