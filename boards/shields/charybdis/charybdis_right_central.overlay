@@ -3,6 +3,8 @@
 #include "charybdis_ec11.dtsi"
 #include "split_input.dtsi"
 
+#include <input/processors/threshold.dtsi>
+
 / {
 	chosen {
 		zmk,sensors = &sensors;
@@ -13,6 +15,7 @@
 		device = <&trackball>;
 
 		input-processors = <&zip_xy_scaler 4 5>
+                     , <&threshold 100 1000>
                      , <&zip_temp_layer MOUSE 500>;
 
 		slow {
