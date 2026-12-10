@@ -62,7 +62,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - KP EQUAL
+  - '='
   - KP 1
   - KP 2
   - KP 3
@@ -262,7 +262,7 @@ layers:
   - '&zbdm ZBDM_PLAY 2'
   - '&zbdm ZBDM_PLAY 1'
   - '&zbdm ZBDM_PLAY 0'
-  - '&zbdm ZBDM_CANCEL'
+  - '&zbdm ZBDM_CANCEL 0'
   - {t: ▽, type: trans}
   - BT CLR
   - BT PRV

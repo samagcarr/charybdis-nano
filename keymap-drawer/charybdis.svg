@@ -576,9 +576,7 @@ path.combo { stroke: #7f7f7f; }
 </g>
 <g transform="translate(788, 202)" class="key keypos-25">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key"/>
-<text x="0" y="0" class="key tap">
-<tspan x="0" dy="-0.6em">KP</tspan><tspan x="0" dy="1.2em">EQUAL</tspan>
-</text>
+<text x="0" y="0" class="key tap">=</text>
 </g>
 <g transform="translate(862, 202)" class="key keypos-26">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key"/>
@@ -2288,7 +2286,7 @@ path.combo { stroke: #7f7f7f; }
 <g transform="translate(1088, 105)" class="key keypos-9">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key"/>
 <text x="0" y="0" class="key tap">
-<tspan x="0" dy="-0.6em" style="font-size: 64%">&amp;zbdm</tspan><tspan x="0" dy="1.2em" style="font-size: 64%">ZBDM_CANCEL</tspan>
+<tspan x="0" dy="-1.2em" style="font-size: 64%">&amp;zbdm</tspan><tspan x="0" dy="1.2em" style="font-size: 64%">ZBDM_CANCEL</tspan><tspan x="0" dy="1.2em" style="font-size: 64%">0</tspan>
 </text>
 </g>
 <g transform="translate(38, 180)" class="key trans keypos-10">
