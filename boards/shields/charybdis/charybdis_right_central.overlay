@@ -11,6 +11,15 @@
 		zmk,sensors = &sensors;
 	};
 
+  indicators {
+    compatible = "zmk,indicator-leds";
+
+    caps_lock_indicator: caps_lock {
+      indicator = <HID_INDICATOR_CAPS_LOCK>;
+      leds = <&blue_led>;
+    };
+  };
+
   gesture_processor: gesture_processor {
       compatible = "zmk,input-processor-gesture";
   };
