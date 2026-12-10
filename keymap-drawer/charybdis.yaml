@@ -281,7 +281,7 @@ layers:
   - {t: ▽, type: trans}
   - OUT TOG
   - Bootloader
-  - {t: ▽, type: trans}
+  - '&studio_unlock'
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
