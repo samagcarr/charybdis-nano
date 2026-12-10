@@ -1,3 +1,6 @@
+// Gestures; see combos
+#include <dt-bindings/zmk/trackball_gestures.h>
+
 #define COMBO_TERM 35        // window (ms) for both combo keys to be pressed
 #define COMBO_PRIOR_IDLE 75       // must be idle this long before a combo can trigger (prevents accidental combos while typing)
 
