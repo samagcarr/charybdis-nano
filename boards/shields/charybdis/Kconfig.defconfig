@@ -23,6 +23,8 @@ if CHARYBDIS_ANY_VARIANT
     default 300000
   config ZMK_IDLE_SLEEP_TIMEOUT
     default 1800000
+  config ZMK_USB
+    default y
 # Use higher TX power (+8dBm) on every radio (central and halves) for a
 # stronger split link; power cost is negligible per ZMK's own docs.
   choice BT_CTLR_TX_PWR
