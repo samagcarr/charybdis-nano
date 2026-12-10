@@ -67,7 +67,7 @@ if CHARYBDIS_ALL_DONGLES
     default n
 # Split link BLE connection parameters (dongle <-> peripherals)
 # INT=6 (7.5ms) for fast trackball response when active
-# LATENCY=4: peripheral can sleep up to 4 events when idle (saves battery),
+j# LATENCY=4: peripheral can sleep up to 4 events when idle (saves battery),
 # but wakes immediately when it has trackball/key data to send
   config ZMK_SPLIT_BLE_PREF_INT
     default 6
@@ -116,6 +116,10 @@ if CHARYBDIS_ALL_CENTRALS
     default y
 # Proxy battery levels to connected host devices
   config ZMK_SPLIT_BLE_CENTRAL_BATTERY_LEVEL_PROXY
+    default y
+  config SETTINGS
+    default y
+  config ZMK_ZBDM_PERSIST
     default y
 endif
 
