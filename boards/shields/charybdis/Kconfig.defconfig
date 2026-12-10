@@ -43,7 +43,7 @@ if CHARYBDIS_TRACKBALL_VARIANTS
     default y
   config PMW3610_ALT_INIT_POWER_UP_EXTRA_DELAY_MS
     default 1000
-  config ZMK_TRACKBALL_GESTURE
+  config TRACKBALL_GESTURE
     default y
 endif
 
