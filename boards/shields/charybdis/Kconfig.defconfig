@@ -67,7 +67,7 @@ if CHARYBDIS_ALL_DONGLES
     default n
 # Split link BLE connection parameters (dongle <-> peripherals)
 # INT=6 (7.5ms) for fast trackball response when active
-j# LATENCY=4: peripheral can sleep up to 4 events when idle (saves battery),
+# LATENCY=4: peripheral can sleep up to 4 events when idle (saves battery),
 # but wakes immediately when it has trackball/key data to send
   config ZMK_SPLIT_BLE_PREF_INT
     default 6
