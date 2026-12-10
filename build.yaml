@@ -19,6 +19,9 @@ include:
 
   - board: nice_nano//zmk
     shield: charybdis_right_central
+    snippet: studio-rpc-usb-uart
+    cmake-args: -DCONFIG_ZMK_STUDIO=y
+
 
   # - board: nice_nano//zmk
   #   shield: charybdis_left_encoder
