@@ -18,6 +18,9 @@
 #include <behaviors/zbdm.dtsi>
 #include <dt-bindings/zmk/zbdm.h>
 
+// Gestures; see combos
+#include <dt-bindings/zmk/trackball_gestures.h>
+
 #define ZMK_POINTING_DEFAULT_SCRL_VAL 150
 #include <dt-bindings/zmk/pointing.h>
 

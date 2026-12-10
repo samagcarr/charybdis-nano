@@ -15,6 +15,7 @@
 		device = <&trackball>;
 
 		input-processors = <&zip_xy_scaler 4 5>
+                     , <&gesture_processor>
                      , <&threshold 75 750>
                      , <&zip_temp_layer MOUSE 500>;
 
@@ -29,12 +30,12 @@
 			input-processors = <&zip_xy_transform (INPUT_TRANSFORM_Y_INVERT)>, <&zip_xy_scaler 1 7>, <&zip_xy_to_scroll_mapper>;
 		};
 
-    gesture {
-      layers = <WIN>;
-      input-processors = <&zip_xy_scaler 4 5>
-                       , <&gesture_processor>
-                       ;
-    };
+    // gesture {
+    //   layers = <WIN>;
+    //   input-processors = <&zip_xy_scaler 4 5>
+    //                    , <&gesture_processor>
+    //                    ;
+    // };
 	};
 };
 

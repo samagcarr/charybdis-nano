@@ -469,6 +469,12 @@ layers:
   - {type: held}
   - {t: ▽, type: trans}
 combos:
+- p: [12, 13]
+  k: '&gesture GESTURE_SWIPE2'
+- p: [11, 12, 13]
+  k: '&gesture GESTURE_SWIPE3'
+- p: [10, 11, 12, 13]
+  k: '&gesture GESTURE_SWIPE3'
 - p: [0, 10]
   k: '!'
 - p: [1, 11]
@@ -509,8 +515,6 @@ combos:
   k: '"'
 - p: [19, 29]
   k: TAB
-- p: [12, 13]
-  k: ''
 - p: [13, 14]
   k: ''
 - p: [15, 16]
