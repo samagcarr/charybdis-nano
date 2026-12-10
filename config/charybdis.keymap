@@ -177,7 +177,7 @@
     SYS {
       display-name = "Sys";
       bindings = <
-      __          &zbdm ZBDM_TOGGLE 0  &zbdm ZBDM_TOGGLE 1  &zbdm ZBDM_TOGGLE 2  &zbdm ZBDM_TOGGLE 3    &zbdm ZBDM_PLAY 3  &zbdm ZBDM_PLAY 2  &zbdm ZBDM_PLAY 1  &zbdm ZBDM_PLAY 0  &zbdm ZBDM_CANCEL
+      __          &zbdm ZBDM_TOGGLE 0  &zbdm ZBDM_TOGGLE 1  &zbdm ZBDM_TOGGLE 2  &zbdm ZBDM_TOGGLE 3    &zbdm ZBDM_PLAY 3  &zbdm ZBDM_PLAY 2  &zbdm ZBDM_PLAY 1  &zbdm ZBDM_PLAY 0  &zbdm ZBDM_CANCEL 0
       __          &bt BT_CLR           &bt BT_PRV           &bt BT_NXT           __                     __                 __                 __                 __                 __
       &bat_print  __                   &bootloader          __                   __                     __                 &out OUT_TOG       &bootloader        __                 __
       __          __         __
