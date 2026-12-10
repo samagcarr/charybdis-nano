@@ -123,6 +123,10 @@ if CHARYBDIS_ALL_CENTRALS
     default y
   config ZMK_ZBDM_PERSIST
     default y
+  config ZMK_HID_INDICATORS
+    default y
+  config ZMK_SPLIT_PERIPHERAL_HID_INDICATORS
+    default y
 endif
 
 if SHIELD_CHARYBDIS_RIGHT_CENTRAL
