@@ -11,6 +11,10 @@
 		zmk,sensors = &sensors;
 	};
 
+  gesture_processor: gesture_processor {
+      compatible = "zmk,input-processor-gesture";
+  };
+
 	trackball_listener_local: trackball_listener_local {
 		compatible = "zmk,input-listener";
 		device = <&trackball>;
