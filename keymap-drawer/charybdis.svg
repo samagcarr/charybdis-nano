@@ -2100,45 +2100,63 @@ path.combo { stroke: #7f7f7f; }
 <g transform="translate(30, 2917)" class="layer-Sys">
 <text x="0" y="28" class="label" id="Sys">Sys:</text>
 <g transform="translate(0, 56)">
-<g transform="translate(38, 105)" class="key keypos-0">
+<g transform="translate(38, 105)" class="key trans keypos-0">
+<rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key trans"/>
+<text x="0" y="0" class="key trans tap">▽</text>
+</g>
+<g transform="translate(112, 60)" class="key keypos-1">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key"/>
-<text x="0" y="0" class="key tap"><tspan style="font-size: 70%">&amp;bat_print</tspan></text>
+<text x="0" y="0" class="key tap">
+<tspan x="0" dy="-1.2em" style="font-size: 64%">&amp;zbdm</tspan><tspan x="0" dy="1.2em" style="font-size: 64%">ZBDM_TOGGLE</tspan><tspan x="0" dy="1.2em" style="font-size: 64%">0</tspan>
+</text>
 </g>
-<g transform="translate(112, 60)" class="key trans keypos-1">
-<rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key trans"/>
-<text x="0" y="0" class="key trans tap">▽</text>
+<g transform="translate(188, 38)" class="key keypos-2">
+<rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key"/>
+<text x="0" y="0" class="key tap">
+<tspan x="0" dy="-1.2em" style="font-size: 64%">&amp;zbdm</tspan><tspan x="0" dy="1.2em" style="font-size: 64%">ZBDM_TOGGLE</tspan><tspan x="0" dy="1.2em" style="font-size: 64%">1</tspan>
+</text>
 </g>
-<g transform="translate(188, 38)" class="key trans keypos-2">
-<rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key trans"/>
-<text x="0" y="0" class="key trans tap">▽</text>
+<g transform="translate(262, 52)" class="key keypos-3">
+<rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key"/>
+<text x="0" y="0" class="key tap">
+<tspan x="0" dy="-1.2em" style="font-size: 64%">&amp;zbdm</tspan><tspan x="0" dy="1.2em" style="font-size: 64%">ZBDM_TOGGLE</tspan><tspan x="0" dy="1.2em" style="font-size: 64%">2</tspan>
+</text>
 </g>
-<g transform="translate(262, 52)" class="key trans keypos-3">
-<rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key trans"/>
-<text x="0" y="0" class="key trans tap">▽</text>
+<g transform="translate(338, 52)" class="key keypos-4">
+<rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key"/>
+<text x="0" y="0" class="key tap">
+<tspan x="0" dy="-1.2em" style="font-size: 64%">&amp;zbdm</tspan><tspan x="0" dy="1.2em" style="font-size: 64%">ZBDM_TOGGLE</tspan><tspan x="0" dy="1.2em" style="font-size: 64%">3</tspan>
+</text>
 </g>
-<g transform="translate(338, 52)" class="key trans keypos-4">
-<rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key trans"/>
-<text x="0" y="0" class="key trans tap">▽</text>
+<g transform="translate(788, 52)" class="key keypos-5">
+<rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key"/>
+<text x="0" y="0" class="key tap">
+<tspan x="0" dy="-1.2em" style="font-size: 78%">&amp;zbdm</tspan><tspan x="0" dy="1.2em" style="font-size: 78%">ZBDM_PLAY</tspan><tspan x="0" dy="1.2em" style="font-size: 78%">3</tspan>
+</text>
 </g>
-<g transform="translate(788, 52)" class="key trans keypos-5">
-<rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key trans"/>
-<text x="0" y="0" class="key trans tap">▽</text>
+<g transform="translate(862, 52)" class="key keypos-6">
+<rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key"/>
+<text x="0" y="0" class="key tap">
+<tspan x="0" dy="-1.2em" style="font-size: 78%">&amp;zbdm</tspan><tspan x="0" dy="1.2em" style="font-size: 78%">ZBDM_PLAY</tspan><tspan x="0" dy="1.2em" style="font-size: 78%">2</tspan>
+</text>
 </g>
-<g transform="translate(862, 52)" class="key trans keypos-6">
-<rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key trans"/>
-<text x="0" y="0" class="key trans tap">▽</text>
+<g transform="translate(938, 38)" class="key keypos-7">
+<rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key"/>
+<text x="0" y="0" class="key tap">
+<tspan x="0" dy="-1.2em" style="font-size: 78%">&amp;zbdm</tspan><tspan x="0" dy="1.2em" style="font-size: 78%">ZBDM_PLAY</tspan><tspan x="0" dy="1.2em" style="font-size: 78%">1</tspan>
+</text>
 </g>
-<g transform="translate(938, 38)" class="key trans keypos-7">
-<rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key trans"/>
-<text x="0" y="0" class="key trans tap">▽</text>
+<g transform="translate(1012, 60)" class="key keypos-8">
+<rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key"/>
+<text x="0" y="0" class="key tap">
+<tspan x="0" dy="-1.2em" style="font-size: 78%">&amp;zbdm</tspan><tspan x="0" dy="1.2em" style="font-size: 78%">ZBDM_PLAY</tspan><tspan x="0" dy="1.2em" style="font-size: 78%">0</tspan>
+</text>
 </g>
-<g transform="translate(1012, 60)" class="key trans keypos-8">
-<rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key trans"/>
-<text x="0" y="0" class="key trans tap">▽</text>
-</g>
-<g transform="translate(1088, 105)" class="key trans keypos-9">
-<rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key trans"/>
-<text x="0" y="0" class="key trans tap">▽</text>
+<g transform="translate(1088, 105)" class="key keypos-9">
+<rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key"/>
+<text x="0" y="0" class="key tap">
+<tspan x="0" dy="-0.6em" style="font-size: 64%">&amp;zbdm</tspan><tspan x="0" dy="1.2em" style="font-size: 64%">ZBDM_CANCEL</tspan>
+</text>
 </g>
 <g transform="translate(38, 180)" class="key trans keypos-10">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key trans"/>
@@ -2186,9 +2204,9 @@ path.combo { stroke: #7f7f7f; }
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key trans"/>
 <text x="0" y="0" class="key trans tap">▽</text>
 </g>
-<g transform="translate(38, 255)" class="key trans keypos-20">
-<rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key trans"/>
-<text x="0" y="0" class="key trans tap">▽</text>
+<g transform="translate(38, 255)" class="key keypos-20">
+<rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key"/>
+<text x="0" y="0" class="key tap"><tspan style="font-size: 70%">&amp;bat_print</tspan></text>
 </g>
 <g transform="translate(112, 210)" class="key trans keypos-21">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key trans"/>

@@ -253,16 +253,16 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   Sys:
-  - '&bat_print'
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - '&zbdm ZBDM_TOGGLE 0'
+  - '&zbdm ZBDM_TOGGLE 1'
+  - '&zbdm ZBDM_TOGGLE 2'
+  - '&zbdm ZBDM_TOGGLE 3'
+  - '&zbdm ZBDM_PLAY 3'
+  - '&zbdm ZBDM_PLAY 2'
+  - '&zbdm ZBDM_PLAY 1'
+  - '&zbdm ZBDM_PLAY 0'
+  - '&zbdm ZBDM_CANCEL'
   - {t: ▽, type: trans}
   - BT CLR
   - BT PRV
@@ -273,7 +273,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - '&bat_print'
   - {t: ▽, type: trans}
   - Bootloader
   - {t: ▽, type: trans}
