@@ -39,9 +39,9 @@
     wait-ms = <0>;
     tap-ms = <10>;
     // mode = <1>
-    threshold = <10>
-    // max_threshold = <200>
-    // max_pending_activations = <10>
+    threshold = <10>;
+    // max_threshold = <200>;
+    // max_pending_activations = <10>;
   };
 
 	trackball_listener_local: trackball_listener_local {
