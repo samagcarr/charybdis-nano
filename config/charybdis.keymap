@@ -98,7 +98,7 @@
       // 33-34
       &lt FUNC ENTER    &numtap NAV NUMS
       >;
-      sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
+      // sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
     };
 
     NUMS {
@@ -111,7 +111,7 @@
       __  __  __
       &sdot  &kp KP_N0
       >;
-      sensor-bindings = <&inc_dec_kp C_BRI_UP C_BRI_DN>;
+      // sensor-bindings = <&inc_dec_kp C_BRI_UP C_BRI_DN>;
     };
 
     NAV {
@@ -123,7 +123,7 @@
       __  __   __
       __  __
       >;
-      sensor-bindings = <&scroll_encoder>;
+      // sensor-bindings = <&scroll_encoder>;
     };
 
     MOUSE {
@@ -135,7 +135,7 @@
       __  __  __
       __  __
       >;
-      sensor-bindings = <&scroll_encoder>;
+      // sensor-bindings = <&scroll_encoder>;
     };
 
     SCROLL {
@@ -147,7 +147,7 @@
       __        __         __
       __        __
       >;
-      sensor-bindings = <&inc_dec_kp PG_UP PG_DN>;
+      // sensor-bindings = <&inc_dec_kp PG_UP PG_DN>;
     };
 
     SLOW {
@@ -159,7 +159,7 @@
       __        __        __
       __        __
       >;
-      sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
+      // sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
     };
 
     SLSC {
@@ -171,7 +171,7 @@
       __        __        __
       __        __
       >;
-      sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
+      // sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
     };
 
     SYS {
@@ -183,7 +183,7 @@
       __          __         __
       __          __
       >;
-      sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
+      // sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
     };
 
     TOP {
@@ -195,7 +195,7 @@
       __        __         __
       __        __
       >;
-      sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
+      // sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
     };
 
     MEDIA {
@@ -207,7 +207,7 @@
       __  __  __
       __  __
       >;
-      sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
+      // sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
     };
 
     FRONT {
@@ -219,7 +219,7 @@
       __        __        __
       __        __
       >;
-      sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
+      // sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
     };
 
     WIN {
@@ -231,7 +231,7 @@
       __        __        __
       __        __
       >;
-      sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
+      // sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
     };
 
     FUNC {
@@ -243,7 +243,7 @@
       __  __  __
       __  __
       >;
-      sensor-bindings = <&scroll_encoder>;
+      // sensor-bindings = <&scroll_encoder>;
     };
   };
 };

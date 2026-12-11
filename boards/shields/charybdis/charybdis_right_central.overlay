@@ -43,7 +43,7 @@
     // max_threshold = <200>;
     // max_pending_activations = <10>;
   };
-
+  // Other ideas include Page up/down, windows desktop navigation - could re-implement most gestures for non-USB support.
   zip_brightness_keys: zip_brightness_keys {
     compatible = "zmk,input-processor-keybind";
     #input-processor-cells = <0>;
