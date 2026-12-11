@@ -110,7 +110,20 @@ parse_config:
       shifted: $$mdi:bluetooth-connect$$
       tap: ""
       hold: 5
+    "&bt BT_NXT":
+      shifted: $$mdi:bluetooth-connect$$
+      tap: "Next"
+    "&bt BT_PRV":
+      shifted: $$mdi:bluetooth-connect$$
+      tap: "Prev"
+    "&bt BT_CLR": $$mdi:bluetooth-off$$
     "&out OUT_TOG":
       shifted: $$mdi:usb$$
       tap: $$mdi:toggle-switch$$
       hold: $$mdi:bluetooth$$
+    # Reset
+    "&sys_reset":
+      type: bootloader
+      tap: $$mdi:backup-restore$$
+    "&bootloader":
+      tap: $$mdi:progress-download$$
