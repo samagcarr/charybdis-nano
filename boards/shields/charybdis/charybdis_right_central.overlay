@@ -111,7 +111,7 @@
 
     /* Keep this as the last node, so it can end chains of the layer it is on */
     stop-movement {
-      layers = <NAV MEDIA>;
+      layers = <NAV MEDIA FUNC>;
       input-processors = <&zip_xy_scaler 0 1>
                        ;
     };
