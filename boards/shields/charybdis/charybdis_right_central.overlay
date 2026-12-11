@@ -31,7 +31,6 @@
 
 		input-processors = <&zip_xy_scaler 4 5>
                      , <&gesture_processor>
-/*                     , <&threshold 75 750>*/
                      , <&zip_temp_layer MOUSE 500>
                      ;
 
@@ -45,14 +44,14 @@
 			layers = <SCROLL SLSC>;
 			input-processors = <&zip_xy_transform (INPUT_TRANSFORM_Y_INVERT)>, <&zip_xy_scaler 1 7>, <&zip_xy_to_scroll_mapper>;
 		};
-
-    nav {
-      layers = <NAV>;
-      input-processors = <&zip_xy_scaler 4 5>
-                       , <&zip_keybind_keys>
-                       ;
-    };
 	};
+  trackball_listener_keys: trackball_listener_keys {
+    compatible = "zmk,input-listener";
+    device = <&trackball>;
+    layers = <NAV>;
+    input-processors = <&zip_keybind_keys>
+                     ;
+  };
 };
 
 &default_transform {
