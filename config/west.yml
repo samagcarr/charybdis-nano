@@ -39,6 +39,12 @@ manifest:
     - name: te9no
       url-base: https://github.com/te9no
 
+    - name: zettaface
+      url-base: https://github.com/zettaface
+
+    - name: jlovald
+      url-base: https://github.com/jlovald
+
   projects:
     - name: zmk
       remote: zmkfirmware
@@ -99,7 +105,7 @@ manifest:
       revision: master
 
     - name: zmk-input-processor-keybind
-      remote: te9no
+      remote: zettaface
       revision: main
 
   self:
