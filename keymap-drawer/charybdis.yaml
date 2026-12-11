@@ -273,7 +273,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - '&bat_print'
+  - $$mdi:battery-unknown$$
   - {t: ▽, type: trans}
   - $$mdi:progress-download$$
   - {t: ▽, type: trans}

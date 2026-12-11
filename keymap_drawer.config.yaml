@@ -77,7 +77,6 @@ draw_config:
       font-weight: bold;
       stroke: none;
     }
-
 # Steal from https://github.com/minusfive/knucklehead/blob/main/keymap-drawer/config.yaml
 parse_config:
   preprocess: true
@@ -88,6 +87,7 @@ parse_config:
   raw_binding_map:
     "&caps_word": $$mdi:alpha-w-box$$
     "&click_paste": "Click+Paste"
+    "&bat_print": $$mdi:battery-unknown$$
     "&bt BT_SEL 0":
       shifted: $$mdi:bluetooth-connect$$
       tap: ""
