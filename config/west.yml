@@ -36,6 +36,9 @@ manifest:
     - name: minhe7735
       url-base: https://github.com/minhe7735
 
+    - name: te9no
+      url-base: https://github.com/te9no
+
   projects:
     - name: zmk
       remote: zmkfirmware
@@ -94,6 +97,10 @@ manifest:
     - name: zmk-trackball-gestures-module
       remote: minhe7735
       revision: master
+
+    - name: zmk-input-processor-keybind
+      remote: te9no
+      revision: main
 
   self:
     path: config
