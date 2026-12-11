@@ -51,13 +51,7 @@
       input-processors = <&zip_xy_scaler 4 5>
                        , <&zip_keybind_keys>
                        ;
-
-    // gesture {
-    //   layers = <WIN>;
-    //   input-processors = <&zip_xy_scaler 4 5>
-    //                    , <&gesture_processor>
-    //                    ;
-    // };
+    };
 	};
 };
 

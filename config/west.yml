@@ -42,9 +42,6 @@ manifest:
     - name: zettaface
       url-base: https://github.com/zettaface
 
-    - name: jlovald
-      url-base: https://github.com/jlovald
-
   projects:
     - name: zmk
       remote: zmkfirmware
