@@ -1,4 +1,4 @@
-# Created 2026-12-06 Sun 10:09
+# Created 2026-12-11 Fri 17:31
 #+title: Keyboard
 #+author: Sam Carr
 [[./keymap-drawer/charybdis.svg]]
@@ -56,7 +56,7 @@ There are lots of Interesting ZMK config files and layouts out there. These are 
 - [[https://github.com/Lurieh/zmk-config/blob/main/config/apiaster.keymap][zmk-config/config/apiaster.keymap at main · Lurieh/zmk-config · GitHub]]
 - [[https://github.com/Ikcelaks/keyboard_layouts/blob/main/magic_sturdy/magic_sturdy.md][keyboard_layouts/magic_sturdy/magic_sturdy.md at main · Ikcelaks/keyboard_layouts · GitHub]]
 - [[https://dreymar.colemak.org/layers-extend.html][DreymaR's Big Bag of Kbd Tricks - Extend Extra Extreme]] has smart text editing and window management shortcuts
-- [[https://github.com/englmaxi/zmk-config/tree/main][Single-led indicator]]
+- [[https://github.com/englmaxi/zmk-config/tree/main][Useful single-led indicator]]
 * Features
 - Main layer
   - Repeat key: Left thumb cluster; can be held to repeat things that otherwise
@@ -95,7 +95,7 @@ There are lots of Interesting ZMK config files and layouts out there. These are 
     instead of process​_next, which feels like it should work.
 * Future build notes
 #+name: Build-notes
-At some point, I'm going to reprint my entire keyboard and hopefully install some new features. General principles and inspiration I want to follow include older luxury goods and audio equipment, and hand tools. Lecson (amps) and Fons (turntables) are both worth reviewing, as is this one Japanese brand that made stone-look amp cases with a vertical profile; can't find their name anymore. The Sandbenders, from the /Bridge/ trilogy, offer a good encapsulation:
+At some point, I'm going to reprint my entire keyboard and hopefully install some new features. General principles and inspiration I want to follow include older luxury goods and audio equipment, and hand tools. Lecson (amps) and Fons (turntables) are both worth reviewing, as is the [[https://the-ear.net/review-hardware/47-labs-shigaraki-system-cd-system/][Shigaraki system]] by 47 Laboratory, especially the power bricks. The Sandbenders, from the /Bridge/ trilogy, offer a good encapsulation:
 
 #+begin_quote
 "I like your computer," she said. "It looks like it was made by Indians or something."
