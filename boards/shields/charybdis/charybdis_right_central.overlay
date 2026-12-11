@@ -44,14 +44,21 @@
 			layers = <SCROLL SLSC>;
 			input-processors = <&zip_xy_transform (INPUT_TRANSFORM_Y_INVERT)>, <&zip_xy_scaler 1 7>, <&zip_xy_to_scroll_mapper>;
 		};
+
+    arrows {
+      layers = <NAV>;
+      input-processors = <&zip_xy_scaler 4 5>
+                       , <&zip_keybind_keys>
+                       ;
+       process-next;
+    };
+
+    stop-movement {
+      layers = <NAV>;
+      input-processors = <&zip_xy_scaler 0 1>
+                       ;
+    };
 	};
-  trackball_listener_keys: trackball_listener_keys {
-    compatible = "zmk,input-listener";
-    device = <&trackball>;
-    layers = <NAV>;
-    input-processors = <&zip_keybind_keys>
-                     ;
-  };
 };
 
 &default_transform {
