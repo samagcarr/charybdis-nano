@@ -86,7 +86,6 @@ parse_config:
   zmk_combos: {}
   sticky_label: $$mdi:gesture-tap-hold$$
   raw_binding_map:
-    "&bootloader": "Boot"
     "&caps_word": $$mdi:alpha-w-box$$
     "&click_paste": "Click+Paste"
         # Bluetooth
