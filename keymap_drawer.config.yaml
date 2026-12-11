@@ -149,7 +149,7 @@ parse_config:
     ENTER:
       type: enter
       tap: $$mdi:keyboard-return$$
-    ESC: $$mdi:keyboard-esc$$
+    ESCAPE: $$mdi:keyboard-esc$$
     TAB: $$mdi:keyboard-tab$$
     LS(TAB): $$mdi:keyboard-tab-reverse$$
     SPACE: $$mdi:keyboard-space$$
@@ -168,15 +168,15 @@ parse_config:
 
     # Sound
     C_MUTE: $$mdi:volume-off$$
-    C_VOL_UP: $$mdi:volume-high$$
-    C_VOL_DN: $$mdi:volume-low$$
+    C_VOLUME_UP: $$mdi:volume-high$$
+    C_VOLUME_DOWN: $$mdi:volume-low$$
 
     # Media
     C_NEXT: $$mdi:skip-next$$
-    C_PREV: $$mdi:skip-previous$$
-    C_PP: $$mdi:play-pause$$
-    C_BRI_UP: $$mdi:brightness-5$$
-    C_BRI_DN: $$mdi:brightness-7$$
+    C_PREVIOUS: $$mdi:skip-previous$$
+    C_PLAY_PAUSE: $$mdi:play-pause$$
+    C_BRIGHTNESS_INC: $$mdi:brightness-5$$
+    C_BRIGHTNESS_DEC: $$mdi:brightness-7$$
 
     # System
     C_POWER: $$mdi:power-standby$$
