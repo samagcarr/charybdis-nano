@@ -264,9 +264,9 @@ layers:
   - '&zbdm ZBDM_PLAY 0'
   - '&zbdm ZBDM_CANCEL 0'
   - {t: ▽, type: trans}
-  - BT CLR
-  - BT PRV
-  - BT NXT
+  - $$mdi:bluetooth-off$$
+  - {t: Prev, s: '$$mdi:bluetooth-connect$$'}
+  - {t: Next, s: '$$mdi:bluetooth-connect$$'}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -275,12 +275,12 @@ layers:
   - {t: ▽, type: trans}
   - '&bat_print'
   - {t: ▽, type: trans}
-  - Boot
+  - $$mdi:progress-download$$
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: '$$mdi:toggle-switch$$', h: '$$mdi:bluetooth$$', s: '$$mdi:usb$$'}
-  - Boot
+  - $$mdi:progress-download$$
   - '&studio_unlock'
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
