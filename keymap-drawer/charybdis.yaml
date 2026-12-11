@@ -124,7 +124,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - Click Paste
+  - Click+Paste
   - '&mkp LCLK'
   - '&mkp RCLK'
   - '&mkp MCLK'
@@ -275,12 +275,12 @@ layers:
   - {t: ▽, type: trans}
   - '&bat_print'
   - {t: ▽, type: trans}
-  - Bootloader
+  - Boot
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - OUT TOG
-  - Bootloader
+  - {t: '$$mdi:toggle-switch$$', h: '$$mdi:bluetooth$$', s: '$$mdi:usb$$'}
+  - Boot
   - '&studio_unlock'
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
