@@ -88,7 +88,6 @@ parse_config:
   raw_binding_map:
     "&caps_word": $$mdi:alpha-w-box$$
     "&click_paste": "Click+Paste"
-        # Bluetooth
     "&bt BT_SEL 0":
       shifted: $$mdi:bluetooth-connect$$
       tap: ""
@@ -120,13 +119,11 @@ parse_config:
       shifted: $$mdi:usb$$
       tap: $$mdi:toggle-switch$$
       hold: $$mdi:bluetooth$$
-    # Reset
     "&sys_reset":
       type: bootloader
       tap: $$mdi:backup-restore$$
     "&bootloader":
       tap: $$mdi:progress-download$$
-    # Modifiers - switch to win/unix
     LCTRL: $$mdi:apple-keyboard-control$$
     LALT: $$mdi:apple-keyboard-option$$
     LSHIFT: $$mdi:apple-keyboard-shift$$
@@ -137,15 +134,12 @@ parse_config:
     RSHIFT: $$mdi:apple-keyboard-shift$$
     RSHFT: $$mdi:apple-keyboard-shift$$
     RCMD: $$mdi:apple-keyboard-command$$
-    # Arrows
     UP: $$mdi:arrow-up-bold$$
     DOWN: $$mdi:arrow-down-bold$$
     LEFT: $$mdi:arrow-left-bold$$
     RIGHT: $$mdi:arrow-right-bold$$
     PG_UP: $$mdi:transfer-up$$
     PG_DN: $$mdi:transfer-down$$
-
-    # Whitespace
     ENTER:
       type: enter
       tap: $$mdi:keyboard-return$$
@@ -161,24 +155,16 @@ parse_config:
       tap: $$mdi:backspace$$
     DELETE: $$mdi:backspace-reverse-outline$$
     DEL: $$mdi:backspace-reverse-outline$$
-
-    # Locks
     CAPSLOCK: $$mdi:apple-keyboard-caps$$
     CAPS: $$mdi:apple-keyboard-caps$$
-
-    # Sound
     C_MUTE: $$mdi:volume-off$$
     C_VOLUME_UP: $$mdi:volume-high$$
     C_VOLUME_DOWN: $$mdi:volume-low$$
-
-    # Media
     C_NEXT: $$mdi:skip-next$$
     C_PREVIOUS: $$mdi:skip-previous$$
     C_PLAY_PAUSE: $$mdi:play-pause$$
     C_BRIGHTNESS_INC: $$mdi:brightness-5$$
     C_BRIGHTNESS_DEC: $$mdi:brightness-7$$
-
-    # System
     C_POWER: $$mdi:power-standby$$
     C_AL_LOCK: $$mdi:lock$$
     K_CANCEL: $$mdi:close-box$$
