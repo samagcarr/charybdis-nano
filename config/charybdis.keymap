@@ -36,24 +36,20 @@
 #define __ &trans
 
 &lt {
-  tapping-term-ms = <170>; // hold time before a layer-tap activates the layer instead of sending the tap key
   quick-tap-ms = <100>;
-  /* global-quick-tap; */
   flavor = "tap-preferred";
+  tapping-term-ms = <170>; // hold time before a layer-tap activates the layer instead of sending the tap key
 };
 
 // Default mod-tap settings
 &mt {
   quick-tap-ms = <100>;
-  /* global-quick-tap; */
   flavor = "tap-preferred";
   tapping-term-ms = <170>;
 };
 
-// Default method for inputting unicode:
-&uc {
-  default-mode = <UC_MODE_WIN_COMPOSE>;  // Needs https://github.com/ell1010/wincompose, uses RALT
-};
+// Default method for inputting unicode: Needs https://github.com/ell1010/wincompose, uses RALT
+&uc { default-mode = <UC_MODE_WIN_COMPOSE>; };
 
 // Defaults for caps-word behaviour, num-word layer
 #define CONTINUE_LIST <UNDERSCORE BACKSPACE DELETE MINUS KP_MINUS>

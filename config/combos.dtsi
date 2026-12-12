@@ -36,70 +36,70 @@
     combo_1_up {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
-      bindings = <&kp EXCLAMATION>;
+      bindings = <&mt F1 EXCLAMATION>;
       key-positions = <0 10>;
     };
 
     combo_2_up {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
-      bindings = <&kp AT_SIGN>;
+      bindings = <&mt F2 AT_SIGN>;
       key-positions = <1 11>;
     };
 
     combo_3_up {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
-      bindings = <&kp POUND>;
+      bindings = <&mt F3 POUND>;
       key-positions = <2 12>;
     };
 
     combo_4_up {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
-      bindings = <&kp DOLLAR>;
+      bindings = <&mt F4 DOLLAR>;
       key-positions = <3 13>;
     };
 
     combo_5_up {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
-      bindings = <&kp PERCENT>;
+      bindings = <&mt F5 PERCENT>;
       key-positions = <4 14>;
     };
 
     combo_6_up {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
-      bindings = <&kp CARET>;
+      bindings = <&mt F6 CARET>;
       key-positions = <5 15>;
     };
 
     combo_7_up {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
-      bindings = <&kp AMPERSAND>;
+      bindings = <&mt F7 AMPERSAND>;
       key-positions = <6 16>;
     };
 
     combo_8_up {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
-      bindings = <&kp ASTERISK>;
+      bindings = <&mt F8 ASTERISK>;
       key-positions = <7 17>;
     };
 
     combo_9_up {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
-      bindings = <&kp UNDERSCORE>;
+      bindings = <&mt F9 UNDERSCORE>;
       key-positions = <8 18>;
     };
 
     combo_10_up {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
-      bindings = <&kp BACKSLASH>;
+      bindings = <&mt F10 BACKSLASH>;
       key-positions = <9 19>;
     };
 
@@ -163,14 +163,14 @@
     combo_9_down {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
-      bindings = <&kp DOUBLE_QUOTES>;
+      bindings = <&mt F12 DOUBLE_QUOTES>;
       key-positions = <18 28>;
     };
 
     combo_10_down {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
-      bindings = <&kp TAB>;
+      bindings = <&mt F11 TAB>;
       key-positions = <19 29>;
     };
 
