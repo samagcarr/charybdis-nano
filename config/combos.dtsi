@@ -131,18 +131,18 @@
       bindings = <&parenmm>;
       key-positions = <13 23>;
     };
-
+    // Could put num_word here to match opposite hand
     combo_5_down {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
-      bindings = <&none>;
+      bindings = <&num_word NUMS>;
       key-positions = <14 24>;
     };
 
     combo_6_down {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
-      bindings = <&none>;
+      bindings = <&shiftcaps>;
       key-positions = <15 25>;
     };
 
