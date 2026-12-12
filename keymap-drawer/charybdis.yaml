@@ -277,16 +277,16 @@ layers:
   - {t: ▽, type: trans}
   - $$mdi:progress-download$$
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - {type: held}
+  - {type: held}
   - {t: '$$mdi:toggle-switch$$', h: '$$mdi:bluetooth$$', s: '$$mdi:usb$$'}
   - $$mdi:progress-download$$
   - '&studio_unlock'
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {type: held}
-  - {type: held}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   Top:
   - '&uc UC_LOGICAL_AND'
@@ -521,13 +521,15 @@ combos:
   k: {t: '&auto_caps_word', s: CAPSLOCK}
 - p: [16, 17]
   k: ''
+- p: [24, 25]
+  k: Sys
 - p: [30, 31]
-  k: Func
+  k: ''
 - p: [31, 32]
   k: Top
 - p: [33, 34]
   k: Front
 - p: [32, 33]
-  k: Sys
+  k: ''
 - p: [31, 34]
   k: Win
