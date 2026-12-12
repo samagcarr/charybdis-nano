@@ -523,6 +523,7 @@ combos:
   k: ''
 - p: [24, 25]
   k: Sys
+  draw_separate: true
 - p: [30, 31]
   k: Media
 - p: [31, 32]
@@ -531,5 +532,7 @@ combos:
   k: Front
 - p: [32, 33]
   k: ''
+  draw_separate: true
 - p: [31, 34]
   k: Win
+  draw_separate: true
