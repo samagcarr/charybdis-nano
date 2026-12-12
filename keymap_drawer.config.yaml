@@ -95,7 +95,8 @@ parse_config:
     left_gui: "❖"
     right_gui: "❖"
   raw_binding_map:
-    "&caps_word": $$mdi:alpha-w-box$$
+    "&caps_word": "🆆"
+    "&num_word": "🅽"
     "&click_paste": "Click+Paste"
     "&bat_print": $$mdi:battery-unknown$$
     "&bt BT_SEL 0":
