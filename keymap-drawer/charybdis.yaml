@@ -32,7 +32,7 @@ layers:
   - {t: ., h: ↠}
   - {t: /, h: Mouse}
   - '&key_repeat'
-  - {t: '&sentence_space', h: Nums}
+  - {t: '$$mdi:keyboard-space$$', h: Nums}
   - {t: BACKSPACE, h: ⎈+BACKSPACE, s: DELETE}
   - {t: '&tabtd', h: Func}
   - {t: ENTER, h: Nav}
