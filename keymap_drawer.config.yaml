@@ -85,6 +85,7 @@ parse_config:
   # Should add additional styling to disambiguate
   # mark_alternative_layer_activators: true
   zmk_combos: {}
+  zmk_remove_keycode_prefix: ["UC_"]
   sticky_label: $$mdi:gesture-tap-hold$$
   raw_binding_map:
     "&caps_word": $$mdi:alpha-w-box$$
