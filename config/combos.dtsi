@@ -237,20 +237,20 @@
       key-positions = <33 34>;
     };
 
-    // Centremost keys
-    combo_thumb_34 {
-      timeout-ms = <COMBO_TERM>;
-      require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
-      bindings = <&none>;
-      key-positions = <32 33>;
-    };
+    /* // Centremost keys */
+    /* combo_thumb_34 { */
+    /*   timeout-ms = <COMBO_TERM>; */
+    /*   require-prior-idle-ms = <COMBO_PRIOR_IDLE>; */
+    /*   bindings = <&none>; */
+    /*   key-positions = <32 33>; */
+    /* }; */
 
-    // Middle key on left thumb, right key on right thumb.
-    combo_thumb_25 {
-      timeout-ms = <COMBO_TERM>;
-      require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
-      bindings = <&mo WIN>;
-      key-positions = <31 34>;
-    };
+    /* // Middle key on left thumb, right key on right thumb. */
+    /* combo_thumb_25 { */
+    /*   timeout-ms = <COMBO_TERM>; */
+    /*   require-prior-idle-ms = <COMBO_PRIOR_IDLE>; */
+    /*   bindings = <&mo WIN>; */
+    /*   key-positions = <31 34>; */
+    /* }; */
   };
 };
