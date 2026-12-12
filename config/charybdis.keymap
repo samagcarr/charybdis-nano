@@ -223,11 +223,12 @@
     WIN {
       display-name = "Win";
       bindings = <
-      __        __        __        __         __            __        __         __        __        __
-      __        __        __        __         __            __        __         __        __        __
-      __        __        __        __         __            __        __         __        __        __
-      __        __        __
-      __        __
+      &kp LG(HOME)  &kp LG(LC(LEFT))  &kp LG(UP)     &kp LG(LC(RIGHT))  &kp LG(LC(D))     __  __  __  __  __
+      &kp LG(D)     &kp LG(LEFT)      &kp LG(DOWN)   &kp LG(RIGHT)      &kp LG(LC(F4))    __  __  __  __  __
+      __            &kp LG(LS(LEFT))  &kp LG(COMMA)  &kp LG(LS(RIGHT))  &kp LG(LC(T))     __  __  __  __  __
+
+      __            __        __
+      __            __
       >;
       // sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
     };
