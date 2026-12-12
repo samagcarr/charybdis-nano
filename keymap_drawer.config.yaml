@@ -107,6 +107,7 @@ parse_config:
     "&num_word": "🅽"
     "&mkp MB5": "↠"
     "&mkp MB4": "↞"
+    TAB: "⭾"
     "&click_paste": "Click+Paste"
     "&bat_print": $$mdi:battery-unknown$$
     "&bt BT_SEL 0":
@@ -155,7 +156,6 @@ parse_config:
       type: enter
       tap: "⎆"
     ESCAPE: "⎋"
-    TAB: "⭾"
     LS(TAB): $$mdi:keyboard-tab-reverse$$
     SPACE: $$mdi:keyboard-space$$
     BACKSPACE:
