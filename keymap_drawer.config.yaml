@@ -8,7 +8,7 @@ draw_config:
   key_ry: 6.0
   n_columns: 1
   dark_mode: auto
-  separate_combo_diagrams: true
+  # separate_combo_diagrams: true
   # draw_key_sides: true
   svg_extra_style: |
     .key .tap, .key .hold, .key .shifted {
@@ -80,6 +80,7 @@ draw_config:
 # Steal from https://github.com/minusfive/knucklehead/blob/main/keymap-drawer/config.yaml
 parse_config:
   preprocess: true
+  # Add definitions from zmk-helpers
   zmk_additional_includes: ["zmk-helpers/include"]
   # Should add additional styling to disambiguate
   # mark_alternative_layer_activators: true
