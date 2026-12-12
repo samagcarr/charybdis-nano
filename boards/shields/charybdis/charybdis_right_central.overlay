@@ -44,7 +44,7 @@
     // max_pending_activations = <10>;
   };
 
-  // Other ideas include Page up/down, windows desktop navigation - could re-implement most gestures for non-USB support.
+  // Other ideas include Page up/down
   zip_brightness_keys: zip_brightness_keys {
     compatible = "zmk,input-processor-keybind";
     #input-processor-cells = <0>;
@@ -64,6 +64,7 @@
     // max_pending_activations = <10>;
   };
 
+  // Consider adding window switching
   zip_windows_keys: zip_windows_keys {
     compatible = "zmk,input-processor-keybind";
     #input-processor-cells = <0>;
@@ -79,6 +80,7 @@
     tap-ms = <10>;
     // mode = <1>;
     threshold = <2>;
+    continuous_key_press;
     // max_threshold = <200>;
     // max_pending_activations = <10>;
   };
