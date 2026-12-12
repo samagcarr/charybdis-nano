@@ -21,9 +21,9 @@
     };
   };
 
-  gesture_processor: gesture_processor {
-      compatible = "zmk,input-processor-gesture";
-  };
+  // gesture_processor: gesture_processor {
+  //     compatible = "zmk,input-processor-gesture";
+  // };
 
   zip_volume_keys: zip_volume_keys {
     compatible = "zmk,input-processor-keybind";
@@ -90,7 +90,7 @@
 		device = <&trackball>;
 
 		input-processors = <&zip_xy_scaler 4 5>
-                     , <&gesture_processor>
+                     // , <&gesture_processor>
                      , <&zip_temp_layer MOUSE 500>
                      ;
 
