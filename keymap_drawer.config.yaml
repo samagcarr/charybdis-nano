@@ -87,6 +87,13 @@ parse_config:
   zmk_combos: {"combo_thumb_21": {"draw_separate": true}}
   zmk_remove_keycode_prefix: ["UC_"]
   sticky_label: $$mdi:gesture-tap-hold$$
+  modifier_fn_map:
+    left_ctrl: "⎈"
+    right_ctrl: "⎈"
+    left_shift: "⇧"
+    right_shift: "⇧"
+    left_gui: "❖"
+    right_gui: "❖"
   raw_binding_map:
     "&caps_word": $$mdi:alpha-w-box$$
     "&click_paste": "Click+Paste"
