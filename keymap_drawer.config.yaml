@@ -102,6 +102,8 @@ parse_config:
     left_gui: "❖"
     right_gui: "❖"
   raw_binding_map:
+    LSHFT: "⇧"
+    LCTRL: "⎈"
     "&auto_caps_word": "🆆"
     CAPSLOCK: "🅲"
     "&num_word": "🅽"
