@@ -277,8 +277,8 @@ layers:
   - {t: ▽, type: trans}
   - $$mdi:progress-download$$
   - {t: ▽, type: trans}
-  - {type: held}
-  - {type: held}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   - {t: '$$mdi:toggle-switch$$', h: '$$mdi:bluetooth$$', s: '$$mdi:usb$$'}
   - $$mdi:progress-download$$
   - '&studio_unlock'
@@ -320,8 +320,8 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {type: held}
-  - {type: held}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   Media:
@@ -394,8 +394,8 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {type: held}
-  - {type: held}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   Win:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -428,10 +428,10 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {type: held}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {type: held}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   Func:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -469,67 +469,17 @@ layers:
   - {type: held}
   - {t: ▽, type: trans}
 combos:
-- p: [12, 13]
-  k: '&gesture GESTURE_SWIPE2'
 - p: [11, 12, 13]
   k: '&gesture GESTURE_SWIPE3'
 - p: [10, 11, 12, 13]
   k: '&gesture GESTURE_SWIPE3'
 - p: [0, 10]
-  k: '!'
+  k: {t: '!', h: F1}
 - p: [1, 11]
-  k: '@'
+  k: {t: '@', h: F2}
 - p: [2, 12]
-  k: '#'
+  k: {t: '#', h: F3}
 - p: [3, 13]
-  k: $
+  k: {t: $, h: F4}
 - p: [4, 14]
-  k: '%'
-- p: [5, 15]
-  k: ^
-- p: [6, 16]
-  k: '&'
-- p: [7, 17]
-  k: '*'
-- p: [8, 18]
-  k: _
-- p: [9, 19]
-  k: \
-- p: [10, 20]
-  k: TAB
-- p: [11, 21]
-  k: '~'
-- p: [12, 22]
-  k: '`'
-- p: [13, 23]
-  k: {t: (, s: )}
-- p: [14, 24]
-  k: '&num_word 1'
-- p: [15, 25]
-  k: {t: '&auto_caps_word', s: CAPSLOCK}
-- p: [16, 26]
-  k: {t: '{', s: '}'}
-- p: [17, 27]
-  k: ''''
-- p: [18, 28]
-  k: '"'
-- p: [19, 29]
-  k: TAB
-- p: [13, 14]
-  k: {t: <, s: '>'}
-- p: [15, 16]
-  k: {t: '[', s: ']'}
-- p: [16, 17]
-  k: '-'
-- p: [24, 25]
-  k: Sys
-- p: [30, 31]
-  k: ''
-- p: [31, 32]
-  k: Top
-- p: [33, 34]
-  k: Front
-- p: [32, 33]
-  k: ''
-- p: [31, 34]
-  k: Win
+  k: {t: '%', h: F5}
