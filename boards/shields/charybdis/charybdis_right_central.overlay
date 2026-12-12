@@ -69,10 +69,10 @@
     #input-processor-cells = <0>;
     // track_remainders;
     // Right, Left, Down, Up
-    bindings = <&kp LGUI(LCTRL(RIGHT))>
-             , <&kp LGUI(LCTRL(LEFT))>
-             , <&kp LGUI(D)>
-             , <&kp LGUI(TAB)>
+    bindings = <&kp LG(LC(RIGHT))>
+             , <&kp LG(LC(LEFT))>
+             , <&kp LG(D)>
+             , <&kp LG(TAB)>
              ;
     tick = <40>;
     wait-ms = <0>;
