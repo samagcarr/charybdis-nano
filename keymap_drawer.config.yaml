@@ -6,7 +6,7 @@ draw_config:
   combo_h: 26.0
   key_rx: 6.0
   key_ry: 6.0
-  inner_pad_h: 8.0
+  inner_pad_h: 16.0
   n_columns: 1
   dark_mode: auto
   separate_combo_diagrams: false
