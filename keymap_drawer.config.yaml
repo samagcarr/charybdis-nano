@@ -1,15 +1,15 @@
 draw_config:
-  key_w: 80.0
-  key_h: 75.0
-  split_gap: 30.0
-  combo_w: 28.0
-  combo_h: 26.0
-  key_rx: 6.0
-  key_ry: 6.0
-  inner_pad_h: 16.0
+  # key_w: 80.0
+  # key_h: 75.0
+  # split_gap: 30.0
+  # combo_w: 28.0
+  # combo_h: 26.0
+  # key_rx: 6.0
+  # key_ry: 6.0
+  # inner_pad_h: 16.0
   n_columns: 1
   dark_mode: auto
-  separate_combo_diagrams: false
+  # separate_combo_diagrams: false
   # draw_key_sides: true
   svg_extra_style: |
     .key .tap, .key .hold, .key .shifted {
