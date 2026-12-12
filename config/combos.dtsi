@@ -219,7 +219,7 @@
     combo_thumb_12 {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
-      bindings = <&none>;
+      bindings = <&mo MEDIA>;
       key-positions = <30 31>;
     };
 
