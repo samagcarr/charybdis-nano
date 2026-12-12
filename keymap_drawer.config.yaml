@@ -113,6 +113,16 @@ parse_config:
     "KP_MINUS": "-"
     "KP_PLUS": "+"
     "KP_ENTER": "⎆"
+    "KP_N0": "𝟘"
+    "KP_N1": "𝟙"
+    "KP_N2": "𝟚"
+    "KP_N3": "𝟛"
+    "KP_N4": "𝟜"
+    "KP_N5": "𝟝"
+    "KP_N6": "𝟞"
+    "KP_N7": "𝟟"
+    "KP_N8": "𝟠"
+    "KP_N9": "𝟡"
     "&sentence_space": $$mdi:keyboard-space$$
     "&click_paste": "Click+Paste"
     "&bat_print": $$mdi:battery-unknown$$
