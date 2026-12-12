@@ -1,6 +1,6 @@
 // Gestures; see combos
-#include <dt-bindings/zmk/trackball_gestures.h>
-#include <behaviors/gesture.dtsi>
+// #include <dt-bindings/zmk/trackball_gestures.h>
+// #include <behaviors/gesture.dtsi>
 
 #define COMBO_TERM 35        // window (ms) for both combo keys to be pressed
 #define COMBO_PRIOR_IDLE 75       // must be idle this long before a combo can trigger (prevents accidental combos while typing)
@@ -18,20 +18,20 @@
       key-positions = <12 13>;
     }; */
 
-    // Up is task view, down is hide all other apps, left and right are alt tab/shift alt tab.
-    combo_gesture_three {
-      timeout-ms = <COMBO_TERM>;
-      require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
-      bindings = <&gesture GESTURE_SWIPE3>;
-      key-positions = <11 12 13>;
-    };
-    // Up is "multitasking view", which I'd swear is the same as Task View in the three-finger options. Down is show desktop, left and right switch virtual desktops. Between this and the above three-finger gestures, the only one I'm not sure about replicating is hiding all but the currently focused app.
-    combo_gesture_four {
-      timeout-ms = <COMBO_TERM>;
-      require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
-      bindings = <&gesture GESTURE_SWIPE3>;
-      key-positions = <10 11 12 13>;
-    };
+    /* // Up is task view, down is hide all other apps, left and right are alt tab/shift alt tab. */
+    /* combo_gesture_three { */
+    /*   timeout-ms = <COMBO_TERM>; */
+    /*   require-prior-idle-ms = <COMBO_PRIOR_IDLE>; */
+    /*   bindings = <&gesture GESTURE_SWIPE3>; */
+    /*   key-positions = <11 12 13>; */
+    /* }; */
+    /* // Up is "multitasking view", which I'd swear is the same as Task View in the three-finger options. Down is show desktop, left and right switch virtual desktops. Between this and the above three-finger gestures, the only one I'm not sure about replicating is hiding all but the currently focused app. Turns out to be Win-Home. */
+    /* combo_gesture_four { */
+    /*   timeout-ms = <COMBO_TERM>; */
+    /*   require-prior-idle-ms = <COMBO_PRIOR_IDLE>; */
+    /*   bindings = <&gesture GESTURE_SWIPE3>; */
+    /*   key-positions = <10 11 12 13>; */
+    /* }; */
 
     // Top+middle combos, by column from left - number row symbols
     combo_1_up {
