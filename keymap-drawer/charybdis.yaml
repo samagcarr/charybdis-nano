@@ -33,7 +33,7 @@ layers:
   - {t: /, h: Mouse}
   - '&key_repeat'
   - {t: '&sentence_space', h: Nums}
-  - {t: BACKSPACE, h: Ctl+BACKSPACE, s: DELETE}
+  - {t: BACKSPACE, h: ⎈+BACKSPACE, s: DELETE}
   - {t: '&tabtd', h: Func}
   - {t: ENTER, h: Nav}
   Nums:
@@ -80,7 +80,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: PAGE UP, h: Ctl+PAGE UP}
+  - {t: PAGE UP, h: ⎈+PAGE UP}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -89,13 +89,13 @@ layers:
   - '&righttd'
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: HOME, h: Ctl+HOME}
-  - {t: PAGE DOWN, h: Ctl+PAGE DOWN}
-  - {t: END, h: Ctl+END}
+  - {t: HOME, h: ⎈+HOME}
+  - {t: PAGE DOWN, h: ⎈+PAGE DOWN}
+  - {t: END, h: ⎈+END}
   - {t: ▽, type: trans}
-  - Ctl+Z
-  - Ctl+X
-  - Ctl+C
+  - ⎈+Z
+  - ⎈+X
+  - ⎈+C
   - '&pastetd'
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -397,31 +397,31 @@ layers:
   - {type: held}
   - {type: held}
   Win:
-  - Gui+HOME
-  - Gui+Ctl+LEFT
-  - Gui+UP
-  - Gui+Ctl+RIGHT
-  - Gui+Ctl+D
+  - ❖+HOME
+  - ❖+⎈+LEFT
+  - ❖+UP
+  - ❖+⎈+RIGHT
+  - ❖+⎈+D
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - Gui+D
-  - Gui+LEFT
-  - Gui+DOWN
-  - Gui+RIGHT
-  - Gui+Ctl+F4
+  - ❖+D
+  - ❖+LEFT
+  - ❖+DOWN
+  - ❖+RIGHT
+  - ❖+⎈+F4
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - Gui+Sft+LEFT
-  - Gui+,
-  - Gui+Sft+RIGHT
-  - Gui+Ctl+T
+  - ❖+⇧+LEFT
+  - ❖+,
+  - ❖+⇧+RIGHT
+  - ❖+⎈+T
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -444,7 +444,7 @@ layers:
   - F9
   - F10
   - {t: ▽, type: trans}
-  - Gui+Sft+S
+  - ❖+⇧+S
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - INSERT
