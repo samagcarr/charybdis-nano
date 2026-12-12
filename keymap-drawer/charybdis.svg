@@ -350,12 +350,12 @@ text {
 <g transform="translate(938, 188)" class="key keypos-27">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key"/>
 <text x="0" y="0" class="key tap">,</text>
-<text x="0" y="34" class="key hold"><tspan style="font-size: 88%">&amp;mkp MB4</tspan></text>
+<text x="0" y="34" class="key hold">↞</text>
 </g>
 <g transform="translate(1012, 210)" class="key keypos-28">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key"/>
 <text x="0" y="0" class="key tap">.</text>
-<text x="0" y="34" class="key hold"><tspan style="font-size: 88%">&amp;mkp MB5</tspan></text>
+<text x="0" y="34" class="key hold">↠</text>
 </g>
 <g transform="translate(1088, 255)" class="key keypos-29">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key"/>
@@ -460,13 +460,11 @@ text {
 </g>
 <g class="combo combopos-14">
 <rect rx="6" ry="6" x="324" y="152" width="28" height="26" class="combo"/>
-<text x="338" y="165" class="combo tap">
-<tspan x="338" dy="-0.6em" style="font-size: 78%">&amp;num_word</tspan><tspan x="338" dy="1.2em" style="font-size: 78%">1</tspan>
-</text>
+<text x="338" y="165" class="combo tap">🅽</text>
 </g>
 <g class="combo combopos-15">
 <rect rx="6" ry="6" x="774" y="152" width="28" height="26" class="combo"/>
-<text x="788" y="165" class="combo tap"><tspan style="font-size: 64%">&amp;auto_caps…</tspan></text>
+<text x="788" y="165" class="combo tap">🆆</text>
 <text x="788" y="154" class="combo shifted"><tspan style="font-size: 88%">CAPSLOCK</tspan></text>
 </g>
 <g class="combo combopos-16">
@@ -790,13 +788,11 @@ text {
 </g>
 <g class="combo combopos-14">
 <rect rx="6" ry="6" x="324" y="152" width="28" height="26" class="combo"/>
-<text x="338" y="165" class="combo tap">
-<tspan x="338" dy="-0.6em" style="font-size: 78%">&amp;num_word</tspan><tspan x="338" dy="1.2em" style="font-size: 78%">1</tspan>
-</text>
+<text x="338" y="165" class="combo tap">🅽</text>
 </g>
 <g class="combo combopos-15">
 <rect rx="6" ry="6" x="774" y="152" width="28" height="26" class="combo"/>
-<text x="788" y="165" class="combo tap"><tspan style="font-size: 64%">&amp;auto_caps…</tspan></text>
+<text x="788" y="165" class="combo tap">🆆</text>
 <text x="788" y="154" class="combo shifted"><tspan style="font-size: 88%">CAPSLOCK</tspan></text>
 </g>
 <g class="combo combopos-16">
@@ -1095,13 +1091,11 @@ text {
 </g>
 <g class="combo combopos-14">
 <rect rx="6" ry="6" x="324" y="152" width="28" height="26" class="combo"/>
-<text x="338" y="165" class="combo tap">
-<tspan x="338" dy="-0.6em" style="font-size: 78%">&amp;num_word</tspan><tspan x="338" dy="1.2em" style="font-size: 78%">1</tspan>
-</text>
+<text x="338" y="165" class="combo tap">🅽</text>
 </g>
 <g class="combo combopos-15">
 <rect rx="6" ry="6" x="774" y="152" width="28" height="26" class="combo"/>
-<text x="788" y="165" class="combo tap"><tspan style="font-size: 64%">&amp;auto_caps…</tspan></text>
+<text x="788" y="165" class="combo tap">🆆</text>
 <text x="788" y="154" class="combo shifted"><tspan style="font-size: 88%">CAPSLOCK</tspan></text>
 </g>
 <g class="combo combopos-16">
@@ -1404,13 +1398,11 @@ text {
 </g>
 <g class="combo combopos-14">
 <rect rx="6" ry="6" x="324" y="152" width="28" height="26" class="combo"/>
-<text x="338" y="165" class="combo tap">
-<tspan x="338" dy="-0.6em" style="font-size: 78%">&amp;num_word</tspan><tspan x="338" dy="1.2em" style="font-size: 78%">1</tspan>
-</text>
+<text x="338" y="165" class="combo tap">🅽</text>
 </g>
 <g class="combo combopos-15">
 <rect rx="6" ry="6" x="774" y="152" width="28" height="26" class="combo"/>
-<text x="788" y="165" class="combo tap"><tspan style="font-size: 64%">&amp;auto_caps…</tspan></text>
+<text x="788" y="165" class="combo tap">🆆</text>
 <text x="788" y="154" class="combo shifted"><tspan style="font-size: 88%">CAPSLOCK</tspan></text>
 </g>
 <g class="combo combopos-16">
@@ -1700,13 +1692,11 @@ text {
 </g>
 <g class="combo combopos-14">
 <rect rx="6" ry="6" x="324" y="152" width="28" height="26" class="combo"/>
-<text x="338" y="165" class="combo tap">
-<tspan x="338" dy="-0.6em" style="font-size: 78%">&amp;num_word</tspan><tspan x="338" dy="1.2em" style="font-size: 78%">1</tspan>
-</text>
+<text x="338" y="165" class="combo tap">🅽</text>
 </g>
 <g class="combo combopos-15">
 <rect rx="6" ry="6" x="774" y="152" width="28" height="26" class="combo"/>
-<text x="788" y="165" class="combo tap"><tspan style="font-size: 64%">&amp;auto_caps…</tspan></text>
+<text x="788" y="165" class="combo tap">🆆</text>
 <text x="788" y="154" class="combo shifted"><tspan style="font-size: 88%">CAPSLOCK</tspan></text>
 </g>
 <g class="combo combopos-16">
@@ -1996,13 +1986,11 @@ text {
 </g>
 <g class="combo combopos-14">
 <rect rx="6" ry="6" x="324" y="152" width="28" height="26" class="combo"/>
-<text x="338" y="165" class="combo tap">
-<tspan x="338" dy="-0.6em" style="font-size: 78%">&amp;num_word</tspan><tspan x="338" dy="1.2em" style="font-size: 78%">1</tspan>
-</text>
+<text x="338" y="165" class="combo tap">🅽</text>
 </g>
 <g class="combo combopos-15">
 <rect rx="6" ry="6" x="774" y="152" width="28" height="26" class="combo"/>
-<text x="788" y="165" class="combo tap"><tspan style="font-size: 64%">&amp;auto_caps…</tspan></text>
+<text x="788" y="165" class="combo tap">🆆</text>
 <text x="788" y="154" class="combo shifted"><tspan style="font-size: 88%">CAPSLOCK</tspan></text>
 </g>
 <g class="combo combopos-16">
@@ -2291,13 +2279,11 @@ text {
 </g>
 <g class="combo combopos-14">
 <rect rx="6" ry="6" x="324" y="152" width="28" height="26" class="combo"/>
-<text x="338" y="165" class="combo tap">
-<tspan x="338" dy="-0.6em" style="font-size: 78%">&amp;num_word</tspan><tspan x="338" dy="1.2em" style="font-size: 78%">1</tspan>
-</text>
+<text x="338" y="165" class="combo tap">🅽</text>
 </g>
 <g class="combo combopos-15">
 <rect rx="6" ry="6" x="774" y="152" width="28" height="26" class="combo"/>
-<text x="788" y="165" class="combo tap"><tspan style="font-size: 64%">&amp;auto_caps…</tspan></text>
+<text x="788" y="165" class="combo tap">🆆</text>
 <text x="788" y="154" class="combo shifted"><tspan style="font-size: 88%">CAPSLOCK</tspan></text>
 </g>
 <g class="combo combopos-16">
@@ -2609,13 +2595,11 @@ text {
 </g>
 <g class="combo combopos-14">
 <rect rx="6" ry="6" x="324" y="152" width="28" height="26" class="combo"/>
-<text x="338" y="165" class="combo tap">
-<tspan x="338" dy="-0.6em" style="font-size: 78%">&amp;num_word</tspan><tspan x="338" dy="1.2em" style="font-size: 78%">1</tspan>
-</text>
+<text x="338" y="165" class="combo tap">🅽</text>
 </g>
 <g class="combo combopos-15">
 <rect rx="6" ry="6" x="774" y="152" width="28" height="26" class="combo"/>
-<text x="788" y="165" class="combo tap"><tspan style="font-size: 64%">&amp;auto_caps…</tspan></text>
+<text x="788" y="165" class="combo tap">🆆</text>
 <text x="788" y="154" class="combo shifted"><tspan style="font-size: 88%">CAPSLOCK</tspan></text>
 </g>
 <g class="combo combopos-16">
@@ -2957,13 +2941,11 @@ text {
 </g>
 <g class="combo combopos-14">
 <rect rx="6" ry="6" x="324" y="152" width="28" height="26" class="combo"/>
-<text x="338" y="165" class="combo tap">
-<tspan x="338" dy="-0.6em" style="font-size: 78%">&amp;num_word</tspan><tspan x="338" dy="1.2em" style="font-size: 78%">1</tspan>
-</text>
+<text x="338" y="165" class="combo tap">🅽</text>
 </g>
 <g class="combo combopos-15">
 <rect rx="6" ry="6" x="774" y="152" width="28" height="26" class="combo"/>
-<text x="788" y="165" class="combo tap"><tspan style="font-size: 64%">&amp;auto_caps…</tspan></text>
+<text x="788" y="165" class="combo tap">🆆</text>
 <text x="788" y="154" class="combo shifted"><tspan style="font-size: 88%">CAPSLOCK</tspan></text>
 </g>
 <g class="combo combopos-16">
@@ -3265,13 +3247,11 @@ text {
 </g>
 <g class="combo combopos-14">
 <rect rx="6" ry="6" x="324" y="152" width="28" height="26" class="combo"/>
-<text x="338" y="165" class="combo tap">
-<tspan x="338" dy="-0.6em" style="font-size: 78%">&amp;num_word</tspan><tspan x="338" dy="1.2em" style="font-size: 78%">1</tspan>
-</text>
+<text x="338" y="165" class="combo tap">🅽</text>
 </g>
 <g class="combo combopos-15">
 <rect rx="6" ry="6" x="774" y="152" width="28" height="26" class="combo"/>
-<text x="788" y="165" class="combo tap"><tspan style="font-size: 64%">&amp;auto_caps…</tspan></text>
+<text x="788" y="165" class="combo tap">🆆</text>
 <text x="788" y="154" class="combo shifted"><tspan style="font-size: 88%">CAPSLOCK</tspan></text>
 </g>
 <g class="combo combopos-16">
@@ -3561,13 +3541,11 @@ text {
 </g>
 <g class="combo combopos-14">
 <rect rx="6" ry="6" x="324" y="152" width="28" height="26" class="combo"/>
-<text x="338" y="165" class="combo tap">
-<tspan x="338" dy="-0.6em" style="font-size: 78%">&amp;num_word</tspan><tspan x="338" dy="1.2em" style="font-size: 78%">1</tspan>
-</text>
+<text x="338" y="165" class="combo tap">🅽</text>
 </g>
 <g class="combo combopos-15">
 <rect rx="6" ry="6" x="774" y="152" width="28" height="26" class="combo"/>
-<text x="788" y="165" class="combo tap"><tspan style="font-size: 64%">&amp;auto_caps…</tspan></text>
+<text x="788" y="165" class="combo tap">🆆</text>
 <text x="788" y="154" class="combo shifted"><tspan style="font-size: 88%">CAPSLOCK</tspan></text>
 </g>
 <g class="combo combopos-16">
@@ -3865,13 +3843,11 @@ text {
 </g>
 <g class="combo combopos-14">
 <rect rx="6" ry="6" x="324" y="152" width="28" height="26" class="combo"/>
-<text x="338" y="165" class="combo tap">
-<tspan x="338" dy="-0.6em" style="font-size: 78%">&amp;num_word</tspan><tspan x="338" dy="1.2em" style="font-size: 78%">1</tspan>
-</text>
+<text x="338" y="165" class="combo tap">🅽</text>
 </g>
 <g class="combo combopos-15">
 <rect rx="6" ry="6" x="774" y="152" width="28" height="26" class="combo"/>
-<text x="788" y="165" class="combo tap"><tspan style="font-size: 64%">&amp;auto_caps…</tspan></text>
+<text x="788" y="165" class="combo tap">🆆</text>
 <text x="788" y="154" class="combo shifted"><tspan style="font-size: 88%">CAPSLOCK</tspan></text>
 </g>
 <g class="combo combopos-16">
@@ -4166,13 +4142,11 @@ text {
 </g>
 <g class="combo combopos-14">
 <rect rx="6" ry="6" x="324" y="152" width="28" height="26" class="combo"/>
-<text x="338" y="165" class="combo tap">
-<tspan x="338" dy="-0.6em" style="font-size: 78%">&amp;num_word</tspan><tspan x="338" dy="1.2em" style="font-size: 78%">1</tspan>
-</text>
+<text x="338" y="165" class="combo tap">🅽</text>
 </g>
 <g class="combo combopos-15">
 <rect rx="6" ry="6" x="774" y="152" width="28" height="26" class="combo"/>
-<text x="788" y="165" class="combo tap"><tspan style="font-size: 64%">&amp;auto_caps…</tspan></text>
+<text x="788" y="165" class="combo tap">🆆</text>
 <text x="788" y="154" class="combo shifted"><tspan style="font-size: 88%">CAPSLOCK</tspan></text>
 </g>
 <g class="combo combopos-16">
