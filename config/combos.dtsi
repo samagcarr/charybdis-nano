@@ -39,70 +39,71 @@
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
       bindings = <&mt F1 EXCLAMATION>;
-      key-positions = <0 10>;
+      // key-positions = <0 10>;
+      key-positions = <LT4 LM4>;
     };
 
     combo_2_up {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
       bindings = <&mt F2 AT_SIGN>;
-      key-positions = <1 11>;
+      key-positions = <LT3 LM3>;
     };
 
     combo_3_up {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
       bindings = <&mt F3 POUND>;
-      key-positions = <2 12>;
+      key-positions = <LT2 LM2>;
     };
 
     combo_4_up {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
       bindings = <&mt F4 DOLLAR>;
-      key-positions = <3 13>;
+      key-positions = <LT1 LM1>;
     };
 
     combo_5_up {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
       bindings = <&mt F5 PERCENT>;
-      key-positions = <4 14>;
+      key-positions = <LT0 LM0>;
     };
 
     combo_6_up {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
       bindings = <&mt F6 CARET>;
-      key-positions = <5 15>;
+      key-positions = <RT0 RM0>;
     };
 
     combo_7_up {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
       bindings = <&mt F7 AMPERSAND>;
-      key-positions = <6 16>;
+      key-positions = <RT1 RM1>;
     };
 
     combo_8_up {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
       bindings = <&mt F8 ASTERISK>;
-      key-positions = <7 17>;
+      key-positions = <RT2 RM2>;
     };
 
     combo_9_up {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
       bindings = <&mt F9 UNDERSCORE>;
-      key-positions = <8 18>;
+      key-positions = <RT3 RM3>;
     };
 
     combo_10_up {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
       bindings = <&mt F10 BACKSLASH>;
-      key-positions = <9 19>;
+      key-positions = <RT4 RM4>;
     };
 
     // Middle + bottom combos - extra symbols, useful keys
@@ -110,70 +111,70 @@
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
       bindings = <&kp TAB>;
-      key-positions = <10 20>;
+      key-positions = <LM4 LB4>;
     };
 
     combo_2_down {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
       bindings = <&kp TILDE>;
-      key-positions = <11 21>;
+      key-positions = <LM3 LB3>;
     };
 
     combo_3_down {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
       bindings = <&kp GRAVE>;
-      key-positions = <12 22>;
+      key-positions = <LM2 LB2>;
     };
 
     combo_4_down {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
       bindings = <&parenmm>;
-      key-positions = <13 23>;
+      key-positions = <LM1 LB1>;
     };
-    // Could put num_word here to match opposite hand
+
     combo_5_down {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
       bindings = <&num_word NUMS>;
-      key-positions = <14 24>;
+      key-positions = <LM0 LB0>;
     };
 
     combo_6_down {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
       bindings = <&shiftcaps>;
-      key-positions = <15 25>;
+      key-positions = <RM0 RB0>;
     };
 
     combo_7_down {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
       bindings = <&bracemm>;
-      key-positions = <16 26>;
+      key-positions = <RM1 RB1>;
     };
 
     combo_8_down {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
       bindings = <&kp APOSTROPHE>;
-      key-positions = <17 27>;
+      key-positions = <RM2 RB2>;
     };
 
     combo_9_down {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
       bindings = <&mt F12 DOUBLE_QUOTES>;
-      key-positions = <18 28>;
+      key-positions = <RM3 RB3>;
     };
 
     combo_10_down {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
       bindings = <&mt F11 TAB>;
-      key-positions = <19 29>;
+      key-positions = <RM4 RB4>;
     };
 
     // Easy-to-press horizontal combos - should add SD, L;
@@ -182,28 +183,28 @@
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
       bindings = <&kp UNDERSCORE>;
-      key-positions = <12 13>;
+      key-positions = <LM2 LM1>;
     };
 
     combo_fg {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
       bindings = <&ltgtmm>;
-      key-positions = <13 14>;
+      key-positions = <LM1 LM0>;
     };
 
     combo_hj {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
       bindings = <&bracketmm>;
-      key-positions = <15 16>;
+      key-positions = <RM0 RM1>;
     };
 
     combo_jk {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
       bindings = <&kp MINUS>;
-      key-positions = <16 17>;
+      key-positions = <RM1 RM2>;
     };
 
     // Misc
@@ -212,7 +213,7 @@
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
       bindings = <&mo SYS>;
-      key-positions = <24 25>;
+      key-positions = <LB0 RB0>;
     };
 
     // Thumb combos
