@@ -31,11 +31,11 @@ layers:
   - {t: ',', h: '&mkp MB4'}
   - {t: ., h: '&mkp MB5'}
   - {t: /, h: Mouse}
-  - {t: '&tabtd', h: Media}
+  - '&key_repeat'
   - {t: '&sentence_space', h: Nums}
   - {t: BACKSPACE, h: Ctl+BACKSPACE, s: DELETE}
+  - {t: '&tabtd', h: Media}
   - {t: ENTER, h: Func}
-  - {t: '&num_word 1', h: Nav}
   Nums:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -107,7 +107,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {type: held}
+  - {t: ▽, type: trans}
   Mouse:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -355,10 +355,10 @@ layers:
   - {t: ▽, type: trans}
   - BRIGHTNESS INC
   - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   - {type: held}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   Front:
   - {t: ▽, type: trans}
@@ -466,8 +466,8 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {type: held}
   - {t: ▽, type: trans}
+  - {type: held}
 combos:
 - p: [11, 12, 13]
   k: '&gesture GESTURE_SWIPE3'
