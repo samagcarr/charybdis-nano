@@ -1,8 +1,8 @@
 #include "zmk-helpers/key-labels/36.h"                                      // key-position labels
 
-#define KEYS_L LT0 LT1 LT2 LT3 LT4 LM0 LM1 LM2 LM3 LM4 LB0 LB1 LB2 LB3 LB4  // left-hand keys
-#define KEYS_R RT0 RT1 RT2 RT3 RT4 RM0 RM1 RM2 RM3 RM4 RB0 RB1 RB2 RB3 RB4  // right-hand keys
-#define KEYS_T         LH2 LH1 LH0 RH0 RH1                                  // thumb keys
+// #define KEYS_L LT0 LT1 LT2 LT3 LT4 LM0 LM1 LM2 LM3 LM4 LB0 LB1 LB2 LB3 LB4  // left-hand keys - should already be defined in helper labels.
+// #define KEYS_R RT0 RT1 RT2 RT3 RT4 RM0 RM1 RM2 RM3 RM4 RB0 RB1 RB2 RB3 RB4  // right-hand keys
+#define KEYS_T         LH2 LH1 LH0 RH0 RH1                                  // thumb keys, needs custom definition for asymmetry
 
 #define HM_TAPPING_TERM 300       // max hold time (ms) before key becomes a modifier
 #define HM_TAPPING_TERM_FAST 175  // shorter tapping term for index/pinky (faster fingers)

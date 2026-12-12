@@ -6,7 +6,6 @@
 #include <input/processors/threshold.dtsi>
 #include <input/processors/zmk-input-processor-keybind.dtsi>
 
-
 / {
 	chosen {
 		zmk,sensors = &sensors;
