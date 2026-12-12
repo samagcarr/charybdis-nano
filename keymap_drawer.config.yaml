@@ -123,6 +123,8 @@ parse_config:
     "KP_N7": "𝟟"
     "KP_N8": "𝟠"
     "KP_N9": "𝟡"
+    "&key_repeat": "⭮"
+    "&studio_unlock": $$mdi:lock-open-variant-outline$$
     "&sentence_space": $$mdi:keyboard-space$$
     "&click_paste": "Click+Paste"
     "&bat_print": $$mdi:battery-unknown$$

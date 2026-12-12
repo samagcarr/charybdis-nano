@@ -31,7 +31,7 @@ layers:
   - {t: ',', h: ↞}
   - {t: ., h: ↠}
   - {t: /, h: Mouse}
-  - '&key_repeat'
+  - ⭮
   - {t: '$$mdi:keyboard-space$$', h: Nums}
   - {t: BACKSPACE, h: ⎈+BACKSPACE, s: DELETE}
   - {t: '&tabtd', h: Func}
@@ -281,7 +281,7 @@ layers:
   - {type: held}
   - {t: '$$mdi:toggle-switch$$', h: '$$mdi:bluetooth$$', s: '$$mdi:usb$$'}
   - $$mdi:progress-download$$
-  - '&studio_unlock'
+  - $$mdi:lock-open-variant-outline$$
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
