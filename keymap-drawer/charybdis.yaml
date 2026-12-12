@@ -397,41 +397,41 @@ layers:
   - {type: held}
   - {type: held}
   Win:
+  - Gui+HOME
+  - Gui+Ctl+LEFT
+  - Gui+UP
+  - Gui+Ctl+RIGHT
+  - Gui+Ctl+D
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - Gui+D
+  - Gui+LEFT
+  - Gui+DOWN
+  - Gui+RIGHT
+  - Gui+Ctl+F4
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
+  - Gui+Sft+LEFT
+  - Gui+,
+  - Gui+Sft+RIGHT
+  - Gui+Ctl+T
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
+  - {type: held}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - {type: held}
   Func:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -529,3 +529,5 @@ combos:
   k: Top
 - p: [33, 34]
   k: Front
+- p: [31, 34]
+  k: Win
