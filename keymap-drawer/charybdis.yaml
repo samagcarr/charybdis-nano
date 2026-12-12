@@ -34,8 +34,8 @@ layers:
   - '&key_repeat'
   - {t: '&sentence_space', h: Nums}
   - {t: BACKSPACE, h: Ctl+BACKSPACE, s: DELETE}
-  - {t: '&tabtd', h: Media}
-  - {t: ENTER, h: Func}
+  - {t: '&tabtd', h: Func}
+  - {t: ENTER, h: Nav}
   Nums:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -107,7 +107,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - {type: held}
   Mouse:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -355,10 +355,10 @@ layers:
   - {t: ▽, type: trans}
   - BRIGHTNESS INC
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
   - {type: held}
+  - {type: held}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   Front:
   - {t: ▽, type: trans}
@@ -428,10 +428,10 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {type: held}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {type: held}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   Func:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -466,8 +466,8 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
   - {type: held}
+  - {t: ▽, type: trans}
 combos:
 - p: [11, 12, 13]
   k: '&gesture GESTURE_SWIPE3'
@@ -524,12 +524,8 @@ combos:
 - p: [24, 25]
   k: Sys
 - p: [30, 31]
-  k: ''
+  k: Media
 - p: [31, 32]
   k: Top
 - p: [33, 34]
   k: Front
-- p: [32, 33]
-  k: ''
-- p: [31, 34]
-  k: Win
