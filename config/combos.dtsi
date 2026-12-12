@@ -177,7 +177,13 @@
       key-positions = <RM4 RB4>;
     };
 
-    // Easy-to-press horizontal combos - should add SD, L;
+    // Easy-to-press horizontal combos; above and below home row pairs are also easy to press - m, cv er and ui as well as nm vb
+    combo_sd {
+      timeout-ms = <COMBO_TERM>;
+      require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
+      bindings = <&none>;
+      key-positions = <LM3 LM2>;
+    };
 
     combo_df {
       timeout-ms = <COMBO_TERM>;
@@ -207,9 +213,16 @@
       key-positions = <RM1 RM2>;
     };
 
+    combo_kl {
+      timeout-ms = <COMBO_TERM>;
+      require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
+      bindings = <&none>;
+      key-positions = <RM2 RM3>;
+    };
+
     // Misc
     // For system layer - hard to hit accidentally, can still hit other keys.
-    combo_bn {
+    combo_sys {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
       bindings = <&mo SYS>;
@@ -222,37 +235,37 @@
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
       bindings = <&mo MEDIA>;
-      key-positions = <30 31>;
+      key-positions = <LH2 LH1>;
     };
 
     combo_thumb_23 {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
       bindings = <&mo TOP>;
-      key-positions = <31 32>;
+      key-positions = <LH1 LH0>;
     };
 
     combo_thumb_45 {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
       bindings = <&mo FRONT>;
-      key-positions = <33 34>;
+      key-positions = <RH0 RH1>;
     };
 
-    /* // Centremost keys */
-    /* combo_thumb_34 { */
-    /*   timeout-ms = <COMBO_TERM>; */
-    /*   require-prior-idle-ms = <COMBO_PRIOR_IDLE>; */
-    /*   bindings = <&none>; */
-    /*   key-positions = <32 33>; */
-    /* }; */
+    // Centremost keys
+    combo_thumb_34 {
+      timeout-ms = <COMBO_TERM>;
+      require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
+      bindings = <&none>;
+      key-positions = <LH0 RH0>;
+    };
 
     // Middle key on left thumb, right key on right thumb.
     combo_thumb_25 {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
       bindings = <&mo WIN>;
-      key-positions = <31 34>;
+      key-positions = <LH1 RH1>;
     };
   };
 };
