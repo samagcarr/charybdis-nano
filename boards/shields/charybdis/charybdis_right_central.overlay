@@ -69,10 +69,10 @@
     #input-processor-cells = <0>;
     // track_remainders;
     // Right, Left, Down, Up
-    bindings = <&kp LGUI(LCTRL(RIGHT))> // Next virtual desktop
-             , <&kp LGUI(LCTRL(LEFT))> // Previous virtual desktop
-             , <&kp LGUI(D)> // Show desktop
-             , <&kp LGUI(TAB)> // Overview
+    bindings = <&kp LGUI(LCTRL(RIGHT))>
+             , <&kp LGUI(LCTRL(LEFT))>
+             , <&kp LGUI(D)>
+             , <&kp LGUI(TAB)>
              ;
     tick = <40>;
     wait-ms = <0>;
