@@ -92,7 +92,7 @@ parse_config:
       "draw_separate": t
     "combo_thumb_25":
       "draw_separate": t
-  zmk_remove_keycode_prefix: ["UC_", "KP_"]
+  zmk_remove_keycode_prefix: ["UC_"]
   sticky_label: $$mdi:gesture-tap-hold$$
   modifier_fn_map:
     left_ctrl: "⎈"
@@ -108,10 +108,10 @@ parse_config:
     "&mkp MB5": "↠"
     "&mkp MB4": "↞"
     TAB: "⭾"
-    "KP_DIVIDE": "/"
-    "KP_MULTIPLY": "*"
-    "KP_MINUS": "-"
-    "KP_PLUS": "+"
+    KP_DIVIDE: "/"
+    KP_MULTIPLY: "*"
+    KP_MINUS: "-"
+    KP_PLUS: "+"
     "KP_ENTER": "⎆"
     "KP_N0": "𝟘"
     "KP_N1": "𝟙"
