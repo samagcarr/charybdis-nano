@@ -1429,13 +1429,11 @@ text {
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key trans"/>
 <text x="0" y="0" class="key trans tap">▽</text>
 </g>
-<g transform="translate(338, 202)" class="key trans keypos-24">
-<rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key trans"/>
-<text x="0" y="0" class="key trans tap">▽</text>
+<g transform="translate(338, 202)" class="key held keypos-24">
+<rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key held"/>
 </g>
-<g transform="translate(788, 202)" class="key trans keypos-25">
-<rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key trans"/>
-<text x="0" y="0" class="key trans tap">▽</text>
+<g transform="translate(788, 202)" class="key held keypos-25">
+<rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key held"/>
 </g>
 <g transform="translate(862, 202)" class="key keypos-26">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key"/>
@@ -1463,11 +1461,13 @@ text {
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key trans"/>
 <text x="0" y="0" class="key trans tap">▽</text>
 </g>
-<g transform="translate(494, 313) rotate(20.0)" class="key held keypos-32">
-<rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key held"/>
+<g transform="translate(494, 313) rotate(20.0)" class="key trans keypos-32">
+<rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key trans"/>
+<text x="0" y="0" class="key trans tap">▽</text>
 </g>
-<g transform="translate(631, 313) rotate(-20.0)" class="key held keypos-33">
-<rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key held"/>
+<g transform="translate(631, 313) rotate(-20.0)" class="key trans keypos-33">
+<rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key trans"/>
+<text x="0" y="0" class="key trans tap">▽</text>
 </g>
 <g transform="translate(708, 292) rotate(-10.0)" class="key trans keypos-34">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key trans"/>
@@ -5214,9 +5214,121 @@ text {
 <g transform="translate(0, 28)">
 <g transform="translate(38, 38)" class="key  combo-separate keypos-0">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key  combo-separate"/>
-<a href="#Func">
-<text x="0" y="0" class="key  combo-separate tap layer-activator">Func</text>
+<a href="#Sys">
+<text x="0" y="0" class="key  combo-separate tap layer-activator">Sys</text>
 </a></g>
+<g transform="translate(19, 130)" class="key keypos-1">
+<rect rx="6" ry="6" x="-17" y="-17" width="34" height="34" class="key"/>
+</g>
+<g transform="translate(56, 107)" class="key keypos-2">
+<rect rx="6" ry="6" x="-17" y="-17" width="34" height="34" class="key"/>
+</g>
+<g transform="translate(94, 96)" class="key keypos-3">
+<rect rx="6" ry="6" x="-17" y="-17" width="34" height="34" class="key"/>
+</g>
+<g transform="translate(131, 103)" class="key keypos-4">
+<rect rx="6" ry="6" x="-17" y="-17" width="34" height="34" class="key"/>
+</g>
+<g transform="translate(169, 103)" class="key keypos-5">
+<rect rx="6" ry="6" x="-17" y="-17" width="34" height="34" class="key"/>
+</g>
+<g transform="translate(394, 103)" class="key keypos-6">
+<rect rx="6" ry="6" x="-17" y="-17" width="34" height="34" class="key"/>
+</g>
+<g transform="translate(431, 103)" class="key keypos-7">
+<rect rx="6" ry="6" x="-17" y="-17" width="34" height="34" class="key"/>
+</g>
+<g transform="translate(469, 96)" class="key keypos-8">
+<rect rx="6" ry="6" x="-17" y="-17" width="34" height="34" class="key"/>
+</g>
+<g transform="translate(506, 107)" class="key keypos-9">
+<rect rx="6" ry="6" x="-17" y="-17" width="34" height="34" class="key"/>
+</g>
+<g transform="translate(544, 130)" class="key keypos-10">
+<rect rx="6" ry="6" x="-17" y="-17" width="34" height="34" class="key"/>
+</g>
+<g transform="translate(19, 167)" class="key keypos-11">
+<rect rx="6" ry="6" x="-17" y="-17" width="34" height="34" class="key"/>
+</g>
+<g transform="translate(56, 144)" class="key keypos-12">
+<rect rx="6" ry="6" x="-17" y="-17" width="34" height="34" class="key"/>
+</g>
+<g transform="translate(94, 133)" class="key keypos-13">
+<rect rx="6" ry="6" x="-17" y="-17" width="34" height="34" class="key"/>
+</g>
+<g transform="translate(131, 141)" class="key keypos-14">
+<rect rx="6" ry="6" x="-17" y="-17" width="34" height="34" class="key"/>
+</g>
+<g transform="translate(169, 141)" class="key keypos-15">
+<rect rx="6" ry="6" x="-17" y="-17" width="34" height="34" class="key"/>
+</g>
+<g transform="translate(394, 141)" class="key keypos-16">
+<rect rx="6" ry="6" x="-17" y="-17" width="34" height="34" class="key"/>
+</g>
+<g transform="translate(431, 141)" class="key keypos-17">
+<rect rx="6" ry="6" x="-17" y="-17" width="34" height="34" class="key"/>
+</g>
+<g transform="translate(469, 133)" class="key keypos-18">
+<rect rx="6" ry="6" x="-17" y="-17" width="34" height="34" class="key"/>
+</g>
+<g transform="translate(506, 144)" class="key keypos-19">
+<rect rx="6" ry="6" x="-17" y="-17" width="34" height="34" class="key"/>
+</g>
+<g transform="translate(544, 167)" class="key keypos-20">
+<rect rx="6" ry="6" x="-17" y="-17" width="34" height="34" class="key"/>
+</g>
+<g transform="translate(19, 204)" class="key keypos-21">
+<rect rx="6" ry="6" x="-17" y="-17" width="34" height="34" class="key"/>
+</g>
+<g transform="translate(56, 182)" class="key keypos-22">
+<rect rx="6" ry="6" x="-17" y="-17" width="34" height="34" class="key"/>
+</g>
+<g transform="translate(94, 171)" class="key keypos-23">
+<rect rx="6" ry="6" x="-17" y="-17" width="34" height="34" class="key"/>
+</g>
+<g transform="translate(131, 178)" class="key keypos-24">
+<rect rx="6" ry="6" x="-17" y="-17" width="34" height="34" class="key"/>
+</g>
+<g transform="translate(169, 178)" class="key held keypos-25">
+<rect rx="6" ry="6" x="-17" y="-17" width="34" height="34" class="key held"/>
+</g>
+<g transform="translate(394, 178)" class="key held keypos-26">
+<rect rx="6" ry="6" x="-17" y="-17" width="34" height="34" class="key held"/>
+</g>
+<g transform="translate(431, 178)" class="key keypos-27">
+<rect rx="6" ry="6" x="-17" y="-17" width="34" height="34" class="key"/>
+</g>
+<g transform="translate(469, 171)" class="key keypos-28">
+<rect rx="6" ry="6" x="-17" y="-17" width="34" height="34" class="key"/>
+</g>
+<g transform="translate(506, 182)" class="key keypos-29">
+<rect rx="6" ry="6" x="-17" y="-17" width="34" height="34" class="key"/>
+</g>
+<g transform="translate(544, 204)" class="key keypos-30">
+<rect rx="6" ry="6" x="-17" y="-17" width="34" height="34" class="key"/>
+</g>
+<g transform="translate(169, 220)" class="key keypos-31">
+<rect rx="6" ry="6" x="-17" y="-17" width="34" height="34" class="key"/>
+</g>
+<g transform="translate(208, 223) rotate(10.0)" class="key keypos-32">
+<rect rx="6" ry="6" x="-17" y="-17" width="34" height="34" class="key"/>
+</g>
+<g transform="translate(247, 233) rotate(20.0)" class="key keypos-33">
+<rect rx="6" ry="6" x="-17" y="-17" width="34" height="34" class="key"/>
+</g>
+<g transform="translate(316, 233) rotate(-20.0)" class="key keypos-34">
+<rect rx="6" ry="6" x="-17" y="-17" width="34" height="34" class="key"/>
+</g>
+<g transform="translate(354, 223) rotate(-10.0)" class="key keypos-35">
+<rect rx="6" ry="6" x="-17" y="-17" width="34" height="34" class="key"/>
+</g>
+</g>
+</g>
+<g transform="translate(622, 9154)" class="layer-combopos-27">
+<g transform="translate(0, 28)">
+<g transform="translate(38, 38)" class="key  combo-separate keypos-0">
+<rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key  combo-separate"/>
+</g>
 <g transform="translate(19, 130)" class="key keypos-1">
 <rect rx="6" ry="6" x="-17" y="-17" width="34" height="34" class="key"/>
 </g>
@@ -5324,7 +5436,7 @@ text {
 </g>
 </g>
 </g>
-<g transform="translate(622, 9154)" class="layer-combopos-27">
+<g transform="translate(30, 9439)" class="layer-combopos-28">
 <g transform="translate(0, 28)">
 <g transform="translate(38, 38)" class="key  combo-separate keypos-0">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key  combo-separate"/>
@@ -5438,7 +5550,7 @@ text {
 </g>
 </g>
 </g>
-<g transform="translate(30, 9439)" class="layer-combopos-28">
+<g transform="translate(622, 9439)" class="layer-combopos-29">
 <g transform="translate(0, 28)">
 <g transform="translate(38, 38)" class="key  combo-separate keypos-0">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key  combo-separate"/>
@@ -5552,13 +5664,11 @@ text {
 </g>
 </g>
 </g>
-<g transform="translate(622, 9439)" class="layer-combopos-29">
+<g transform="translate(30, 9724)" class="layer-combopos-30">
 <g transform="translate(0, 28)">
 <g transform="translate(38, 38)" class="key  combo-separate keypos-0">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key  combo-separate"/>
-<a href="#Sys">
-<text x="0" y="0" class="key  combo-separate tap layer-activator">Sys</text>
-</a></g>
+</g>
 <g transform="translate(19, 130)" class="key keypos-1">
 <rect rx="6" ry="6" x="-17" y="-17" width="34" height="34" class="key"/>
 </g>
@@ -5666,7 +5776,7 @@ text {
 </g>
 </g>
 </g>
-<g transform="translate(30, 9724)" class="layer-combopos-30">
+<g transform="translate(622, 9724)" class="layer-combopos-31">
 <g transform="translate(0, 28)">
 <g transform="translate(38, 38)" class="key  combo-separate keypos-0">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key  combo-separate"/>
