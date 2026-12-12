@@ -135,21 +135,21 @@
     combo_5_down {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
-      bindings = <&ltgtmm>;
+      bindings = <&none>;
       key-positions = <14 24>;
     };
 
     combo_6_down {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
-      bindings = <&bracemm>;
+      bindings = <&none>;
       key-positions = <15 25>;
     };
 
     combo_7_down {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
-      bindings = <&bracketmm>;
+      bindings = <&bracemm>;
       key-positions = <16 26>;
     };
 
@@ -187,14 +187,14 @@
     combo_fg {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
-      bindings = <&none>;
+      bindings = <&ltgtmm>;
       key-positions = <13 14>;
     };
 
     combo_hj {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
-      bindings = <&shiftcaps>;
+      bindings = <&bracketmm>;
       key-positions = <15 16>;
     };
 
