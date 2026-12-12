@@ -10,21 +10,22 @@
     compatible = "zmk,combos";
 
     // Gesture combos
-    // Two fingers
-    combo_gesture_two {
+    // Two fingers - can be replaced by inertial scrolling
+    /* combo_gesture_two {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
       bindings = <&gesture GESTURE_SWIPE2>;
       key-positions = <12 13>;
-    };
+    }; */
 
+    // Up is task view, down is hide all other apps, left and right are alt tab/shift alt tab.
     combo_gesture_three {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
       bindings = <&gesture GESTURE_SWIPE3>;
       key-positions = <11 12 13>;
     };
-
+    // Up is "multitasking view", which I'd swear is the same as Task View in the three-finger options. Down is show desktop, left and right switch virtual desktops. Between this and the above three-finger gestures, the only one I'm not sure about replicating is hiding all but the currently focused app.
     combo_gesture_four {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
@@ -68,7 +69,7 @@
       key-positions = <4 14>;
     };
 
-    combo_6_up {
+
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
       bindings = <&mt F6 CARET>;
@@ -176,13 +177,12 @@
 
     // Easy-to-press horizontal combos - should add SD, L;
 
-    // replaced by gestures
-    /* combo_df { */
-    /*   timeout-ms = <COMBO_TERM>; */
-    /*   require-prior-idle-ms = <COMBO_PRIOR_IDLE>; */
-    /*   bindings = <&none>; */
-    /*   key-positions = <12 13>; */
-    /* }; */
+    combo_df {
+      timeout-ms = <COMBO_TERM>;
+      require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
+      bindings = <&kp UNDERSCORE>;
+      key-positions = <12 13>;
+    };
 
     combo_fg {
       timeout-ms = <COMBO_TERM>;

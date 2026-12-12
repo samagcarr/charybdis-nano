@@ -70,11 +70,13 @@
 
   conditional_layers {
     compatible = "zmk,conditional-layers";
+
 		/* Slow scrolling */
     SlowScroll {
       if-layers = <SLOW SCROLL>;
       then-layer = <SLSC>;
     };
+
   };
 
   keymap {
