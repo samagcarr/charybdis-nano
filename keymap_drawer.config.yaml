@@ -134,16 +134,6 @@ parse_config:
       tap: $$mdi:backup-restore$$
     "&bootloader":
       tap: $$mdi:progress-download$$
-    LCTRL: $$mdi:apple-keyboard-control$$
-    LALT: $$mdi:apple-keyboard-option$$
-    LSHIFT: $$mdi:apple-keyboard-shift$$
-    LSHFT: $$mdi:apple-keyboard-shift$$
-    LCMD: $$mdi:apple-keyboard-command$$
-    RCTRL: $$mdi:apple-keyboard-control$$
-    RALT: $$mdi:apple-keyboard-option$$
-    RSHIFT: $$mdi:apple-keyboard-shift$$
-    RSHFT: $$mdi:apple-keyboard-shift$$
-    RCMD: $$mdi:apple-keyboard-command$$
     UP: $$mdi:arrow-up-bold$$
     DOWN: $$mdi:arrow-down-bold$$
     LEFT: $$mdi:arrow-left-bold$$
@@ -152,17 +142,17 @@ parse_config:
     PG_DN: $$mdi:transfer-down$$
     ENTER:
       type: enter
-      tap: $$mdi:keyboard-return$$
-    ESCAPE: $$mdi:keyboard-esc$$
-    TAB: $$mdi:keyboard-tab$$
+      tap: "⎆"
+    ESCAPE: "⎋"
+    TAB: "⭾"
     LS(TAB): $$mdi:keyboard-tab-reverse$$
     SPACE: $$mdi:keyboard-space$$
     BACKSPACE:
       type: backspace
-      tap: $$mdi:backspace$$
+      tap: "⎆"
     BSPC:
       type: backspace
-      tap: $$mdi:backspace$$
+      tap: "⎆"
     DELETE: $$mdi:backspace-reverse-outline$$
     DEL: $$mdi:backspace-reverse-outline$$
     CAPSLOCK: $$mdi:apple-keyboard-caps$$
