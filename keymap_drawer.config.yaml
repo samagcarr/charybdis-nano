@@ -95,8 +95,11 @@ parse_config:
     left_gui: "❖"
     right_gui: "❖"
   raw_binding_map:
-    "&caps_word": "🆆"
+    "&auto_caps_word": "🆆"
+    CAPSLOCK: "🅲"
     "&num_word": "🅽"
+    "&mkp MB5": "↠"
+    "&mkp MB4": "↞"
     "&click_paste": "Click+Paste"
     "&bat_print": $$mdi:battery-unknown$$
     "&bt BT_SEL 0":
