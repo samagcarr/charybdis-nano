@@ -525,6 +525,7 @@ combos:
   k: Sys
 - p: [30, 31]
   k: Media
+  draw_separate: true
 - p: [31, 32]
   k: Top
 - p: [33, 34]
