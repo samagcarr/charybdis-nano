@@ -201,7 +201,7 @@
     combo_jk {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
-      bindings = <&none>;
+      bindings = <&kp MINUS>;
       key-positions = <16 17>;
     };
 
