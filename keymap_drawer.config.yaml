@@ -108,6 +108,7 @@ parse_config:
     "&mkp MB5": "↠"
     "&mkp MB4": "↞"
     TAB: "⭾"
+    ESCAPE: "⎋"
     KP_DIVIDE: "/"
     KP_MULTIPLY: "*"
     KP_MINUS: "-"
@@ -173,7 +174,6 @@ parse_config:
     ENTER:
       type: enter
       tap: "⎆"
-    ESCAPE: "⎋"
     LS(TAB): $$mdi:keyboard-tab-reverse$$
     SPACE: $$mdi:keyboard-space$$
     BACKSPACE:
