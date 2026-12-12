@@ -381,15 +381,15 @@ text {
 </g>
 <g transform="translate(631, 313) rotate(-20.0)" class="key keypos-33">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key"/>
-<text x="0" y="0" class="key tap">ENTER</text>
-<a href="#Func">
-<text x="0" y="34" class="key hold layer-activator">Func</text>
-</a></g>
-<g transform="translate(708, 292) rotate(-10.0)" class="key keypos-34">
-<rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key"/>
 <text x="0" y="0" class="key tap">&amp;tabtd</text>
 <a href="#Media">
 <text x="0" y="34" class="key hold layer-activator">Media</text>
+</a></g>
+<g transform="translate(708, 292) rotate(-10.0)" class="key keypos-34">
+<rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key"/>
+<text x="0" y="0" class="key tap">ENTER</text>
+<a href="#Func">
+<text x="0" y="34" class="key hold layer-activator">Func</text>
 </a></g>
 </g>
 </g>
@@ -1818,12 +1818,12 @@ text {
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key trans"/>
 <text x="0" y="0" class="key trans tap">▽</text>
 </g>
-<g transform="translate(631, 313) rotate(-20.0)" class="key trans keypos-33">
+<g transform="translate(631, 313) rotate(-20.0)" class="key held keypos-33">
+<rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key held"/>
+</g>
+<g transform="translate(708, 292) rotate(-10.0)" class="key trans keypos-34">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key trans"/>
 <text x="0" y="0" class="key trans tap">▽</text>
-</g>
-<g transform="translate(708, 292) rotate(-10.0)" class="key held keypos-34">
-<rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key held"/>
 </g>
 </g>
 </g>
@@ -2258,12 +2258,12 @@ text {
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key trans"/>
 <text x="0" y="0" class="key trans tap">▽</text>
 </g>
-<g transform="translate(631, 313) rotate(-20.0)" class="key held keypos-33">
-<rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key held"/>
-</g>
-<g transform="translate(708, 292) rotate(-10.0)" class="key trans keypos-34">
+<g transform="translate(631, 313) rotate(-20.0)" class="key trans keypos-33">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key trans"/>
 <text x="0" y="0" class="key trans tap">▽</text>
+</g>
+<g transform="translate(708, 292) rotate(-10.0)" class="key held keypos-34">
+<rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key held"/>
 </g>
 </g>
 </g>

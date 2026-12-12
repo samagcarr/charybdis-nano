@@ -34,8 +34,8 @@ layers:
   - '&key_repeat'
   - {t: '&sentence_space', h: Nums}
   - {t: BACKSPACE, h: Ctl+BACKSPACE, s: DELETE}
-  - {t: ENTER, h: Func}
   - {t: '&tabtd', h: Media}
+  - {t: ENTER, h: Func}
   Nums:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -358,8 +358,8 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
   - {type: held}
+  - {t: ▽, type: trans}
   Front:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -466,8 +466,8 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {type: held}
   - {t: ▽, type: trans}
+  - {type: held}
 combos:
 - p: [11, 12, 13]
   k: '&gesture GESTURE_SWIPE3'
