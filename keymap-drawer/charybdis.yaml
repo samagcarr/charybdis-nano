@@ -428,10 +428,10 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {type: held}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {type: held}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   Func:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -529,7 +529,3 @@ combos:
   k: Top
 - p: [33, 34]
   k: Front
-- p: [32, 33]
-  k: ''
-- p: [31, 34]
-  k: Win
