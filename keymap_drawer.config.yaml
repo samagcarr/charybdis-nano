@@ -80,6 +80,7 @@ draw_config:
 # Steal from https://github.com/minusfive/knucklehead/blob/main/keymap-drawer/config.yaml
 parse_config:
   preprocess: true
+  zmk_additional_includes: ["zmk-helpers/include"]
   # Should add additional styling to disambiguate
   # mark_alternative_layer_activators: true
   zmk_combos: {}

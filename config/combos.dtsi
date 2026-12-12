@@ -1,4 +1,4 @@
-// key-position labels - don't seem to work in combos
+// key-position labels - breaks keymap drawer.
 #include "zmk-helpers/key-labels/36.h"
 
 // window (ms) for both combo keys to be pressed
