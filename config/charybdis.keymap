@@ -94,7 +94,7 @@
       // 30-32
       &key_repeat  &spht NUMS 0  &backspace_tap 0 0
       // 33-34
-      &lt FUNC ENTER   &tabtap MEDIA 0
+      &tabtap MEDIA 0 &lt FUNC ENTER
       >;
       // sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
     };
