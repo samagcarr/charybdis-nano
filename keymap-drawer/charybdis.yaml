@@ -498,7 +498,7 @@ combos:
 - p: [13, 23]
   k: {t: (, s: )}
 - p: [14, 24]
-  k: '&num_word 1'
+  k: 🅽
 - p: [15, 25]
   k: {t: '&auto_caps_word', s: CAPSLOCK}
 - p: [16, 26]
