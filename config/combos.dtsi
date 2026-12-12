@@ -1,12 +1,10 @@
-// Gestures; see combos
-// #include <dt-bindings/zmk/trackball_gestures.h>
-// #include <behaviors/gesture.dtsi>
+// key-position labels - don't seem to work in combos
+#include "zmk-helpers/key-labels/36.h"
 
-#include "zmk-helpers/key-labels/36.h"                                      // key-position labels
-
-
-#define COMBO_TERM 35        // window (ms) for both combo keys to be pressed
-#define COMBO_PRIOR_IDLE 75       // must be idle this long before a combo can trigger (prevents accidental combos while typing)
+// window (ms) for both combo keys to be pressed
+#define COMBO_TERM 35
+// must be idle this long before a combo can trigger (prevents accidental combos while typing)
+#define COMBO_PRIOR_IDLE 75
 
 / {
   combos {
@@ -41,7 +39,7 @@
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
       bindings = <&mt F1 EXCLAMATION>;
-      key-positions = <LT0 LM0>;
+      key-positions = <0 10>;
     };
 
     combo_2_up {
