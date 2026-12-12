@@ -4195,8 +4195,9 @@ text {
 <g transform="translate(0, 28)">
 <g transform="translate(38, 38)" class="key  combo-separate keypos-0">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key  combo-separate"/>
-<text x="0" y="0" class="key  combo-separate tap">&lt;</text>
-<text x="0" y="-34" class="key  combo-separate shifted">&gt;</text>
+<text x="0" y="0" class="key  combo-separate tap">
+<tspan x="0" dy="-0.6em" style="font-size: 78%">&amp;num_word</tspan><tspan x="0" dy="1.2em" style="font-size: 78%">1</tspan>
+</text>
 </g>
 <g transform="translate(19, 130)" class="key keypos-1">
 <rect rx="6" ry="6" x="-17" y="-17" width="34" height="34" class="key"/>
@@ -4309,8 +4310,8 @@ text {
 <g transform="translate(0, 28)">
 <g transform="translate(38, 38)" class="key  combo-separate keypos-0">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key  combo-separate"/>
-<text x="0" y="0" class="key  combo-separate tap">{</text>
-<text x="0" y="-34" class="key  combo-separate shifted">}</text>
+<text x="0" y="0" class="key  combo-separate tap"><tspan style="font-size: 64%">&amp;auto_caps…</tspan></text>
+<text x="0" y="-34" class="key  combo-separate shifted"><tspan style="font-size: 88%">CAPSLOCK</tspan></text>
 </g>
 <g transform="translate(19, 130)" class="key keypos-1">
 <rect rx="6" ry="6" x="-17" y="-17" width="34" height="34" class="key"/>
@@ -4423,8 +4424,8 @@ text {
 <g transform="translate(0, 28)">
 <g transform="translate(38, 38)" class="key  combo-separate keypos-0">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key  combo-separate"/>
-<text x="0" y="0" class="key  combo-separate tap">[</text>
-<text x="0" y="-34" class="key  combo-separate shifted">]</text>
+<text x="0" y="0" class="key  combo-separate tap">{</text>
+<text x="0" y="-34" class="key  combo-separate shifted">}</text>
 </g>
 <g transform="translate(19, 130)" class="key keypos-1">
 <rect rx="6" ry="6" x="-17" y="-17" width="34" height="34" class="key"/>
@@ -4876,6 +4877,8 @@ text {
 <g transform="translate(0, 28)">
 <g transform="translate(38, 38)" class="key  combo-separate keypos-0">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key  combo-separate"/>
+<text x="0" y="0" class="key  combo-separate tap">&lt;</text>
+<text x="0" y="-34" class="key  combo-separate shifted">&gt;</text>
 </g>
 <g transform="translate(19, 130)" class="key keypos-1">
 <rect rx="6" ry="6" x="-17" y="-17" width="34" height="34" class="key"/>
@@ -4988,8 +4991,8 @@ text {
 <g transform="translate(0, 28)">
 <g transform="translate(38, 38)" class="key  combo-separate keypos-0">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key  combo-separate"/>
-<text x="0" y="0" class="key  combo-separate tap"><tspan style="font-size: 64%">&amp;auto_caps…</tspan></text>
-<text x="0" y="-34" class="key  combo-separate shifted"><tspan style="font-size: 88%">CAPSLOCK</tspan></text>
+<text x="0" y="0" class="key  combo-separate tap">[</text>
+<text x="0" y="-34" class="key  combo-separate shifted">]</text>
 </g>
 <g transform="translate(19, 130)" class="key keypos-1">
 <rect rx="6" ry="6" x="-17" y="-17" width="34" height="34" class="key"/>
@@ -5102,6 +5105,7 @@ text {
 <g transform="translate(0, 28)">
 <g transform="translate(38, 38)" class="key  combo-separate keypos-0">
 <rect rx="6" ry="6" x="-36" y="-36" width="71" height="71" class="key  combo-separate"/>
+<text x="0" y="0" class="key  combo-separate tap">-</text>
 </g>
 <g transform="translate(19, 130)" class="key keypos-1">
 <rect rx="6" ry="6" x="-17" y="-17" width="34" height="34" class="key"/>
