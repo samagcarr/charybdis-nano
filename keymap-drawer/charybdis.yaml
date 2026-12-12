@@ -520,7 +520,7 @@ combos:
 - p: [15, 16]
   k: {t: '&auto_caps_word', s: CAPSLOCK}
 - p: [16, 17]
-  k: ''
+  k: '-'
 - p: [24, 25]
   k: Sys
 - p: [30, 31]
