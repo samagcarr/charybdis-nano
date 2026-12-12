@@ -28,8 +28,8 @@ layers:
   - B
   - N
   - M
-  - {t: ',', h: '&mkp MB4'}
-  - {t: ., h: '&mkp MB5'}
+  - {t: ',', h: ↞}
+  - {t: ., h: ↠}
   - {t: /, h: Mouse}
   - '&key_repeat'
   - {t: '&sentence_space', h: Nums}
@@ -500,7 +500,7 @@ combos:
 - p: [14, 24]
   k: 🅽
 - p: [15, 25]
-  k: {t: '&auto_caps_word', s: CAPSLOCK}
+  k: {t: 🆆, s: CAPSLOCK}
 - p: [16, 26]
   k: {t: '{', s: '}'}
 - p: [17, 27]
