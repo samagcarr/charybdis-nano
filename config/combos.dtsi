@@ -204,12 +204,22 @@
       bindings = <&none>;
       key-positions = <16 17>;
     };
+
+    // Misc
+    // For system layer - hard to hit accidentally, can still hit other keys.
+    combo_bn {
+      timeout-ms = <COMBO_TERM>;
+      require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
+      bindings = <&mo SYS>;
+      key-positions = <24 25>;
+    };
+
     // Thumb combos
     /* Combos by which pairs of thumb keys they use; from leftmost. */
     combo_thumb_12 {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
-      bindings = <&mo FUNC>;
+      bindings = <&none>;
       key-positions = <30 31>;
     };
 
@@ -223,7 +233,6 @@
     combo_thumb_45 {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
-      //      bindings = <&mo FRONT>;
       bindings = <&mo FRONT>;
       key-positions = <33 34>;
     };
@@ -232,7 +241,7 @@
     combo_thumb_34 {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
-      bindings = <&mo SYS>;
+      bindings = <&none>;
       key-positions = <32 33>;
     };
 

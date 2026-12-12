@@ -55,10 +55,11 @@
   default-mode = <UC_MODE_WIN_COMPOSE>;  // Needs https://github.com/ell1010/wincompose, uses RALT
 };
 
-// Defaults for caps-word behaviour
-#define CONTINUE_LIST <UNDERSCORE BACKSPACE DELETE MINUS>
+// Defaults for caps-word behaviour, num-word layer
+#define CONTINUE_LIST <UNDERSCORE BACKSPACE DELETE MINUS KP_MINUS>
 &caps_word { continue-list = CONTINUE_LIST; };
 &auto_caps_word { continue-list = CONTINUE_LIST; };
+&num_word { continue-list = <KP_DIVIDE KP_MULTIPLY EQUAL KP_PLUS KP_MINUS KP_ENTER SPACE TAB COMMA DOT KP_DOT BSPC DEL>};
 
 / {
   macros {
