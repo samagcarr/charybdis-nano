@@ -85,7 +85,11 @@ parse_config:
   # Should add additional styling to disambiguate
   # mark_alternative_layer_activators: true
   zmk_combos:
-    "combo_thumb_12":
+    "combo_sys":
+      "draw_separate": t
+    "combo_thumb_34":
+      "draw_separate": t
+    "combo_thumb_25":
       "draw_separate": t
   zmk_remove_keycode_prefix: ["UC_"]
   sticky_label: $$mdi:gesture-tap-hold$$
