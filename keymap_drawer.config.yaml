@@ -167,6 +167,7 @@ parse_config:
     LEFT: "←"
     RIGHT: "→"
     UNION: "∪"
+    UC_UNION: "∪"
   raw_binding_map:
     "&auto_caps_word": "🆆"
     "&num_word": "🅽"
