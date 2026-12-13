@@ -85,6 +85,8 @@ parse_config:
   zmk_additional_includes: ["zmk-helpers/include"]
   # Should add additional styling to disambiguate
   # mark_alternative_layer_activators: true
+  zmk_remove_keycode_prefix:
+    - "UC_"
   layer_legend_map:
     Window Management: "🗔"
     Space Cadet Front Keys: "FRNT"
@@ -164,6 +166,7 @@ parse_config:
     DOWN: "↓"
     LEFT: "←"
     RIGHT: "→"
+    UNION: "∪"
   raw_binding_map:
     "&auto_caps_word": "🆆"
     "&num_word": "🅽"
