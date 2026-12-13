@@ -442,9 +442,8 @@ text {
 <g transform="translate(471, 233) rotate(-20.0)" class="key keypos-33">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <use href="#mdi:window-restore" xlink:href="#mdi:window-restore" x="-7" y="-7" height="14" width="14.0" class="key tap glyph mdi:window-restore"/>
-<a href="#x_x">
-<text x="0" y="24" class="key hold layer-activator">🅵</text>
-</a></g>
+<text x="0" y="24" class="key hold">🅵</text>
+</g>
 <g transform="translate(529, 218) rotate(-10.0)" class="key keypos-34">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <text x="0" y="0" class="key tap">⎆</text>
@@ -848,14 +847,12 @@ text {
 </g>
 <g transform="translate(140, 140)" class="key keypos-22">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
-<a href="#Scroll">
-<text x="0" y="0" class="key tap layer-activator">Scroll</text>
-</a></g>
+<text x="0" y="0" class="key tap">↕</text>
+</g>
 <g transform="translate(196, 151)" class="key keypos-23">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
-<a href="#Slow">
-<text x="0" y="0" class="key tap layer-activator">Slow</text>
-</a></g>
+<text x="0" y="0" class="key tap">⋯</text>
+</g>
 <g transform="translate(252, 151)" class="key trans keypos-24">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key trans"/>
 <text x="0" y="0" class="key trans tap">▽</text>
@@ -866,14 +863,12 @@ text {
 </g>
 <g transform="translate(644, 151)" class="key keypos-26">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
-<a href="#Slow">
-<text x="0" y="0" class="key tap layer-activator">Slow</text>
-</a></g>
+<text x="0" y="0" class="key tap">⋯</text>
+</g>
 <g transform="translate(700, 140)" class="key keypos-27">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
-<a href="#Scroll">
-<text x="0" y="0" class="key tap layer-activator">Scroll</text>
-</a></g>
+<text x="0" y="0" class="key tap">↕</text>
+</g>
 <g transform="translate(756, 157)" class="key trans keypos-28">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key trans"/>
 <text x="0" y="0" class="key trans tap">▽</text>
@@ -904,8 +899,8 @@ text {
 </g>
 </g>
 </g>
-<g transform="translate(30, 1301)" class="layer-Scroll">
-<text x="0" y="28" class="label" id="Scroll">Scroll:</text>
+<g transform="translate(30, 1301)" class="layer-Trackball Scroll">
+<text x="0" y="28" class="label" id="Trackball-Scroll">Trackball Scroll:</text>
 <g transform="translate(0, 56)">
 <g transform="translate(28, 78)" class="key trans keypos-0">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key trans"/>
@@ -1047,8 +1042,8 @@ text {
 </g>
 </g>
 </g>
-<g transform="translate(30, 1626)" class="layer-Slow">
-<text x="0" y="28" class="label" id="Slow">Slow:</text>
+<g transform="translate(30, 1626)" class="layer-Slow Movement">
+<text x="0" y="28" class="label" id="Slow-Movement">Slow Movement:</text>
 <g transform="translate(0, 56)">
 <g transform="translate(28, 78)" class="key trans keypos-0">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key trans"/>
@@ -1190,8 +1185,8 @@ text {
 </g>
 </g>
 </g>
-<g transform="translate(30, 1952)" class="layer-SlSc">
-<text x="0" y="28" class="label" id="SlSc">SlSc:</text>
+<g transform="translate(30, 1952)" class="layer-Slow Scrolling">
+<text x="0" y="28" class="label" id="Slow-Scrolling">Slow Scrolling:</text>
 <g transform="translate(0, 56)">
 <g transform="translate(28, 78)" class="key trans keypos-0">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key trans"/>
@@ -1739,7 +1734,7 @@ text {
 </g>
 <g transform="translate(588, 95)" class="key keypos-15">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
-<text x="0" y="0" class="key tap">⯬</text>
+<text x="0" y="0" class="key tap">⏪︎</text>
 </g>
 <g transform="translate(644, 95)" class="key keypos-16">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
@@ -1755,7 +1750,7 @@ text {
 </g>
 <g transform="translate(812, 134)" class="key keypos-19">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
-<text x="0" y="0" class="key tap">⯮</text>
+<text x="0" y="0" class="key tap">⏩︎</text>
 </g>
 <g transform="translate(28, 190)" class="key trans keypos-20">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key trans"/>
@@ -2103,8 +2098,8 @@ text {
 </g>
 </g>
 </g>
-<g transform="translate(30, 3903)" class="layer-🅵">
-<text x="0" y="28" class="label" id="x_x">🅵:</text>
+<g transform="translate(30, 3903)" class="layer-Function Keys">
+<text x="0" y="28" class="label" id="Function-Keys">Function Keys:</text>
 <g transform="translate(0, 56)">
 <g transform="translate(28, 78)" class="key trans keypos-0">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key trans"/>
@@ -2124,7 +2119,7 @@ text {
 </g>
 <g transform="translate(252, 39)" class="key keypos-4">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
-<text x="0" y="0" class="key tap">📷</text>
+<text x="0" y="0" class="key tap">⎙</text>
 </g>
 <g transform="translate(588, 39)" class="key keypos-5">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
