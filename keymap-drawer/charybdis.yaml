@@ -438,7 +438,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - 📷
-  - KP NUMLOCK
+  - $$mdi:numeric$$
   - F7
   - F8
   - F9
@@ -458,7 +458,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - PAUSE BREAK
+  - ⎊
   - F1
   - F2
   - F3
