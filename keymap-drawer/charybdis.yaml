@@ -89,9 +89,9 @@ layers:
   - {t: →, h: ⇥, s: ⇥}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: HOME, h: ⎈HOME}
+  - {t: ⇱, h: ⎈⇱}
   - {t: PAGE DOWN, h: ⎈PAGE DOWN}
-  - {t: END, h: ⎈END}
+  - {t: ⇲, h: ⎈⇲}
   - {t: ▽, type: trans}
   - ⎈Z
   - ⎈X
@@ -396,8 +396,8 @@ layers:
   - {t: ▽, type: trans}
   - {type: held}
   - {type: held}
-  🗔:
-  - ❖HOME
+  WIN:
+  - ❖⇱
   - ❖⎈LEFT
   - ❖UP
   - ❖⎈RIGHT
@@ -538,4 +538,4 @@ combos:
 - p: [32, 33]
   k: ''
 - p: [31, 34]
-  k: Window Management
+  k: 🗔
