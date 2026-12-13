@@ -21,7 +21,7 @@ layers:
   - {t: K, h: RCTRL}
   - {t: L, h: LALT}
   - {t: ;, h: RGUI}
-  - {t: Z, h: 🖲e}
+  - {t: Z, h: 🖲}
   - X
   - C
   - V
@@ -30,7 +30,7 @@ layers:
   - M
   - {t: ',', h: ↞}
   - {t: ., h: ↠}
-  - {t: /, h: 🖲e}
+  - {t: /, h: 🖲}
   - ⭮
   - {t: '$$mdi:keyboard-space$$', h: Nums}
   - {t: BACKSPACE, h: ⎈BACKSPACE, s: DELETE}
@@ -108,7 +108,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {type: held}
-  🖲e:
+  🖲:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -538,4 +538,4 @@ combos:
 - p: [32, 33]
   k: ''
 - p: [31, 34]
-  k: 🗔
+  k: Window Management
