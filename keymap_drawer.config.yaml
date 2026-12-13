@@ -109,6 +109,19 @@ parse_config:
     "&auto_caps_word": "🆆"
     "&tabtd2": $$mdi:window-restore$$
     CAPSLOCK: "🅲"
+    UP: $$mdi:arrow-up-bold$$
+    DOWN: $$mdi:arrow-down-bold$$
+    LEFT: $$mdi:arrow-left-bold$$
+    RIGHT: $$mdi:arrow-right-bold$$
+    PG_UP: $$mdi:transfer-up$$
+    PG_DN: $$mdi:transfer-down$$
+    SPACE: $$mdi:keyboard-space$$
+    BACKSPACE:
+      tap: "⎆"
+    BSPC:
+      tap: "⎆"
+    DELETE: $$mdi:backspace-reverse-outline$$
+    DEL: $$mdi:backspace-reverse-outline$$
     "&num_word": "🅽"
     "&mkp MB5": "↠"
     "&mkp MB4": "↞"
@@ -180,21 +193,6 @@ parse_config:
       tap: $$mdi:backup-restore$$
     "&bootloader":
       tap: $$mdi:progress-download$$
-    UP: $$mdi:arrow-up-bold$$
-    DOWN: $$mdi:arrow-down-bold$$
-    LEFT: $$mdi:arrow-left-bold$$
-    RIGHT: $$mdi:arrow-right-bold$$
-    PG_UP: $$mdi:transfer-up$$
-    PG_DN: $$mdi:transfer-down$$
-    SPACE: $$mdi:keyboard-space$$
-    BACKSPACE:
-      tap: "⎆"
-    BSPC:
-      tap: "⎆"
-    DELETE: $$mdi:backspace-reverse-outline$$
-    DEL: $$mdi:backspace-reverse-outline$$
-    CAPSLOCK: $$mdi:apple-keyboard-caps$$
-    CAPS: $$mdi:apple-keyboard-caps$$
     C_MUTE: $$mdi:volume-off$$
     C_VOLUME_UP: $$mdi:volume-high$$
     C_VOLUME_DOWN: $$mdi:volume-low$$
