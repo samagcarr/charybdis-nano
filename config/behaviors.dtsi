@@ -222,10 +222,11 @@
 			bindings = <&lt FUNC LA(TAB)>, <&swapper>;
 		};
 
-    // Reimpliment with C-S-TAB
+    // Reimpliment with C-S-TAB - much simpler, built in to Windows
     tabtd2: tabtd2 {
       compatible = "zmk,behavior-tap-dance";
       #binding-cells = <0>;
+      tapping-term-ms = <300>;
       bindings = <&kp LA(TAB)>
                , <&kp LC(LA(TAB))>
                ;
