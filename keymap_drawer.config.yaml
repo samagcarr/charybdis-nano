@@ -111,6 +111,14 @@ parse_config:
     keycode_combiner: "{mods}{key}"
     mod_combiner: "{mod_1}{mod_2}"
   zmk_keycode_map:
+    LCTRL: "⎈"
+    RCTRL: "⎈"
+    LSHFT: "⇧"
+    RSHFT: "⇧"
+    LGUI: "❖"
+    RGUI: "❖"
+    LALT: "◆"
+    RALT: "◆"
     ESCAPE: "⎋"
     BACKSPACE:
       tap: "⎆"
