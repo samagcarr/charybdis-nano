@@ -1335,11 +1335,9 @@ text {
 <tspan x="0" dy="-1.2em" style="font-size: 78%">&amp;zbdm</tspan><tspan x="0" dy="1.2em" style="font-size: 78%">ZBDM_PLAY</tspan><tspan x="0" dy="1.2em" style="font-size: 78%">0</tspan>
 </text>
 </g>
-<g transform="translate(812, 78)" class="key keypos-9">
-<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
-<text x="0" y="0" class="key tap">
-<tspan x="0" dy="-1.2em" style="font-size: 64%">&amp;zbdm</tspan><tspan x="0" dy="1.2em" style="font-size: 64%">ZBDM_CANCEL</tspan><tspan x="0" dy="1.2em" style="font-size: 64%">0</tspan>
-</text>
+<g transform="translate(812, 78)" class="key trans keypos-9">
+<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key trans"/>
+<text x="0" y="0" class="key trans tap">▽</text>
 </g>
 <g transform="translate(28, 134)" class="key held keypos-10">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key held"/>
@@ -1374,9 +1372,11 @@ text {
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key trans"/>
 <text x="0" y="0" class="key trans tap">▽</text>
 </g>
-<g transform="translate(756, 101)" class="key trans keypos-18">
-<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key trans"/>
-<text x="0" y="0" class="key trans tap">▽</text>
+<g transform="translate(756, 101)" class="key keypos-18">
+<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
+<text x="0" y="0" class="key tap">
+<tspan x="0" dy="-1.2em" style="font-size: 64%">&amp;zbdm</tspan><tspan x="0" dy="1.2em" style="font-size: 64%">ZBDM_CANCEL</tspan><tspan x="0" dy="1.2em" style="font-size: 64%">0</tspan>
+</text>
 </g>
 <g transform="translate(812, 134)" class="key held keypos-19">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key held"/>
@@ -4169,9 +4169,8 @@ text {
 <g transform="translate(0, 28)">
 <g transform="translate(28, 28)" class="key  combo-separate keypos-0">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key  combo-separate"/>
-<text x="0" y="0" class="key  combo-separate tap">
-<tspan x="0" dy="-0.6em">&amp;mt</tspan><tspan x="0" dy="1.2em">F12</tspan>
-</text>
+<text x="0" y="0" class="key  combo-separate tap">0</text>
+<text x="0" y="24" class="key  combo-separate hold">&#x27;</text>
 </g>
 <g transform="translate(14, 97)" class="key keypos-1">
 <rect rx="6" ry="6" x="-12" y="-12" width="24" height="24" class="key"/>
