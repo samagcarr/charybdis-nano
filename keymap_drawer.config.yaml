@@ -131,8 +131,14 @@ parse_config:
     KP_N8: "𝟠"
     KP_N9: "𝟡"
     "&zbdm ZBDM_CANCEL": $$mdi:cog-stop$$
-    "&zbdm ZBDM_TOGGLE": $$mdi:cog-outline$$
-    "&zbdm ZBDM_PLAY": $$mdi:cog-play$$
+    "&zbdm ZBDM_TOGGLE 0": $$mdi:cog-box$$
+    "&zbdm ZBDM_TOGGLE 1": $$mdi:numeric-2-box$$
+    "&zbdm ZBDM_TOGGLE 2": $$mdi:numeric-3-box$$
+    "&zbdm ZBDM_TOGGLE 3": $$mdi:numeric-4-box$$
+    "&zbdm ZBDM_PLAY 0": $$mdi:cog-play$$
+    "&zbdm ZBDM_PLAY 1": $$mdi:numeric-2$$
+    "&zbdm ZBDM_PLAY 2": $$mdi:numeric-3$$
+    "&zbdm ZBDM_PLAY 3": $$mdi:numeric-4$$
     "&key_repeat": "⭮"
     "&studio_unlock": $$mdi:lock-open-variant-outline$$
     "&sentence_space": $$mdi:keyboard-space$$
