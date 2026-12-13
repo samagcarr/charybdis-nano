@@ -1967,8 +1967,8 @@ text {
 </g>
 </g>
 </g>
-<g transform="translate(30, 3578)" class="layer-🗔">
-<text x="0" y="28" class="label" id="x_x">🗔:</text>
+<g transform="translate(30, 3578)" class="layer-WIN">
+<text x="0" y="28" class="label" id="WIN">WIN:</text>
 <g transform="translate(0, 56)">
 <g transform="translate(28, 78)" class="key keypos-0">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
@@ -6129,9 +6129,7 @@ text {
 <g transform="translate(0, 28)">
 <g transform="translate(28, 28)" class="key  combo-separate keypos-0">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key  combo-separate"/>
-<text x="0" y="0" class="key  combo-separate tap">
-<tspan x="0" dy="-0.6em" style="font-size: 70%">Window</tspan><tspan x="0" dy="1.2em" style="font-size: 70%">Management</tspan>
-</text>
+<text x="0" y="0" class="key  combo-separate tap">🗔</text>
 </g>
 <g transform="translate(14, 97)" class="key keypos-1">
 <rect rx="6" ry="6" x="-12" y="-12" width="24" height="24" class="key"/>
