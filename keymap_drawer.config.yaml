@@ -112,7 +112,7 @@ parse_config:
     "&num_word": "🅽"
     "&mkp MB5": "↠"
     "&mkp MB4": "↞"
-    TAB: "⭾"
+    "&kp TAB": "⭾"
     "ESCAPE": "⎋"
     DIVIDE: "/"
     MULTIPLY: "*"
