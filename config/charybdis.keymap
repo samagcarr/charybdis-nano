@@ -96,11 +96,10 @@
       // 33-34
       &tabtap FUNC 0  &lt NAV ENTER
       >;
-      // sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
     };
 
     NUMS {
-      // Eventually split symbols out onto a mirrored layout on the left hand.
+
       display-name = "Nums";
       bindings = <
       __  __  __  __  __     &kp KP_DIVIDE    &kp KP_N7         &kp KP_N8        &kp KP_N9        &kp KP_PLUS
@@ -109,11 +108,10 @@
       __  __  __
       &sdot  &kp KP_N0
       >;
-      // sensor-bindings = <&inc_dec_kp C_BRI_UP C_BRI_DN>;
     };
 
     NAV {
-      display-name = "Nav";
+      display-name = "⎅";
       bindings = <
       __         __         &uptd      __        __    __   __                 &mt LC(PAGE_UP) PAGE_UP      __               __
       __         &lefttd    &downtd    &righttd  __    __   &mt LC(HOME) HOME  &mt LC(PAGE_DOWN) PAGE_DOWN  &mt LC(END) END  __
@@ -121,7 +119,6 @@
       __  __   __
       __  __
       >;
-      // sensor-bindings = <&scroll_encoder>;
     };
 
     MOUSE {
@@ -133,7 +130,6 @@
       __  __  __
       __  __
       >;
-      // sensor-bindings = <&scroll_encoder>;
     };
 
     SCROLL {
@@ -145,7 +141,6 @@
       __        __         __
       __        __
       >;
-      // sensor-bindings = <&inc_dec_kp PG_UP PG_DN>;
     };
 
     SLOW {
@@ -157,7 +152,6 @@
       __        __        __
       __        __
       >;
-      // sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
     };
 
     SLSC {
@@ -169,7 +163,6 @@
       __        __        __
       __        __
       >;
-      // sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
     };
 
     SYS {
@@ -181,7 +174,6 @@
       __          __         __
       __          __
       >;
-      // sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
     };
 
     TOP {
@@ -193,7 +185,6 @@
       __        __         __
       __        __
       >;
-      // sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
     };
 
     MEDIA {
@@ -205,7 +196,6 @@
       __  __  __
       __  __
       >;
-      // sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
     };
 
     FRONT {
@@ -217,7 +207,6 @@
       __        __        __
       __        __
       >;
-      // sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
     };
 
     WIN {
@@ -226,11 +215,9 @@
       &kp LG(HOME)  &kp LG(LC(LEFT))  &kp LG(UP)     &kp LG(LC(RIGHT))  &kp LG(LC(D))     __  __  __  __  __
       &kp LG(D)     &kp LG(LEFT)      &kp LG(DOWN)   &kp LG(RIGHT)      &kp LG(LC(F4))    __  __  __  __  __
       &kp LA(F4)    &kp LG(LS(LEFT))  &kp LG(COMMA)  &kp LG(LS(RIGHT))  &kp LG(LC(T))     __  __  __  __  __
-
       __            __        __
       __            __
       >;
-      // sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
     };
 
     FUNC {
@@ -242,7 +229,6 @@
       __  __  __
       __  __
       >;
-      // sensor-bindings = <&scroll_encoder>;
     };
   };
 };
