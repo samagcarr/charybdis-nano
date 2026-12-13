@@ -141,9 +141,9 @@ parse_config:
     "&num_word": "🅽"
     "&mkp MB5": "↠"
     "&mkp MB4": "↞"
-    "&mkp MB3": $$mdi:mouse$$
-    "&mkp MB2": $$mdi:mouse-right-click$$
-    "&mkp MB1": $$mdi:mouse-left-click$$
+    "&mkp MCLK": $$mdi:mouse$$
+    "&mkp RCLK": $$mdi:mouse-right-click$$
+    "&mkp LCLK": $$mdi:mouse-left-click$$
     "&kp TAB": "⭾"
     "ESCAPE": "⎋"
     DIVIDE: "/"
