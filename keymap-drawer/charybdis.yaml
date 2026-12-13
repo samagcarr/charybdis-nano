@@ -75,7 +75,7 @@ layers:
   Nav:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: '$$mdi:arrow-up-bold$$', h: '$$mdi:arrow-up-bold$$'}
+  - {t: ↑, h: ⤒, s: ⤉}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -84,9 +84,9 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - '&lefttd'
-  - '&downtd'
-  - '&righttd'
+  - {t: ←, h: ⇤, s: ⇷}
+  - {t: ↓, h: ⤓, s: ⤈}
+  - {t: →, h: ⇥, s: ⇥}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: HOME, h: ⎈HOME}
@@ -125,9 +125,9 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - $$mdi:mouse-move-down$$
-  - '&mkp LCLK'
-  - '&mkp RCLK'
-  - '&mkp MCLK'
+  - $$mdi:mouse-left-click$$
+  - $$mdi:mouse-right-click$$
+  - $$mdi:mouse$$
   - {t: ▽, type: trans}
   - {type: held}
   - {t: ▽, type: trans}
