@@ -289,10 +289,10 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   Space Cadet Top Keys:
-  - '&uc UC_LOGICAL_AND'
-  - '&uc UC_LOGICAL_OR'
-  - '&uc UC_INTERSECTION'
-  - '&uc UC_UNION'
+  - ∧
+  - ∨
+  - ∩
+  - ∪
   - '&uc UC_SUBSET_OF'
   - '&uc UC_SUPERSET_OF'
   - '&uc UC_FOR_ALL'
