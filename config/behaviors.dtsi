@@ -196,7 +196,7 @@
     // Extend to allow for another keybinding on hold
     quote_tap: quote_tap {
       compatible = "zmk,behavior-hold-tap";
-      bindings = <&quotemm>, <&kp>;
+      bindings = <&kp>, <&quotemm>;
 
      #binding-cells = <2>;
       flavor = "tap-preferred";
