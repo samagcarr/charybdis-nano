@@ -34,7 +34,7 @@ layers:
   - ⭮
   - {t: '$$mdi:keyboard-space$$', h: Nums}
   - {t: BACKSPACE, h: ⎈+BACKSPACE, s: DELETE}
-  - {t: '&tabtd', h: Func}
+  - {t: '&tabtd2', h: Func}
   - {t: ENTER, h: Nav}
   Nums:
   - {t: ▽, type: trans}
@@ -504,7 +504,7 @@ combos:
 - p: [8, 18]
   k: {t: _, h: F9}
 - p: [18, 28]
-  k: {t: '0', h: ''''}
+  k: {t: '''', h: F12, s: '`'}
 - p: [9, 19]
   k: {t: \, h: F10}
 - p: [19, 29]
