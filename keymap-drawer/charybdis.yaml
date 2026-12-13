@@ -80,7 +80,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: PAGE UP, h: ⎈PAGE UP}
+  - {t: ⎗, h: ⎈⎗}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -90,7 +90,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ⇱, h: ⎈⇱}
-  - {t: PAGE DOWN, h: ⎈PAGE DOWN}
+  - {t: ⎘, h: ⎈⎘}
   - {t: ⇲, h: ⎈⇲}
   - {t: ▽, type: trans}
   - ⎈Z
@@ -340,11 +340,11 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - ⯬
+  - ⏪︎
   - ⏮
   - ⏯
   - ⏭
-  - ⯮
+  - ⏩︎
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -437,7 +437,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - 📷
+  - ⎙
   - ⇭
   - F7
   - F8
