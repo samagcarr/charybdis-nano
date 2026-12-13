@@ -109,8 +109,21 @@ parse_config:
     "&auto_caps_word": "🆆"
     "&tabtd2": $$mdi:window-restore$$
     "&uptd":
-      tap: $$mdi:arrow-up-bold$$
-      hold: $$mdi:arrow-up-bold$$
+      tap: "↑"
+      hold: "⤒"
+      shifted: "⤉"
+    "&downtd":
+      tap: "↓"
+      hold: "⤓"
+      shifted: "⤈"
+    "&lefttd":
+      tap: "←"
+      hold: "⇤"
+      shifted: "⇷"
+    "&righttd":
+      tap: "→"
+      hold: "⇥"
+      shifted: "⇥"
     CAPSLOCK: "🅲"
     UP: $$mdi:arrow-up-bold$$
     DOWN: $$mdi:arrow-down-bold$$
