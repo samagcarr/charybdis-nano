@@ -215,21 +215,13 @@
       bindings = <&none>;
       key-positions = <LM3 RM3>;
     };
+
     combo_44 {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
       bindings = <&none>;
       key-positions = <LM4 RM4>;
     };
-
-    // Misc
-    // For system layer - hard to hit accidentally, can still hit other keys.
-    /* combo_sys { */
-    /*   timeout-ms = <COMBO_TERM>; */
-    /*   require-prior-idle-ms = <COMBO_PRIOR_IDLE>; */
-    /*   bindings = <&mo SYS>; */
-    /*   key-positions = <LB0 RB0>; */
-    /* }; */
 
     // Thumb combos
     /* Combos by which pairs of thumb keys they use; from leftmost. */
