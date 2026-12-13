@@ -377,8 +377,8 @@ text {
 <g transform="translate(28, 190)" class="key keypos-20">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <text x="0" y="0" class="key tap">Z</text>
-<a href="#e">
-<text x="0" y="24" class="key hold layer-activator">🖲e</text>
+<a href="#x_x">
+<text x="0" y="24" class="key hold layer-activator">🖲</text>
 </a></g>
 <g transform="translate(84, 157)" class="key keypos-21">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
@@ -417,8 +417,8 @@ text {
 <g transform="translate(812, 190)" class="key keypos-29">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <text x="0" y="0" class="key tap">/</text>
-<a href="#e">
-<text x="0" y="24" class="key hold layer-activator">🖲e</text>
+<a href="#x_x">
+<text x="0" y="24" class="key hold layer-activator">🖲</text>
 </a></g>
 <g transform="translate(252, 213)" class="key keypos-30">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
@@ -755,8 +755,8 @@ text {
 </g>
 </g>
 </g>
-<g transform="translate(30, 976)" class="layer-🖲e">
-<text x="0" y="28" class="label" id="e">🖲e:</text>
+<g transform="translate(30, 976)" class="layer-🖲">
+<text x="0" y="28" class="label" id="x_x">🖲:</text>
 <g transform="translate(0, 56)">
 <g transform="translate(28, 78)" class="key trans keypos-0">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key trans"/>
