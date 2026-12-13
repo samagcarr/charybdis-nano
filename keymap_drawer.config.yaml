@@ -130,6 +130,7 @@ parse_config:
     KP_N7: "𝟟"
     KP_N8: "𝟠"
     KP_N9: "𝟡"
+    "&zbdm": $$mdi:cog-box$$
     "&key_repeat": "⭮"
     "&studio_unlock": $$mdi:lock-open-variant-outline$$
     "&sentence_space": $$mdi:keyboard-space$$
