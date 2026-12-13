@@ -128,7 +128,7 @@ parse_config:
     KP_N7: "𝟟"
     KP_N8: "𝟠"
     KP_N9: "𝟡"
-    "&zbdm ZBDM_CANCEL": $$mdi:cog-stop$$
+    "&zbdm ZBDM_CANCEL 0": $$mdi:cog-stop$$
     "&zbdm ZBDM_TOGGLE 0": $$mdi:cog-box$$
     "&zbdm ZBDM_TOGGLE 1": $$mdi:numeric-2-box$$
     "&zbdm ZBDM_TOGGLE 2": $$mdi:numeric-3-box$$
