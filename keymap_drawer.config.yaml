@@ -86,18 +86,10 @@ parse_config:
   # Should add additional styling to disambiguate
   # mark_alternative_layer_activators: true
   layer_legend_map:
-    BASE: Alpha keys
-    NUMS: Numpad
-    NAV: Arrow and Cursor Keys
-    SYS: Keyboard Settings and Macros
-    TOP: Space Cadet Top Keys
-    MEDIA: Media and Brightness
-    FRONT: Space Cadet Front Keys
     Window Management: 🗔
     🗔: Window Management
     WIN: Window Management
     Window Management: WIN
-    FUNC: Function and misc. keys
   modifier_fn_map:
     left_ctrl: "⎈"
     right_ctrl: "⎈"
@@ -124,9 +116,10 @@ parse_config:
     ENTER: "⎆"
     KP_ENTER: "⎆"
     CAPSLOCK: "🅲"
-    NUMLOCK: $$mdi:numeric$$
+    KP_NUMLOCK: $$mdi:numeric$$
     PRINTSCREEN: "📷"
     SCROLLLOCK: "↕"
+    PAUSE_BREAK: "⎊"
     INSERT: "⎀"
     KP_DIVIDE: "/"
     KP_MULTIPLY: "*"
