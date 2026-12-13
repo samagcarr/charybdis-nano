@@ -166,10 +166,10 @@ parse_config:
       hold: 5
     "&bt BT_NXT":
       shifted: $$mdi:bluetooth-connect$$
-      tap: "Next"
+      tap: $$mdi:arrow-right$$
     "&bt BT_PRV":
       shifted: $$mdi:bluetooth-connect$$
-      tap: "Prev"
+      tap: $$mdi:arrow-left$$
     "&bt BT_CLR": $$mdi:bluetooth-off$$
     "&out OUT_TOG":
       shifted: $$mdi:usb$$
