@@ -219,7 +219,7 @@
     combo_44 {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
-      bindings = <&none>;
+      bindings = <&mo SYS>;
       key-positions = <LM4 RM4>;
     };
 
