@@ -86,15 +86,16 @@ parse_config:
   # Should add additional styling to disambiguate
   # mark_alternative_layer_activators: true
   layer_legend_map:
-    BASE: "Alpha keys"
-    NUMS: "Numpad"
-    NAV: "Arrow and Cursor Keys"
-    SYS: "Keyboard Settings and Macros"
-    TOP: "Space Cadet Top Keys"
-    MEDIA: "Media and Brightness"
-    FRONT: "Space Cadet Front Keys"
-    WIN: "Window Management"
-    FUNC: "Function and misc. keys"
+    BASE: Alpha keys
+    NUMS: Numpad
+    NAV: Arrow and Cursor Keys
+    SYS: Keyboard Settings and Macros
+    TOP: Space Cadet Top Keys
+    MEDIA: Media and Brightness
+    FRONT: Space Cadet Front Keys
+    🗔: Window Management
+    WIN: Window Management
+    FUNC: Function and misc. keys
   zmk_remove_keycode_prefix: ["UC_", "KP_"]
   modifier_fn_map:
     left_ctrl: "⎈"
