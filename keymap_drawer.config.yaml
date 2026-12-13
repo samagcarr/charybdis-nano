@@ -133,7 +133,8 @@ parse_config:
     "&key_repeat": "⭮"
     "&studio_unlock": $$mdi:lock-open-variant-outline$$
     "&sentence_space": $$mdi:keyboard-space$$
-    "&click_paste": "Click+Paste"
+    "&click_paste": $$mdi:mouse-move-down$$
+    "&pastetd": $$mdi:content-paste$$
     "&bat_print": $$mdi:battery-unknown$$
     "&bt BT_SEL 0":
       shifted: $$mdi:bluetooth-connect$$
