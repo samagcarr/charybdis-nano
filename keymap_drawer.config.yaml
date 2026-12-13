@@ -154,6 +154,8 @@ parse_config:
     C_BRIGHTNESS_DEC: $$mdi:brightness-7$$
     HOME: "⇱"
     END: "⇲"
+    PAGE_UP: "⎗"
+    PAGE_DOWN: "⎘"
   raw_binding_map:
     "&auto_caps_word": "🆆"
     "&num_word": "🅽"
