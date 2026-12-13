@@ -288,8 +288,8 @@ text {
   stroke: none;
 }
 </style>
-<g transform="translate(30, 0)" class="layer-Alpha">
-<text x="0" y="28" class="label" id="Alpha">Alpha:</text>
+<g transform="translate(30, 0)" class="layer-Alphabet">
+<text x="0" y="28" class="label" id="Alphabet">Alphabet:</text>
 <g transform="translate(0, 56)">
 <g transform="translate(28, 78)" class="key keypos-0">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
@@ -383,9 +383,8 @@ text {
 <g transform="translate(28, 190)" class="key keypos-20">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <text x="0" y="0" class="key tap">Z</text>
-<a href="#x_x">
-<text x="0" y="24" class="key hold layer-activator">🖲</text>
-</a></g>
+<text x="0" y="24" class="key hold">🖲</text>
+</g>
 <g transform="translate(84, 157)" class="key keypos-21">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <text x="0" y="0" class="key tap">X</text>
@@ -423,9 +422,8 @@ text {
 <g transform="translate(812, 190)" class="key keypos-29">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <text x="0" y="0" class="key tap">SLASH</text>
-<a href="#x_x">
-<text x="0" y="24" class="key hold layer-activator">🖲</text>
-</a></g>
+<text x="0" y="24" class="key hold">🖲</text>
+</g>
 <g transform="translate(252, 213)" class="key keypos-30">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <text x="0" y="0" class="key tap">⭮</text>
@@ -433,9 +431,8 @@ text {
 <g transform="translate(311, 218) rotate(10.0)" class="key keypos-31">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <use href="#mdi:keyboard-space" xlink:href="#mdi:keyboard-space" x="-7" y="-7" height="14" width="14.0" class="key tap glyph mdi:keyboard-space"/>
-<a href="#Nums">
-<text x="0" y="24" class="key hold layer-activator">Nums</text>
-</a></g>
+<text x="0" y="24" class="key hold">🅽</text>
+</g>
 <g transform="translate(369, 233) rotate(20.0)" class="key keypos-32">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <text x="0" y="0" class="key tap">⌫</text>
@@ -451,13 +448,13 @@ text {
 <g transform="translate(529, 218) rotate(-10.0)" class="key keypos-34">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <text x="0" y="0" class="key tap">⎆</text>
-<a href="#x_x">
-<text x="0" y="24" class="key hold layer-activator">⎅</text>
+<a href="#Cursor-movement">
+<text x="0" y="24" class="key hold layer-activator"><tspan style="font-size: 64%">Cursor mov…</tspan></text>
 </a></g>
 </g>
 </g>
-<g transform="translate(30, 325)" class="layer-Nums">
-<text x="0" y="28" class="label" id="Nums">Nums:</text>
+<g transform="translate(30, 325)" class="layer-Numpad">
+<text x="0" y="28" class="label" id="Numpad">Numpad:</text>
 <g transform="translate(0, 56)">
 <g transform="translate(28, 78)" class="key trans keypos-0">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key trans"/>
@@ -603,8 +600,8 @@ text {
 </g>
 </g>
 </g>
-<g transform="translate(30, 651)" class="layer-⎅">
-<text x="0" y="28" class="label" id="x_x">⎅:</text>
+<g transform="translate(30, 651)" class="layer-Cursor movement">
+<text x="0" y="28" class="label" id="Cursor-movement">Cursor movement:</text>
 <g transform="translate(0, 56)">
 <g transform="translate(28, 78)" class="key trans keypos-0">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key trans"/>
@@ -763,8 +760,8 @@ text {
 </g>
 </g>
 </g>
-<g transform="translate(30, 976)" class="layer-🖲">
-<text x="0" y="28" class="label" id="x_x">🖲:</text>
+<g transform="translate(30, 976)" class="layer-Mouse Control">
+<text x="0" y="28" class="label" id="Mouse-Control">Mouse Control:</text>
 <g transform="translate(0, 56)">
 <g transform="translate(28, 78)" class="key trans keypos-0">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key trans"/>
@@ -1339,8 +1336,8 @@ text {
 </g>
 </g>
 </g>
-<g transform="translate(30, 2277)" class="layer-⌨">
-<text x="0" y="28" class="label" id="x_x">⌨:</text>
+<g transform="translate(30, 2277)" class="layer-Keyboard Control">
+<text x="0" y="28" class="label" id="Keyboard-Control">Keyboard Control:</text>
 <g transform="translate(0, 56)">
 <g transform="translate(28, 78)" class="key trans keypos-0">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key trans"/>
@@ -1486,8 +1483,8 @@ text {
 </g>
 </g>
 </g>
-<g transform="translate(30, 2602)" class="layer-Top">
-<text x="0" y="28" class="label" id="Top">Top:</text>
+<g transform="translate(30, 2602)" class="layer-Space Cadet Top Keys">
+<text x="0" y="28" class="label" id="Space-Cadet-Top-Keys">Space Cadet Top Keys:</text>
 <g transform="translate(0, 56)">
 <g transform="translate(28, 78)" class="key keypos-0">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
@@ -1681,8 +1678,8 @@ text {
 </g>
 </g>
 </g>
-<g transform="translate(30, 2928)" class="layer-📾">
-<text x="0" y="28" class="label" id="x_x">📾:</text>
+<g transform="translate(30, 2928)" class="layer-Media and Brightness">
+<text x="0" y="28" class="label" id="Media-and-Brightness">Media and Brightness:</text>
 <g transform="translate(0, 56)">
 <g transform="translate(28, 78)" class="key trans keypos-0">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key trans"/>
@@ -1824,8 +1821,8 @@ text {
 </g>
 </g>
 </g>
-<g transform="translate(30, 3253)" class="layer-Front">
-<text x="0" y="28" class="label" id="Front">Front:</text>
+<g transform="translate(30, 3253)" class="layer-Space Cadet Front Keys">
+<text x="0" y="28" class="label" id="Space-Cadet-Front-Keys">Space Cadet Front Keys:</text>
 <g transform="translate(0, 56)">
 <g transform="translate(28, 78)" class="key trans keypos-0">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key trans"/>
@@ -5561,9 +5558,8 @@ text {
 <g transform="translate(0, 28)">
 <g transform="translate(28, 28)" class="key  combo-separate keypos-0">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key  combo-separate"/>
-<a href="#x_x">
-<text x="0" y="0" class="key  combo-separate tap layer-activator">⌨</text>
-</a></g>
+<text x="0" y="0" class="key  combo-separate tap">⌨</text>
+</g>
 <g transform="translate(14, 97)" class="key keypos-1">
 <rect rx="6" ry="6" x="-12" y="-12" width="24" height="24" class="key"/>
 </g>
@@ -5675,9 +5671,8 @@ text {
 <g transform="translate(0, 28)">
 <g transform="translate(28, 28)" class="key  combo-separate keypos-0">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key  combo-separate"/>
-<a href="#x_x">
-<text x="0" y="0" class="key  combo-separate tap layer-activator">📾</text>
-</a></g>
+<text x="0" y="0" class="key  combo-separate tap">📾</text>
+</g>
 <g transform="translate(14, 97)" class="key keypos-1">
 <rect rx="6" ry="6" x="-12" y="-12" width="24" height="24" class="key"/>
 </g>
@@ -5789,9 +5784,8 @@ text {
 <g transform="translate(0, 28)">
 <g transform="translate(28, 28)" class="key  combo-separate keypos-0">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key  combo-separate"/>
-<a href="#Top">
-<text x="0" y="0" class="key  combo-separate tap layer-activator">Top</text>
-</a></g>
+<text x="0" y="0" class="key  combo-separate tap">TOP</text>
+</g>
 <g transform="translate(14, 97)" class="key keypos-1">
 <rect rx="6" ry="6" x="-12" y="-12" width="24" height="24" class="key"/>
 </g>
@@ -5903,9 +5897,8 @@ text {
 <g transform="translate(0, 28)">
 <g transform="translate(28, 28)" class="key  combo-separate keypos-0">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key  combo-separate"/>
-<a href="#Front">
-<text x="0" y="0" class="key  combo-separate tap layer-activator">Front</text>
-</a></g>
+<text x="0" y="0" class="key  combo-separate tap">FRNT</text>
+</g>
 <g transform="translate(14, 97)" class="key keypos-1">
 <rect rx="6" ry="6" x="-12" y="-12" width="24" height="24" class="key"/>
 </g>

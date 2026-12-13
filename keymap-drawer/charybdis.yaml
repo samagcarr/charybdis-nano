@@ -1,6 +1,6 @@
 layout: {zmk_keyboard: charybdis}
 layers:
-  Alpha:
+  Alphabet:
   - {t: Q, h: ⎋}
   - W
   - E
@@ -32,11 +32,11 @@ layers:
   - {t: PERIOD, h: ↠}
   - {t: SLASH, h: 🖲}
   - ⭮
-  - {t: '$$mdi:keyboard-space$$', h: Nums}
+  - {t: '$$mdi:keyboard-space$$', h: 🅽}
   - {t: ⌫, h: ⎈⌫, s: ⌦}
   - {t: '$$mdi:window-restore$$', h: 🅵}
-  - {t: ⎆, h: ⎅}
-  Nums:
+  - {t: ⎆, h: Cursor movement}
+  Numpad:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -72,7 +72,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: KP DOT, s: COMMA}
   - 𝟘
-  ⎅:
+  Cursor movement:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ↑, h: ⤒, s: ⤉}
@@ -108,7 +108,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {type: held}
-  🖲:
+  Mouse Control:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -252,7 +252,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  ⌨:
+  Keyboard Control:
   - {t: ▽, type: trans}
   - $$mdi:cog-box$$
   - $$mdi:numeric-2-box$$
@@ -288,7 +288,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  Top:
+  Space Cadet Top Keys:
   - '&uc UC_LOGICAL_AND'
   - '&uc UC_LOGICAL_OR'
   - '&uc UC_INTERSECTION'
@@ -324,7 +324,7 @@ layers:
   - {type: held}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  📾:
+  Media and Brightness:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -360,7 +360,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  Front:
+  Space Cadet Front Keys:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -532,9 +532,9 @@ combos:
 - p: [30, 31]
   k: 📾
 - p: [31, 32]
-  k: Top
+  k: TOP
 - p: [33, 34]
-  k: Front
+  k: FRNT
 - p: [32, 33]
   k: ''
 - p: [31, 34]
