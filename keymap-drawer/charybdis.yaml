@@ -1,7 +1,7 @@
 layout: {zmk_keyboard: charybdis}
 layers:
   Alpha:
-  - {t: Q, h: ESCAPE}
+  - {t: Q, h: ⎋}
   - W
   - E
   - R
@@ -20,7 +20,7 @@ layers:
   - {t: J, h: RSHFT}
   - {t: K, h: RCTRL}
   - {t: L, h: LALT}
-  - {t: ;, h: RGUI}
+  - {t: SEMI, h: RGUI}
   - {t: Z, h: 🖲}
   - X
   - C
@@ -28,14 +28,14 @@ layers:
   - B
   - N
   - M
-  - {t: ',', h: ↞}
-  - {t: ., h: ↠}
-  - {t: /, h: 🖲}
+  - {t: COMMA, h: ↞}
+  - {t: PERIOD, h: ↠}
+  - {t: SLASH, h: 🖲}
   - ⭮
   - {t: '$$mdi:keyboard-space$$', h: Nums}
-  - {t: BACKSPACE, h: ⎈BACKSPACE, s: DELETE}
+  - {t: ⎆, h: ⎈⎆, s: '$$mdi:backspace-reverse-outline$$'}
   - {t: '$$mdi:window-restore$$', h: 🅵}
-  - {t: ENTER, h: ⎅}
+  - {t: ⎆, h: ⎅}
   Nums:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -46,7 +46,7 @@ layers:
   - '7'
   - '8'
   - '9'
-  - +
+  - PLUS
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -56,21 +56,21 @@ layers:
   - '4'
   - '5'
   - '6'
-  - '-'
+  - MINUS
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - '='
+  - EQUAL
   - '1'
   - '2'
   - '3'
-  - ENTER
+  - ⎆
   - {t: ▽, type: trans}
   - {type: held}
   - {t: ▽, type: trans}
-  - {t: ., s: ','}
+  - {t: DOT, s: COMMA}
   - '0'
   ⎅:
   - {t: ▽, type: trans}
@@ -419,7 +419,7 @@ layers:
   - {t: ▽, type: trans}
   - ◆F4
   - ❖⇧LEFT
-  - ❖,
+  - ❖COMMA
   - ❖⇧RIGHT
   - ❖⎈T
   - {t: ▽, type: trans}
@@ -438,7 +438,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - PRINTSCREEN
-  - NUMLOCK
+  - $$mdi:numeric$$
   - F7
   - F8
   - F9
@@ -470,59 +470,59 @@ layers:
   - {t: ▽, type: trans}
 combos:
 - p: [0, 10]
-  k: {t: '!', h: F1}
+  k: {t: EXCLAMATION, h: F1}
 - p: [10, 20]
   k: ⭾
 - p: [1, 11]
-  k: {t: '@', h: F2}
+  k: {t: AT SIGN, h: F2}
 - p: [11, 21]
-  k: '~'
+  k: TILDE
 - p: [2, 12]
-  k: {t: '#', h: F3}
+  k: {t: POUND, h: F3}
 - p: [12, 22]
   k: ''
 - p: [3, 13]
-  k: {t: $, h: F4}
+  k: {t: DOLLAR, h: F4}
 - p: [13, 23]
-  k: {t: (, s: )}
+  k: {t: LEFT PARENTHESIS, s: RIGHT PARENTHESIS}
 - p: [4, 14]
-  k: {t: '%', h: F5}
+  k: {t: PERCENT, h: F5}
 - p: [14, 24]
   k: ''
 - p: [5, 15]
-  k: {t: ^, h: F6}
+  k: {t: CARET, h: F6}
 - p: [15, 25]
   k: ''
 - p: [6, 16]
-  k: {t: '&', h: F7}
+  k: {t: AMPERSAND, h: F7}
 - p: [16, 26]
-  k: {t: '{', s: '}'}
+  k: {t: LEFT BRACE, s: RIGHT BRACE}
 - p: [7, 17]
-  k: {t: '*', h: F8}
+  k: {t: ASTERISK, h: F8}
 - p: [17, 27]
-  k: '"'
+  k: DOUBLE QUOTES
 - p: [8, 18]
-  k: {t: _, h: F9}
+  k: {t: UNDERSCORE, h: F9}
 - p: [18, 28]
-  k: {t: '''', h: F12, s: '`'}
+  k: {t: APOSTROPHE, h: F12, s: GRAVE}
 - p: [9, 19]
-  k: {t: \, h: F10}
+  k: {t: BACKSLASH, h: F10}
 - p: [19, 29]
   k: {t: ⭾, h: F11}
 - p: [11, 12]
   k: ''
 - p: [12, 13]
-  k: _
+  k: UNDERSCORE
 - p: [13, 14]
-  k: {t: <, s: '>'}
+  k: {t: LESS THAN, s: GREATER THAN}
 - p: [15, 16]
-  k: {t: '[', s: ']'}
+  k: {t: LEFT BRACKET, s: RIGHT BRACKET}
 - p: [16, 17]
-  k: '-'
+  k: MINUS
 - p: [17, 18]
   k: ''
 - p: [13, 16]
-  k: {t: 🆆, s: CAPSLOCK}
+  k: {t: 🆆, s: 🅲}
 - p: [12, 17]
   k: 🅽
 - p: [11, 18]
