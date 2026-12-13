@@ -125,6 +125,7 @@ parse_config:
       hold: "⇥"
       shifted: "⇥"
     SPACE: $$mdi:keyboard-space$$
+    ESCAPE: "⎋"
     "&num_word": "🅽"
     "&mkp MB5": "↠"
     "&mkp MB4": "↞"
@@ -196,7 +197,6 @@ parse_config:
     #   tap: "⎆"
     # DELETE: $$mdi:backspace-reverse-outline$$
     # DEL: $$mdi:backspace-reverse-outline$$
-    # "ESCAPE": "⎋"
     # DIVIDE: "/"
     # MULTIPLY: "*"
     # KP_MINUS: "-"
