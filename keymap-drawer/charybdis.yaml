@@ -96,7 +96,7 @@ layers:
   - ⎈+Z
   - ⎈+X
   - ⎈+C
-  - '&pastetd'
+  - $$mdi:content-paste$$
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -124,7 +124,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - Click+Paste
+  - $$mdi:mouse-move-down$$
   - '&mkp LCLK'
   - '&mkp RCLK'
   - '&mkp MCLK'
