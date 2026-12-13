@@ -184,6 +184,15 @@
       mods = <(MOD_LSFT|MOD_RSFT)>;
     };
 
+    // Make `' into a single key; ' on tap, ` on shift-tap
+    quotemm: quotemm {
+      compatible = "zmk,behavior-mod-morph";
+      bindings = <&kp APOSTROPHE>, <&kp GRAVE>;
+
+      #binding-cells = <0>;
+      mods = <(MOD_LSFT|MOD_RSFT)>;
+    };
+
 		/* Fancy alt-tab on single key. Might remove timeout to get used to interrupting with a key Might be able to replace a lot of this with Ctrl-Alt-Tab. */
     swapper: swapper {
       compatible = "zmk,behavior-tri-state";
