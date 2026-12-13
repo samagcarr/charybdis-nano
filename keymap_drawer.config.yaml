@@ -103,6 +103,7 @@ parse_config:
     right_gui: "❖"
     left_alt: "◆"
     right_alt: "◆"
+    keycode_combiner: "{mods}{key}"
     mod_combiner: "{mod_1}{mod_2}"
   raw_binding_map:
     "&auto_caps_word": "🆆"
