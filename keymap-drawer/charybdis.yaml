@@ -21,7 +21,7 @@ layers:
   - {t: K, h: RCTRL}
   - {t: L, h: LALT}
   - {t: ;, h: RGUI}
-  - {t: Z, h: Mouse}
+  - {t: Z, h: 🖲e}
   - X
   - C
   - V
@@ -30,12 +30,12 @@ layers:
   - M
   - {t: ',', h: ↞}
   - {t: ., h: ↠}
-  - {t: /, h: Mouse}
+  - {t: /, h: 🖲e}
   - ⭮
   - {t: '$$mdi:keyboard-space$$', h: Nums}
   - {t: BACKSPACE, h: ⎈BACKSPACE, s: DELETE}
-  - {t: '$$mdi:window-restore$$', h: Func}
-  - {t: ENTER, h: Nav}
+  - {t: '$$mdi:window-restore$$', h: 🅵}
+  - {t: ENTER, h: ⎅}
   Nums:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -72,7 +72,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ., s: ','}
   - '0'
-  Nav:
+  ⎅:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ↑, h: ⤒, s: ⤉}
@@ -108,7 +108,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {type: held}
-  Mouse:
+  🖲e:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -252,7 +252,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  Sys:
+  ⌨:
   - {t: ▽, type: trans}
   - $$mdi:cog-box$$
   - $$mdi:numeric-2-box$$
@@ -324,7 +324,7 @@ layers:
   - {type: held}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  Media:
+  📾:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -396,7 +396,7 @@ layers:
   - {t: ▽, type: trans}
   - {type: held}
   - {type: held}
-  Win:
+  🗔:
   - ❖HOME
   - ❖⎈LEFT
   - ❖UP
@@ -432,7 +432,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {type: held}
-  Func:
+  🅵:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -528,9 +528,9 @@ combos:
 - p: [11, 18]
   k: ''
 - p: [10, 19]
-  k: Sys
+  k: ⌨
 - p: [30, 31]
-  k: Media
+  k: 📾
 - p: [31, 32]
   k: Top
 - p: [33, 34]
@@ -538,4 +538,4 @@ combos:
 - p: [32, 33]
   k: ''
 - p: [31, 34]
-  k: Win
+  k: 🗔
