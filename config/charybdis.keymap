@@ -132,7 +132,7 @@
     };
 
     SCROLL {
-      display-name = "Scroll";
+      display-name = "Trackball Scroll";
       bindings = <
       __        __        __        __         __            __        __         __        __        __
       __        __        __        __         __            __        __         __        __        __
@@ -143,7 +143,7 @@
     };
 
     SLOW {
-      display-name = "Slow";
+      display-name = "Slow Movement";
       bindings = <
       __        __        __        __         __            __        __         __        __        __
       __        __        __        __         __            __        __         __        __        __
@@ -154,7 +154,7 @@
     };
 
     SLSC {
-      display-name = "SlSc";
+      display-name = "Slow Scrolling";
       bindings = <
       __        __        __        __         __            __        __         __        __        __
       __        __        __        __         __            __        __         __        __        __
@@ -220,7 +220,7 @@
     };
 
     FUNC {
-      display-name = "🅵";
+      display-name = "Function Keys";
       bindings = <
       __  __             __  __  &kp PRINTSCREEN    &kp KP_NUMLOCK   &kp F7  &kp F8  &kp F9  &kp F10
       __  &kp LG(LS(S))  __  __  &kp INSERT         &kp SCROLLLOCK   &kp F4  &kp F5  &kp F6  &kp F11

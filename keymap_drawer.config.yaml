@@ -95,6 +95,10 @@ parse_config:
     Cursor Movement: "⎅"
     Numpad: "🅽"
     Alphabet: "🅰"
+    Function Keys: "🅵"
+    Trackball Scroll: "↕"
+    Slow Movement: "⋯"
+    Slow Scrolling: "⋮"
   modifier_fn_map:
     left_ctrl: "⎈"
     right_ctrl: "⎈"
