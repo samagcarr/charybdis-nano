@@ -277,8 +277,8 @@ layers:
   - {t: ▽, type: trans}
   - $$mdi:progress-download$$
   - {t: ▽, type: trans}
-  - {type: held}
-  - {type: held}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   - {t: '$$mdi:toggle-switch$$', h: '$$mdi:bluetooth$$', s: '$$mdi:usb$$'}
   - $$mdi:progress-download$$
   - $$mdi:lock-open-variant-outline$$
@@ -488,11 +488,11 @@ combos:
 - p: [4, 14]
   k: {t: '%', h: F5}
 - p: [14, 24]
-  k: 🅽
+  k: ''
 - p: [5, 15]
   k: {t: ^, h: F6}
 - p: [15, 25]
-  k: {t: 🆆, s: CAPSLOCK}
+  k: ''
 - p: [6, 16]
   k: {t: '&', h: F7}
 - p: [16, 26]
@@ -522,16 +522,13 @@ combos:
 - p: [17, 18]
   k: ''
 - p: [13, 16]
-  k: ''
+  k: {t: 🆆, s: CAPSLOCK}
 - p: [12, 17]
-  k: ''
+  k: 🅽
 - p: [11, 18]
   k: ''
 - p: [10, 19]
   k: ''
-- p: [24, 25]
-  k: Sys
-  draw_separate: true
 - p: [30, 31]
   k: Media
 - p: [31, 32]
