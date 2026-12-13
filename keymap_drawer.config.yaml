@@ -95,15 +95,7 @@ parse_config:
     FRONT: "Space Cadet Front Keys"
     WIN: "Window Management"
     FUNC: "Function and misc. keys"
-  zmk_combos:
-    "combo_sys":
-      "draw_separate": t
-    "combo_thumb_34":
-      "draw_separate": t
-    "combo_thumb_25":
-      "draw_separate": t
   zmk_remove_keycode_prefix: ["UC_", "KP_"]
-  sticky_label: $$mdi:gesture-tap-hold$$
   modifier_fn_map:
     left_ctrl: "⎈"
     right_ctrl: "⎈"
