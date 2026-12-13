@@ -277,8 +277,8 @@ layers:
   - {t: ▽, type: trans}
   - $$mdi:progress-download$$
   - {t: ▽, type: trans}
-  - {type: held}
-  - {type: held}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   - {t: '$$mdi:toggle-switch$$', h: '$$mdi:bluetooth$$', s: '$$mdi:usb$$'}
   - $$mdi:progress-download$$
   - $$mdi:lock-open-variant-outline$$
@@ -471,42 +471,42 @@ layers:
 combos:
 - p: [0, 10]
   k: {t: '!', h: F1}
-- p: [1, 11]
-  k: {t: '@', h: F2}
-- p: [2, 12]
-  k: {t: '#', h: F3}
-- p: [3, 13]
-  k: {t: $, h: F4}
-- p: [4, 14]
-  k: {t: '%', h: F5}
-- p: [5, 15]
-  k: {t: ^, h: F6}
-- p: [6, 16]
-  k: {t: '&', h: F7}
-- p: [7, 17]
-  k: {t: '*', h: F8}
-- p: [8, 18]
-  k: {t: _, h: F9}
-- p: [9, 19]
-  k: {t: \, h: F10}
 - p: [10, 20]
   k: TAB
+- p: [1, 11]
+  k: {t: '@', h: F2}
 - p: [11, 21]
   k: '~'
+- p: [2, 12]
+  k: {t: '#', h: F3}
 - p: [12, 22]
   k: '`'
+- p: [3, 13]
+  k: {t: $, h: F4}
 - p: [13, 23]
   k: {t: (, s: )}
+- p: [4, 14]
+  k: {t: '%', h: F5}
 - p: [14, 24]
-  k: 🅽
+  k: ''
+- p: [5, 15]
+  k: {t: ^, h: F6}
 - p: [15, 25]
-  k: {t: 🆆, s: CAPSLOCK}
+  k: ''
+- p: [6, 16]
+  k: {t: '&', h: F7}
 - p: [16, 26]
   k: {t: '{', s: '}'}
+- p: [7, 17]
+  k: {t: '*', h: F8}
 - p: [17, 27]
   k: ''''
+- p: [8, 18]
+  k: {t: _, h: F9}
 - p: [18, 28]
   k: {t: '"', h: F12}
+- p: [9, 19]
+  k: {t: \, h: F10}
 - p: [19, 29]
   k: {t: TAB, h: F11}
 - p: [11, 12]
@@ -521,9 +521,14 @@ combos:
   k: '-'
 - p: [17, 18]
   k: ''
-- p: [24, 25]
-  k: Sys
-  draw_separate: true
+- p: [13, 16]
+  k: {t: 🆆, s: CAPSLOCK}
+- p: [12, 17]
+  k: 🅽
+- p: [11, 18]
+  k: ''
+- p: [10, 19]
+  k: ''
 - p: [30, 31]
   k: Media
 - p: [31, 32]
