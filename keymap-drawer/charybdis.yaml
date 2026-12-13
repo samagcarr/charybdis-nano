@@ -11,16 +11,16 @@ layers:
   - I
   - O
   - P
-  - {t: A, h: LGUI}
-  - {t: S, h: LALT}
-  - {t: D, h: LCTRL}
-  - {t: F, h: LSHFT}
+  - {t: A, h: ❖}
+  - {t: S, h: ◆}
+  - {t: D, h: ⎈}
+  - {t: F, h: ⇧}
   - G
   - H
-  - {t: J, h: RSHFT}
-  - {t: K, h: RCTRL}
-  - {t: L, h: LALT}
-  - {t: SEMI, h: RGUI}
+  - {t: J, h: ⇧}
+  - {t: K, h: ⎈}
+  - {t: L, h: ◆}
+  - {t: SEMI, h: ❖}
   - {t: Z, h: 🖲}
   - X
   - C
