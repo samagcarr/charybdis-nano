@@ -398,10 +398,10 @@ layers:
   - {type: held}
   Win:
   - ❖+HOME
-  - ❖+⎈+LEFT
+  - ❖⎈+LEFT
   - ❖+UP
-  - ❖+⎈+RIGHT
-  - ❖+⎈+D
+  - ❖⎈+RIGHT
+  - ❖⎈+D
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -411,17 +411,17 @@ layers:
   - ❖+LEFT
   - ❖+DOWN
   - ❖+RIGHT
-  - ❖+⎈+F4
+  - ❖⎈+F4
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - ❖+⇧+LEFT
+  - ❖⇧+LEFT
   - ❖+,
-  - ❖+⇧+RIGHT
-  - ❖+⎈+T
+  - ❖⇧+RIGHT
+  - ❖⎈+T
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -444,7 +444,7 @@ layers:
   - F9
   - F10
   - {t: ▽, type: trans}
-  - ❖+⇧+S
+  - ❖⇧+S
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - INSERT
