@@ -1739,7 +1739,7 @@ text {
 </g>
 <g transform="translate(588, 95)" class="key keypos-15">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
-<text x="0" y="0" class="key tap">⯬</text>
+<text x="0" y="0" class="key tap">⏪︎</text>
 </g>
 <g transform="translate(644, 95)" class="key keypos-16">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
@@ -1755,7 +1755,7 @@ text {
 </g>
 <g transform="translate(812, 134)" class="key keypos-19">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
-<text x="0" y="0" class="key tap">⯮</text>
+<text x="0" y="0" class="key tap">⏩︎</text>
 </g>
 <g transform="translate(28, 190)" class="key trans keypos-20">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key trans"/>
@@ -2124,7 +2124,7 @@ text {
 </g>
 <g transform="translate(252, 39)" class="key keypos-4">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
-<text x="0" y="0" class="key tap">📷</text>
+<text x="0" y="0" class="key tap">⎙</text>
 </g>
 <g transform="translate(588, 39)" class="key keypos-5">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
