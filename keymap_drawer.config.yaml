@@ -115,11 +115,13 @@ parse_config:
     DELETE: "⌦"
     ENTER: "⎆"
     KP_ENTER: "⎆"
-    CAPSLOCK: "🅲"
-    KP_NUMLOCK: $$mdi:numeric$$
+    CAPSLOCK: "⇪"
+    KP_NUMLOCK: "⇭"
     PRINTSCREEN: "📷"
     SCROLLLOCK: "↕"
-    PAUSE_BREAK: "⎊"
+    PAUSE_BREAK:
+      tap: "⎉"
+      hold: "⎊"
     INSERT: "⎀"
     KP_DIVIDE: "/"
     KP_MULTIPLY: "*"
@@ -147,6 +149,7 @@ parse_config:
     C_BRIGHTNESS_DEC: $$mdi:brightness-7$$
   raw_binding_map:
     "&auto_caps_word": "🆆"
+    "&num_word": "🅽"
     "&tabtd2": $$mdi:window-restore$$
     "&uptd":
       tap: "↑"
@@ -165,7 +168,6 @@ parse_config:
       hold: "⇥"
       shifted: "⇥"
     SPACE: $$mdi:keyboard-space$$
-    "&num_word": "🅽"
     "&mkp MB5": "↠"
     "&mkp MB4": "↞"
     "&mkp MCLK": $$mdi:mouse$$
