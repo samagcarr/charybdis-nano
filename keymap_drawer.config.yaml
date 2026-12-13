@@ -86,7 +86,7 @@ parse_config:
   # Should add additional styling to disambiguate
   # mark_alternative_layer_activators: true
   layer_legend_map:
-    WIN: "🗔"
+    Window Management: "🗔"
   modifier_fn_map:
     left_ctrl: "⎈"
     right_ctrl: "⎈"
