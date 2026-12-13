@@ -33,7 +33,7 @@ layers:
   - {t: SLASH, h: 🖲}
   - ⭮
   - {t: '$$mdi:keyboard-space$$', h: Nums}
-  - {t: ⎆, h: ⎈⎆, s: '$$mdi:backspace-reverse-outline$$'}
+  - {t: ⌫, h: ⎈⌫, s: ⌦}
   - {t: '$$mdi:window-restore$$', h: 🅵}
   - {t: ⎆, h: ⎅}
   Nums:
@@ -80,7 +80,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: '$$mdi:transfer-up$$', h: '⎈$$mdi:transfer-up$$'}
+  - {t: PAGE UP, h: ⎈PAGE UP}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -90,7 +90,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: HOME, h: ⎈HOME}
-  - {t: '$$mdi:transfer-down$$', h: '⎈$$mdi:transfer-down$$'}
+  - {t: PAGE DOWN, h: ⎈PAGE DOWN}
   - {t: END, h: ⎈END}
   - {t: ▽, type: trans}
   - ⎈Z
@@ -331,9 +331,9 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - $$mdi:volume-low$$
-  - $$mdi:volume-off$$
-  - $$mdi:volume-high$$
+  - 🕩
+  - 🕨
+  - 🕪
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -341,9 +341,9 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - REWIND
-  - $$mdi:skip-previous$$
-  - $$mdi:play-pause$$
-  - $$mdi:skip-next$$
+  - ⏮
+  - ⏯
+  - ⏭
   - FAST FORWARD
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -398,9 +398,9 @@ layers:
   - {type: held}
   🗔:
   - ❖HOME
-  - ❖⎈$$mdi:arrow-left-bold$$
-  - ❖$$mdi:arrow-up-bold$$
-  - ❖⎈$$mdi:arrow-right-bold$$
+  - ❖⎈LEFT
+  - ❖UP
+  - ❖⎈RIGHT
   - ❖⎈D
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -408,9 +408,9 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - ❖D
-  - ❖$$mdi:arrow-left-bold$$
-  - ❖$$mdi:arrow-down-bold$$
-  - ❖$$mdi:arrow-right-bold$$
+  - ❖LEFT
+  - ❖DOWN
+  - ❖RIGHT
   - ❖⎈F4
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -418,9 +418,9 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - ◆F4
-  - ❖⇧$$mdi:arrow-left-bold$$
+  - ❖⇧LEFT
   - ❖COMMA
-  - ❖⇧$$mdi:arrow-right-bold$$
+  - ❖⇧RIGHT
   - ❖⎈T
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -437,7 +437,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - PRINTSCREEN
+  - 📷
   - KP NUMLOCK
   - F7
   - F8
@@ -447,8 +447,8 @@ layers:
   - ❖⇧S
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - INSERT
-  - SCROLLLOCK
+  - ⎀
+  - ↕
   - F4
   - F5
   - F6
