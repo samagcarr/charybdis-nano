@@ -126,6 +126,10 @@ parse_config:
       shifted: "⇥"
     SPACE: $$mdi:keyboard-space$$
     ESCAPE: "⎋"
+    BACKSPACE:
+      tap: "⎆"
+    DELETE: $$mdi:backspace-reverse-outline$$
+    "ENTER": "⎆"
     "&num_word": "🅽"
     "&mkp MB5": "↠"
     "&mkp MB4": "↞"
@@ -191,17 +195,10 @@ parse_config:
     # RIGHT: $$mdi:arrow-right-bold$$
     # PG_UP: $$mdi:transfer-up$$
     # PG_DN: $$mdi:transfer-down$$
-    # BACKSPACE:
-    #   tap: "⎆"
-    # BSPC:
-    #   tap: "⎆"
-    # DELETE: $$mdi:backspace-reverse-outline$$
-    # DEL: $$mdi:backspace-reverse-outline$$
     # DIVIDE: "/"
     # MULTIPLY: "*"
     # KP_MINUS: "-"
     # KP_PLUS: "+"
-    # "ENTER": "⎆"
     # KP_N0: "𝟘"
     # KP_N1: "𝟙"
     # KP_N2: "𝟚"
@@ -221,5 +218,3 @@ parse_config:
     # C_BRIGHTNESS_INC: $$mdi:brightness-5$$
     # C_BRIGHTNESS_DEC: $$mdi:brightness-7$$
     # C_POWER: $$mdi:power-standby$$
-    # C_AL_LOCK: $$mdi:lock$$
-    # K_CANCEL: $$mdi:close-box$$
