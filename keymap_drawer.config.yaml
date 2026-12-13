@@ -82,7 +82,7 @@ draw_config:
 parse_config:
   preprocess: true
   # Add definitions from zmk-helpers
-  zmk_additional_includes: ["zmk-helpers/include", "zmk-unicode/include"]
+  zmk_additional_includes: ["zmk-helpers/include"]
   # Should add additional styling to disambiguate
   # mark_alternative_layer_activators: true
   zmk_remove_keycode_prefix:
