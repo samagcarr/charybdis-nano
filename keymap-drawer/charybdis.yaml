@@ -89,9 +89,9 @@ layers:
   - {t: →, h: ⇥, s: ⇥}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: HOME, h: ⎈HOME}
+  - {t: ⇱, h: ⎈⇱}
   - {t: PAGE DOWN, h: ⎈PAGE DOWN}
-  - {t: END, h: ⎈END}
+  - {t: ⇲, h: ⎈⇲}
   - {t: ▽, type: trans}
   - ⎈Z
   - ⎈X
@@ -397,7 +397,7 @@ layers:
   - {type: held}
   - {type: held}
   🗔:
-  - ❖HOME
+  - ❖⇱
   - ❖⎈LEFT
   - ❖UP
   - ❖⎈RIGHT
