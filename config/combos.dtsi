@@ -49,7 +49,7 @@
     combo_3_down {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
-      bindings = <&kp GRAVE>;
+      bindings = <&none>;
       key-positions = <LM2 LB2>;
     };
 
@@ -119,7 +119,7 @@
     combo_8_down {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
-      bindings = <&kp APOSTROPHE>;
+      bindings = <&kp DOUBLE_QUOTES>;
       key-positions = <RM2 RB2>;
     };
 
@@ -133,7 +133,7 @@
     combo_9_down {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
-      bindings = <&mt F12 DOUBLE_QUOTES>;
+      bindings = <&mt F12 &quotemm>;
       key-positions = <RM3 RB3>;
     };
 
