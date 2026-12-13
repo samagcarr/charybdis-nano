@@ -398,9 +398,9 @@ layers:
   - {type: held}
   Window Management:
   - ❖⇱
-  - ❖⎈LEFT
-  - ❖UP
-  - ❖⎈RIGHT
+  - ❖⎈←
+  - ❖↑
+  - ❖⎈→
   - ❖⎈D
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -408,9 +408,9 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - ❖D
-  - ❖LEFT
-  - ❖DOWN
-  - ❖RIGHT
+  - ❖←
+  - ❖↓
+  - ❖→
   - ❖⎈F4
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -418,9 +418,9 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - ◆F4
-  - ❖⇧LEFT
+  - ❖⇧←
   - ❖COMMA
-  - ❖⇧RIGHT
+  - ❖⇧→
   - ❖⎈T
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
