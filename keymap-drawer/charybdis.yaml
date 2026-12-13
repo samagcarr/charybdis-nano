@@ -11,16 +11,16 @@ layers:
   - I
   - O
   - P
-  - {t: A, h: LGUI}
-  - {t: S, h: LALT}
-  - {t: D, h: LCTRL}
-  - {t: F, h: LSHFT}
+  - {t: A, h: ❖}
+  - {t: S, h: ◆}
+  - {t: D, h: ⎈}
+  - {t: F, h: ⇧}
   - G
   - H
-  - {t: J, h: RSHFT}
-  - {t: K, h: RCTRL}
-  - {t: L, h: LALT}
-  - {t: SEMI, h: RGUI}
+  - {t: J, h: ⇧}
+  - {t: K, h: ⎈}
+  - {t: L, h: ◆}
+  - {t: SEMI, h: ❖}
   - {t: Z, h: 🖲}
   - X
   - C
@@ -42,36 +42,36 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - DIVIDE
-  - '7'
-  - '8'
-  - '9'
-  - PLUS
+  - /
+  - 𝟟
+  - 𝟠
+  - 𝟡
+  - +
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - MULTIPLY
-  - '4'
-  - '5'
-  - '6'
-  - MINUS
+  - '*'
+  - 𝟜
+  - 𝟝
+  - 𝟞
+  - '-'
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - EQUAL
-  - '1'
-  - '2'
-  - '3'
+  - 𝟙
+  - 𝟚
+  - 𝟛
   - ⎆
   - {t: ▽, type: trans}
   - {type: held}
   - {t: ▽, type: trans}
   - {t: DOT, s: COMMA}
-  - '0'
+  - 𝟘
   ⎅:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -331,9 +331,9 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - VOLUME DOWN
-  - MUTE
-  - VOLUME UP
+  - $$mdi:volume-low$$
+  - $$mdi:volume-off$$
+  - $$mdi:volume-high$$
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -341,9 +341,9 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - REWIND
-  - PREVIOUS
-  - PLAY PAUSE
-  - NEXT
+  - $$mdi:skip-previous$$
+  - $$mdi:play-pause$$
+  - $$mdi:skip-next$$
   - FAST FORWARD
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -351,9 +351,9 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - BRIGHTNESS DEC
+  - $$mdi:brightness-7$$
   - {t: ▽, type: trans}
-  - BRIGHTNESS INC
+  - $$mdi:brightness-5$$
   - {t: ▽, type: trans}
   - {type: held}
   - {type: held}
@@ -398,9 +398,9 @@ layers:
   - {type: held}
   🗔:
   - ❖HOME
-  - ❖⎈LEFT
-  - ❖UP
-  - ❖⎈RIGHT
+  - ❖⎈$$mdi:arrow-left-bold$$
+  - ❖$$mdi:arrow-up-bold$$
+  - ❖⎈$$mdi:arrow-right-bold$$
   - ❖⎈D
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -408,9 +408,9 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - ❖D
-  - ❖LEFT
-  - ❖DOWN
-  - ❖RIGHT
+  - ❖$$mdi:arrow-left-bold$$
+  - ❖$$mdi:arrow-down-bold$$
+  - ❖$$mdi:arrow-right-bold$$
   - ❖⎈F4
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -418,9 +418,9 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - ◆F4
-  - ❖⇧LEFT
+  - ❖⇧$$mdi:arrow-left-bold$$
   - ❖COMMA
-  - ❖⇧RIGHT
+  - ❖⇧$$mdi:arrow-right-bold$$
   - ❖⎈T
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
