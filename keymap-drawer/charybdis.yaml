@@ -89,9 +89,9 @@ layers:
   - {t: →, h: ⇥, s: ⇥}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: HOME, h: ⎈HOME}
+  - {t: ⇱, h: ⎈⇱}
   - {t: PAGE DOWN, h: ⎈PAGE DOWN}
-  - {t: END, h: ⎈END}
+  - {t: ⇲, h: ⎈⇲}
   - {t: ▽, type: trans}
   - ⎈Z
   - ⎈X
@@ -397,7 +397,7 @@ layers:
   - {type: held}
   - {type: held}
   🗔:
-  - ❖HOME
+  - ❖⇱
   - ❖⎈LEFT
   - ❖UP
   - ❖⎈RIGHT
@@ -438,7 +438,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - 📷
-  - $$mdi:numeric$$
+  - ⇭
   - F7
   - F8
   - F9
@@ -458,7 +458,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - ⎊
+  - {t: ⎉, h: ⎊}
   - F1
   - F2
   - F3
@@ -522,7 +522,7 @@ combos:
 - p: [17, 18]
   k: ''
 - p: [13, 16]
-  k: {t: 🆆, s: 🅲}
+  k: {t: 🆆, s: ⇪}
 - p: [12, 17]
   k: 🅽
 - p: [11, 18]
