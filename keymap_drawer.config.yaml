@@ -132,6 +132,7 @@ parse_config:
       tap: "⎆"
     DELETE: $$mdi:backspace-reverse-outline$$
     "ENTER": "⎆"
+    CAPSLOCK: "🅲"
     NUMLOCK:
       tap: $$mdi:numeric$$
     "&num_word": "🅽"
@@ -192,7 +193,6 @@ parse_config:
       tap: $$mdi:backup-restore$$
     "&bootloader":
       tap: $$mdi:progress-download$$
-    # CAPSLOCK: "🅲"
     # UP: $$mdi:arrow-up-bold$$
     # DOWN: $$mdi:arrow-down-bold$$
     # LEFT: $$mdi:arrow-left-bold$$
