@@ -147,6 +147,8 @@ parse_config:
     C_PLAY_PAUSE: "⏯"
     C_BRIGHTNESS_INC: $$mdi:brightness-5$$
     C_BRIGHTNESS_DEC: $$mdi:brightness-7$$
+    HOME: "⇱"
+    END: "⇲"
   raw_binding_map:
     "&auto_caps_word": "🆆"
     "&num_word": "🅽"
