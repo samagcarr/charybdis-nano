@@ -255,13 +255,13 @@ layers:
   Sys:
   - {t: ▽, type: trans}
   - $$mdi:cog-box$$
-  - $$mdi:cog-box$$
-  - $$mdi:cog-box$$
-  - $$mdi:cog-box$$
-  - $$mdi:cog-box$$
-  - $$mdi:cog-box$$
-  - $$mdi:cog-box$$
-  - $$mdi:cog-box$$
+  - $$mdi:numeric-2-box$$
+  - $$mdi:numeric-3-box$$
+  - $$mdi:numeric-4-box$$
+  - $$mdi:numeric-4$$
+  - $$mdi:numeric-3$$
+  - $$mdi:numeric-2$$
+  - $$mdi:cog-play$$
   - {t: ▽, type: trans}
   - {type: held}
   - $$mdi:bluetooth-off$$
@@ -271,7 +271,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - $$mdi:cog-box$$
+  - '&zbdm ZBDM_CANCEL 0'
   - {type: held}
   - $$mdi:battery-unknown$$
   - {t: ▽, type: trans}
