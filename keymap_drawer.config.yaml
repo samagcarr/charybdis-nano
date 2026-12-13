@@ -101,6 +101,8 @@ parse_config:
     right_shift: "⇧"
     left_gui: "❖"
     right_gui: "❖"
+    left_alt: "◆"
+    right_alt: "◆"
   raw_binding_map:
     LSHFT: "⇧"
     LCTRL: "⎈"
