@@ -93,8 +93,10 @@ parse_config:
     TOP: Space Cadet Top Keys
     MEDIA: Media and Brightness
     FRONT: Space Cadet Front Keys
+    Window Management: 🗔
     🗔: Window Management
     WIN: Window Management
+    Window Management: WIN
     FUNC: Function and misc. keys
   zmk_remove_keycode_prefix: ["UC_", "KP_"]
   modifier_fn_map:
@@ -108,6 +110,15 @@ parse_config:
     right_alt: "◆"
     keycode_combiner: "{mods}{key}"
     mod_combiner: "{mod_1}{mod_2}"
+  zmk_keycode_map:
+    ESCAPE: "⎋"
+    BACKSPACE:
+      tap: "⎆"
+    DELETE: $$mdi:backspace-reverse-outline$$
+    "ENTER": "⎆"
+    CAPSLOCK: "🅲"
+    NUMLOCK:
+      tap: $$mdi:numeric$$
   raw_binding_map:
     "&auto_caps_word": "🆆"
     "&tabtd2": $$mdi:window-restore$$
@@ -128,14 +139,6 @@ parse_config:
       hold: "⇥"
       shifted: "⇥"
     SPACE: $$mdi:keyboard-space$$
-    ESCAPE: "⎋"
-    BACKSPACE:
-      tap: "⎆"
-    DELETE: $$mdi:backspace-reverse-outline$$
-    "ENTER": "⎆"
-    CAPSLOCK: "🅲"
-    NUMLOCK:
-      tap: $$mdi:numeric$$
     "&num_word": "🅽"
     "&mkp MB5": "↠"
     "&mkp MB4": "↞"
