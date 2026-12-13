@@ -265,8 +265,8 @@ layers:
   - {t: ▽, type: trans}
   - {type: held}
   - $$mdi:bluetooth-off$$
-  - {t: Prev, s: '$$mdi:bluetooth-connect$$'}
-  - {t: Next, s: '$$mdi:bluetooth-connect$$'}
+  - {t: '$$mdi:arrow-left$$', s: '$$mdi:bluetooth-connect$$'}
+  - {t: '$$mdi:arrow-right$$', s: '$$mdi:bluetooth-connect$$'}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
