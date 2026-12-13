@@ -169,6 +169,8 @@ parse_config:
     UNION: "∪"
     UC_UNION: "∪"
   raw_binding_map:
+    UNION: "∪"
+    UC_UNION: "∪"
     "&auto_caps_word": "🆆"
     "&num_word": "🅽"
     "&tabtd2": $$mdi:window-restore$$
