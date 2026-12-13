@@ -193,6 +193,17 @@
       mods = <(MOD_LSFT|MOD_RSFT)>;
     };
 
+    // Extend to allow for another keybinding on hold
+    quote_tap: quote_tap {
+      compatible = "zmk,behavior-hold-tap";
+      bindings = <&quotemm>, <&kp>;
+
+     #binding-cells = <2>;
+      flavor = "tap-preferred";
+      tapping-term-ms = <170>;
+      quick-tap-ms = <100>;
+    };
+
 		/* Fancy alt-tab on single key. Might remove timeout to get used to interrupting with a key Might be able to replace a lot of this with Ctrl-Alt-Tab. */
     swapper: swapper {
       compatible = "zmk,behavior-tri-state";

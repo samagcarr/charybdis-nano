@@ -133,7 +133,7 @@
     combo_9_down {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
-      bindings = <&mt F12 &quotemm>;
+      bindings = <&quote_tap F12 0>;
       key-positions = <RM3 RB3>;
     };
 
