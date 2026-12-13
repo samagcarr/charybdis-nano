@@ -262,7 +262,7 @@ layers:
   - '&zbdm ZBDM_PLAY 2'
   - '&zbdm ZBDM_PLAY 1'
   - '&zbdm ZBDM_PLAY 0'
-  - '&zbdm ZBDM_CANCEL 0'
+  - {t: ▽, type: trans}
   - {type: held}
   - $$mdi:bluetooth-off$$
   - {t: Prev, s: '$$mdi:bluetooth-connect$$'}
@@ -271,7 +271,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - '&zbdm ZBDM_CANCEL 0'
   - {type: held}
   - $$mdi:battery-unknown$$
   - {t: ▽, type: trans}
@@ -504,7 +504,7 @@ combos:
 - p: [8, 18]
   k: {t: _, h: F9}
 - p: [18, 28]
-  k: {t: '0', h: ''''}
+  k: {t: '''', h: F12, s: '`'}
 - p: [9, 19]
   k: {t: \, h: F10}
 - p: [19, 29]
