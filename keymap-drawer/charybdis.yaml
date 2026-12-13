@@ -11,16 +11,16 @@ layers:
   - I
   - O
   - P
-  - {t: A, h: LGUI}
-  - {t: S, h: LALT}
-  - {t: D, h: LCTRL}
-  - {t: F, h: LSHFT}
+  - {t: A, h: ❖}
+  - {t: S, h: ◆}
+  - {t: D, h: ⎈}
+  - {t: F, h: ⇧}
   - G
   - H
-  - {t: J, h: RSHFT}
-  - {t: K, h: RCTRL}
-  - {t: L, h: LALT}
-  - {t: SEMI, h: RGUI}
+  - {t: J, h: ⇧}
+  - {t: K, h: ⎈}
+  - {t: L, h: ◆}
+  - {t: SEMI, h: ❖}
   - {t: Z, h: 🖲}
   - X
   - C
@@ -70,7 +70,7 @@ layers:
   - {t: ▽, type: trans}
   - {type: held}
   - {t: ▽, type: trans}
-  - {t: DOT, s: COMMA}
+  - {t: KP DOT, s: COMMA}
   - 𝟘
   ⎅:
   - {t: ▽, type: trans}
@@ -80,7 +80,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: PAGE UP, h: ⎈PAGE UP}
+  - {t: '$$mdi:transfer-up$$', h: '⎈$$mdi:transfer-up$$'}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -90,7 +90,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: HOME, h: ⎈HOME}
-  - {t: PAGE DOWN, h: ⎈PAGE DOWN}
+  - {t: '$$mdi:transfer-down$$', h: '⎈$$mdi:transfer-down$$'}
   - {t: END, h: ⎈END}
   - {t: ▽, type: trans}
   - ⎈Z
@@ -438,7 +438,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - PRINTSCREEN
-  - $$mdi:numeric$$
+  - KP NUMLOCK
   - F7
   - F8
   - F9
