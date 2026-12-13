@@ -210,7 +210,7 @@
     };
 
     WIN {
-      display-name = "🗔";
+      display-name = "WIN";
       bindings = <
       &kp LG(HOME)  &kp LG(LC(LEFT))  &kp LG(UP)     &kp LG(LC(RIGHT))  &kp LG(LC(D))     __  __  __  __  __
       &kp LG(D)     &kp LG(LEFT)      &kp LG(DOWN)   &kp LG(RIGHT)      &kp LG(LC(F4))    __  __  __  __  __
