@@ -105,6 +105,7 @@ parse_config:
     LSHFT: "⇧"
     LCTRL: "⎈"
     "&auto_caps_word": "🆆"
+    "&tabtd2": $$mdi:window-restore$$
     CAPSLOCK: "🅲"
     "&num_word": "🅽"
     "&mkp MB5": "↠"
