@@ -438,7 +438,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - 📷
-  - $$mdi:numeric$$
+  - ⇭
   - F7
   - F8
   - F9
@@ -458,7 +458,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - ⎊
+  - {t: ⎉, h: ⎊}
   - F1
   - F2
   - F3
@@ -522,7 +522,7 @@ combos:
 - p: [17, 18]
   k: ''
 - p: [13, 16]
-  k: {t: 🆆, s: 🅲}
+  k: {t: 🆆, s: ⇪}
 - p: [12, 17]
   k: 🅽
 - p: [11, 18]
