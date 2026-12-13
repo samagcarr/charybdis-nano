@@ -83,7 +83,7 @@
     compatible = "zmk,keymap";
 
     BASE {
-      display-name = "Alpha";
+      display-name = "Alphabet";
       bindings = <
       // 0-9
       &mt ESCAPE Q     &kp W         &kp E         &kp R          &kp T             &kp Y         &kp U          &kp I         &kp O         &kp P
@@ -99,8 +99,7 @@
     };
 
     NUMS {
-
-      display-name = "Nums";
+      display-name = "Numpad";
       bindings = <
       __  __  __  __  __     &kp KP_DIVIDE    &kp KP_N7         &kp KP_N8        &kp KP_N9        &kp KP_PLUS
       __  __  __  __  __     &kp KP_MULTIPLY  &kp KP_N4         &kp KP_N5        &kp KP_N6        &kp KP_MINUS
@@ -111,7 +110,7 @@
     };
 
     NAV {
-      display-name = "⎅";
+      display-name = "Cursor movement";
       bindings = <
       __         __         &uptd      __        __    __   __                 &mt LC(PAGE_UP) PAGE_UP      __               __
       __         &lefttd    &downtd    &righttd  __    __   &mt LC(HOME) HOME  &mt LC(PAGE_DOWN) PAGE_DOWN  &mt LC(END) END  __
@@ -122,7 +121,7 @@
     };
 
     MOUSE {
-      display-name = "🖲";
+      display-name = "Mouse Control";
       bindings = <
       __  __  __          __        __    __            __         __          __         __
       __  __  __          __        __    &click_paste  &mkp LCLK  &mkp RCLK   &mkp MCLK  __
@@ -166,7 +165,7 @@
     };
 
     SYS {
-      display-name = "⌨";
+      display-name = "Keyboard Control";
       bindings = <
       __          &zbdm ZBDM_TOGGLE 0  &zbdm ZBDM_TOGGLE 1  &zbdm ZBDM_TOGGLE 2  &zbdm ZBDM_TOGGLE 3    &zbdm ZBDM_PLAY 3  &zbdm ZBDM_PLAY 2  &zbdm ZBDM_PLAY 1  &zbdm ZBDM_PLAY 0    __
       __          &bt BT_CLR           &bt BT_PRV           &bt BT_NXT           __                     __                 __                 __                 &zbdm ZBDM_CANCEL 0  __
@@ -177,7 +176,7 @@
     };
 
     TOP {
-      display-name = "Top";
+      display-name = "Space Cadet Top Keys";
       bindings = <
       &uc UC_LOGICAL_AND                      &uc UC_LOGICAL_OR                         &uc UC_INTERSECTION  &uc UC_UNION                   &uc UC_SUBSET_OF        &uc UC_SUPERSET_OF            &uc UC_FOR_ALL                   &uc UC_INFINITY          &uc UC_THERE_EXISTS        &uc UC_PARTIAL_DIFFERENTIAL
       &uc UC_UP_TACK                          &uc UC_DOWN_TACK                          &uc UC_RIGHT_TACK    &uc UC_LEFT_TACK               &uc UC_UPWARDS_ARROW    &uc UC_DOWNWARDS_ARROW        &uc UC_LEFTWARDS_ARROW           &uc UC_RIGHTWARDS_ARROW  &uc UC_LEFT_RIGHT_ARROW    __
@@ -188,7 +187,7 @@
     };
 
     MEDIA {
-      display-name = "📾";
+      display-name = "Media and Brightness";
       bindings = <
       __  __  __  __  __    __            &kp C_VOLUME_DOWN     &kp C_MUTE        &kp C_VOLUME_UP       __
       __  __  __  __  __    &kp C_REWIND  &kp C_PREVIOUS        &kp C_PLAY_PAUSE  &kp C_NEXT            &kp C_FAST_FORWARD
@@ -199,7 +198,7 @@
     };
 
     FRONT {
-      display-name = "Front";
+      display-name = "Space Cadet Front Keys";
       bindings = <
       __        __        __        __         __            __        __         __        __        __
       __        __        __        __         __            __        __         __        __        __

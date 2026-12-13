@@ -87,6 +87,14 @@ parse_config:
   # mark_alternative_layer_activators: true
   layer_legend_map:
     Window Management: "🗔"
+    Space Cadet Front Keys: "FRNT"
+    Space Cadet Top Keys: "TOP"
+    Media and Brightness: "📾"
+    Keyboard Control: "⌨"
+    Mouse Control: "🖲"
+    Cursor Movement: "⎅"
+    Numpad: "🅽"
+    Alphabet: "🅰"
   modifier_fn_map:
     left_ctrl: "⎈"
     right_ctrl: "⎈"
