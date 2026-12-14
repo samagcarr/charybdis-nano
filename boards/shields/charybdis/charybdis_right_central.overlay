@@ -104,7 +104,7 @@
     };
 
     brightness {
-      layers = <FUNC>;
+      layers = <SYS>;
       input-processors = <&zip_xy_transform (INPUT_TRANSFORM_Y_INVERT)>
                        , <&zip_xy_scaler 1 7>
                        , <&zip_brightness_keys>
@@ -122,7 +122,7 @@
 
     /* Keep this as the last node, so it can end chains of the layer it is on */
     stop-movement {
-      layers = <NAV MEDIA FUNC WIN>;
+      layers = <NAV MEDIA SYS WIN>;
       input-processors = <&zip_xy_scaler 0 1>
                        ;
     };

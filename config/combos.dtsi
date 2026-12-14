@@ -258,7 +258,7 @@
     combo_thumb_25 {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
-      bindings = <&mo FUNC>;
+      bindings = <&none>;
       key-positions = <LH1 RH1>;
     };
   };

@@ -97,7 +97,6 @@ parse_config:
     Cursor Movement: "⎅"
     Numpad: "🅽"
     Alphabet: "🅰"
-    Function Keys: "🅵"
     Trackball Scroll: "↕"
     Slow Movement: "⋯"
     Slow Scrolling: "⋮"

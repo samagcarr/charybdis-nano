@@ -101,9 +101,9 @@
     NUMS {
       display-name = "Numpad";
       bindings = <
-      __  __  __  __  __     &kp KP_DIVIDE    &kp KP_N7         &kp KP_N8        &kp KP_N9        &kp KP_PLUS
-      __  __  __  __  __     &kp KP_MULTIPLY  &kp KP_N4         &kp KP_N5        &kp KP_N6        &kp KP_MINUS
-      __  __  __  __  __     &kp EQUAL        &kp KP_N1         &kp KP_N2        &kp KP_N3        &kp KP_ENTER
+      __  __  __  __  &kp KP_NUMLOCK     &kp KP_DIVIDE    &kp KP_N7         &kp KP_N8        &kp KP_N9        &kp KP_PLUS
+      __  __  __  __  __                 &kp KP_MULTIPLY  &kp KP_N4         &kp KP_N5        &kp KP_N6        &kp KP_MINUS
+      __  __  __  __  __                 &kp EQUAL        &kp KP_N1         &kp KP_N2        &kp KP_N3        &kp KP_ENTER
       __  __  __
       &sdot  &kp KP_N0
       >;
@@ -248,22 +248,11 @@
     WIN {
       display-name = "Window Management";
       bindings = <
-      &kp LG(HOME)  &kp LG(LC(LEFT))  &kp LG(UP)     &kp LG(LC(RIGHT))  &kp LG(LC(D))     __  __  __  __  __
-      &kp LG(D)     &kp LG(LEFT)      &kp LG(DOWN)   &kp LG(RIGHT)      &kp LG(LC(F4))    __  __  __  __  __
-      &kp LA(F4)    &kp LG(LS(LEFT))  &kp LG(COMMA)  &kp LG(LS(RIGHT))  &kp LG(LC(T))     __  __  __  __  __
+      &kp LG(HOME)  &kp LG(LC(LEFT))  &kp LG(UP)     &kp LG(LC(RIGHT))  &kp LG(LC(D))     __  &kp PRINTSCREEN  &kp SCROLLLOCK  &kp PAUSE_BREAK  __
+      &kp LG(D)     &kp LG(LEFT)      &kp LG(DOWN)   &kp LG(RIGHT)      &kp LG(LC(F4))    __  &kp INSERT       __              __               __
+      &kp LA(F4)    &kp LG(LS(LEFT))  &kp LG(COMMA)  &kp LG(LS(RIGHT))  &kp LG(LC(T))     __  __               __              __               __
       __            __        __
       __            __
-      >;
-    };
-
-    FUNC {
-      display-name = "Function Keys";
-      bindings = <
-      __  __             __  __  &kp PRINTSCREEN    &kp KP_NUMLOCK   &kp F7  &kp F8  &kp F9  &kp F10
-      __  &kp LG(LS(S))  __  __  &kp INSERT         &kp SCROLLLOCK   &kp F4  &kp F5  &kp F6  &kp F11
-      __  __             __  __  __                 &kp PAUSE_BREAK  &kp F1  &kp F2  &kp F3  &kp F12
-      __  __  __
-      __  __
       >;
     };
   };

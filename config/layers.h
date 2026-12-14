@@ -12,4 +12,3 @@
 #define MEDIA 9
 #define FRONT 10
 #define WIN 11
-#define FUNC 12

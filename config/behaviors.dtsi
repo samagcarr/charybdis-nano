@@ -219,7 +219,7 @@
 		tabtd: tabtd {
 			compatible = "zmk,behavior-tap-dance";
 			#binding-cells = <0>;
-			bindings = <&lt FUNC LA(TAB)>, <&swapper>;
+			bindings = <&lt SYS LA(TAB)>, <&swapper>;
 		};
 
     // Reimpliment with C-S-TAB - much simpler, built in to Windows
