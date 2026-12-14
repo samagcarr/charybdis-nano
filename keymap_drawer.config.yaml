@@ -210,6 +210,12 @@ parse_config:
     "&uc UC_LOGICAL_OR": "∨"
     "&uc UC_INTERSECTION": "∩"
     "&uc UC_UNION": "∪"
+    "&uc 0x2264 0x2270":
+      tap: "≤"
+      shifted: "≰"
+    "&uc 0x226A 0x226E":
+      tap: "≪"
+      shifted: "≮"
     "&auto_caps_word": "🆆"
     "&num_word": "🅽"
     "&tabtd2": $$mdi:window-restore$$
