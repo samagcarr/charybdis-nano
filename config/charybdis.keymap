@@ -200,7 +200,7 @@
       /* &uc UC_LOGICAL_OR */
       /* &uc UC_INTERSECTION */
       /* &uc UC_UNION */
-      &uc UC_SUBSET_OF UC_NOT_A_SUBSET_OF
+      &uc Ox2282 Ox2284 // UC_SUBSET_OF UC_NOT_A_SUBSET_OF
       /* /\* Right hand top row *\/ */
       /* &uc UC_SUPERSET_OF UC_NOT_A_SUPERSET_OF */
       /* &uc UC_FOR_ALL */
