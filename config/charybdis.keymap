@@ -202,7 +202,7 @@
       &uc 0x2190 0x21F7 // UC_LEFTWARDS_ARROW UC_LEFTWARDS_ARROW_WITH_VERTICAL_STROKE
       &uc 0x2192 0x21F8 // UC_RIGHTWARDS_ARROW UC_RIGHTWARDS_ARROW_WITH_VERTICAL_STROKE
       &uc 0x2194 0x21F9 // UC_LEFT_RIGHT_ARROW UC_LEFT_RIGHT_ARROW_WITH_VERTICAL_STROKE
-      &none
+      &uc 0x204F 0x205D // UC_REVERSED_SEMICOLON UC_TRICOLON
 
       // Left hand bottom row
       &uc 0x230A 0x2A3C // UC_LEFT_FLOOR UC_INTERIOR_PRODUCT
@@ -238,7 +238,7 @@
       display-name = "Space Cadet Front Keys";
       bindings = <
       &uc UC_EL_THETA  &uc UC_EL_OMEGA  &uc UC_EL_EPSILON_SYM  &uc UC_EL_RHO_SYM      &uc UC_EL_TAU      &uc UC_EL_PSI  &uc UC_EL_UPSILON    &uc UC_EL_IOTA         &uc UC_EL_OMIKRON         &uc UC_EL_PI
-      &uc UC_EL_ALPHA  &uc UC_EL_SIGMA  &uc UC_EL_DELTA        &uc UC_EL_PHI_SYM      &uc UC_EL_GAMMA    &uc UC_EL_ETA  &uc UC_EL_THETA_SYM  &uc UC_EL_KAPPA_SYM    &uc UC_EL_LAMBDA          &uc UC_BRAILLE_PATTERN_DOTS_25
+      &uc UC_EL_ALPHA  &uc UC_EL_SIGMA  &uc UC_EL_DELTA        &uc UC_EL_PHI_SYM      &uc UC_EL_GAMMA    &uc UC_EL_ETA  &uc UC_EL_THETA_SYM  &uc UC_EL_KAPPA_SYM    &uc UC_EL_LAMBDA          &uc 0x00A8 0x00AF
       &uc UC_EL_ZETA   &uc UC_EL_XI     &uc UC_EL_CHI          &uc UC_EL_FINAL_SIGMA  &uc UC_EL_BETA     &uc UC_EL_NU   &uc UC_EL_MU         &uc 0x226A 0x226E  &uc 0x226B 0x226F  &uc 0x222B 0x222C
       __        __        __
       __        __

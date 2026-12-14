@@ -262,6 +262,9 @@ parse_config:
     "&uc 0x2194 0x21F9":
       tap: ↔
       shifted: ⇹
+    "&uc 0x204F 0x205D":
+      tap: ⁏
+      shifted: ⁝
     "&uc 0x230A 0x2A3C":
       tap: ⌊
       shifted: ⨼
@@ -355,8 +358,9 @@ parse_config:
     "&uc UC_EL_LAMBDA":
       tap: λ
       shifted: Λ
-    "&uc UC_BRAILLE_PATTERN_DOTS_25":
-      tap: ⠒
+    "&uc 0x00A8 0x00AF":
+      tap: ¨
+      shifted: ¯
     "&uc UC_EL_ZETA":
       tap: ζ
       shifted: Ζ
