@@ -318,7 +318,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - '&uc UC_SUBSET_OF UC_NOT_A_SUBSET_OF'
+  - '&uc Ox2282 Ox2284'
   - {t: ▽, type: trans}
   - {type: held}
   - {type: held}
