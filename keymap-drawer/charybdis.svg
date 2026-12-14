@@ -1970,13 +1970,13 @@ text {
 <g transform="translate(700, 140)" class="key keypos-27">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <text x="0" y="0" class="key tap">
-<tspan x="0" dy="-0.6em" style="font-size: 64%">&amp;uc</tspan><tspan x="0" dy="1.2em" style="font-size: 64%">UC_MUCH_LE…</tspan>
+<tspan x="0" dy="-1.2em">&amp;uc</tspan><tspan x="0" dy="1.2em">0x226A</tspan><tspan x="0" dy="1.2em">0x226E</tspan>
 </text>
 </g>
 <g transform="translate(756, 157)" class="key keypos-28">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <text x="0" y="0" class="key tap">
-<tspan x="0" dy="-0.6em" style="font-size: 64%">&amp;uc</tspan><tspan x="0" dy="1.2em" style="font-size: 64%">UC_MUCH_GR…</tspan>
+<tspan x="0" dy="-1.2em">&amp;uc</tspan><tspan x="0" dy="1.2em">0x226B</tspan><tspan x="0" dy="1.2em">0x226F</tspan>
 </text>
 </g>
 <g transform="translate(812, 190)" class="key keypos-29">

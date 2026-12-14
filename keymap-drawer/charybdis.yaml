@@ -388,8 +388,8 @@ layers:
   - '&uc UC_EL_BETA'
   - '&uc UC_EL_NU'
   - '&uc UC_EL_MU'
-  - '&uc UC_MUCH_LESS_THAN'
-  - '&uc UC_MUCH_GREATER_THAN'
+  - '&uc 0x226A 0x226E'
+  - '&uc 0x226B 0x226F'
   - '&uc UC_INTEGRAL'
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
