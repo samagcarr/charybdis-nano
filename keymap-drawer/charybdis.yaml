@@ -380,7 +380,7 @@ layers:
   - '&uc UC_EL_THETA_SYM'
   - '&uc UC_EL_KAPPA_SYM'
   - '&uc UC_EL_LAMBDA'
-  - ''
+  - '&uc UC_BRAILLE_PATTERN_DOTS_25'
   - '&uc UC_EL_ZETA'
   - '&uc UC_EL_XI'
   - '&uc UC_EL_CHI'
@@ -388,9 +388,9 @@ layers:
   - '&uc UC_EL_BETA'
   - '&uc UC_EL_NU'
   - '&uc UC_EL_MU'
-  - ''
-  - ''
-  - ''
+  - '&uc UC_MUCH_LESS_THAN'
+  - '&uc UC_MUCH_GREATER_THAN'
+  - '&uc UC_INTEGRAL'
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
