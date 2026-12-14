@@ -3037,10 +3037,8 @@ text {
 <g transform="translate(0, 28)">
 <g transform="translate(28, 28)" class="key  combo-separate keypos-0">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key  combo-separate"/>
-<text x="0" y="0" class="key  combo-separate tap">
-<tspan x="0" dy="-0.3em" style="font-size: 64%">LEFT</tspan><tspan x="0" dy="1.2em" style="font-size: 64%">PARENTHESIS</tspan>
-</text>
-<text x="0" y="-24" class="key  combo-separate shifted"><tspan style="font-size: 64%">RIGHT PARE…</tspan></text>
+<text x="0" y="0" class="key  combo-separate tap">(</text>
+<text x="0" y="-24" class="key  combo-separate shifted">)</text>
 </g>
 <g transform="translate(14, 97)" class="key keypos-1">
 <rect rx="6" ry="6" x="-12" y="-12" width="24" height="24" class="key"/>

@@ -484,7 +484,7 @@ combos:
 - p: [3, 13]
   k: {t: $, h: F4}
 - p: [13, 23]
-  k: {t: LEFT PARENTHESIS, s: RIGHT PARENTHESIS}
+  k: {t: (, s: )}
 - p: [4, 14]
   k: {t: '%', h: F5}
 - p: [14, 24]
