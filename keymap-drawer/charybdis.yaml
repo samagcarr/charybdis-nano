@@ -30,7 +30,7 @@ layers:
   - M
   - {t: ',', h: ↞, s: <}
   - {t: ., h: ↠, s: '>'}
-  - {t: /, h: 🖲}
+  - {t: /, h: 🖲, s: '?'}
   - ⭮
   - {t: '$$mdi:keyboard-space$$', h: 🅽}
   - {t: ⌫, h: ⎈⌫, s: ⌦}
@@ -474,51 +474,51 @@ combos:
 - p: [10, 20]
   k: ⭾
 - p: [1, 11]
-  k: {t: AT SIGN, h: F2}
+  k: {t: '@', h: F2}
 - p: [11, 21]
-  k: TILDE
+  k: '~'
 - p: [2, 12]
-  k: {t: POUND, h: F3}
+  k: {t: '#', h: F3}
 - p: [12, 22]
   k: ''
 - p: [3, 13]
-  k: {t: DOLLAR, h: F4}
+  k: {t: $, h: F4}
 - p: [13, 23]
   k: {t: LEFT PARENTHESIS, s: RIGHT PARENTHESIS}
 - p: [4, 14]
-  k: {t: PERCENT, h: F5}
+  k: {t: '%', h: F5}
 - p: [14, 24]
   k: ''
 - p: [5, 15]
-  k: {t: CARET, h: F6}
+  k: {t: ^, h: F6}
 - p: [15, 25]
   k: ''
 - p: [6, 16]
-  k: {t: AMPERSAND, h: F7}
+  k: {t: '&', h: F7}
 - p: [16, 26]
-  k: {t: LEFT BRACE, s: RIGHT BRACE}
+  k: {t: '{', s: '}'}
 - p: [7, 17]
-  k: {t: ASTERISK, h: F8}
+  k: {t: '*', h: F8}
 - p: [17, 27]
-  k: DOUBLE QUOTES
+  k: '"'
 - p: [8, 18]
-  k: {t: UNDERSCORE, h: F9}
+  k: {t: _, h: F9}
 - p: [18, 28]
-  k: {t: APOSTROPHE, h: F12, s: GRAVE}
+  k: {t: '''', h: F12, s: '`'}
 - p: [9, 19]
-  k: {t: BACKSLASH, h: F10}
+  k: {t: \, h: F10, s: '|'}
 - p: [19, 29]
   k: {t: ⭾, h: F11}
 - p: [11, 12]
   k: ''
 - p: [12, 13]
-  k: UNDERSCORE
+  k: _
 - p: [13, 14]
-  k: {t: LESS THAN, s: GREATER THAN}
+  k: {t: <, s: '>'}
 - p: [15, 16]
-  k: {t: LEFT BRACKET, s: RIGHT BRACKET}
+  k: {t: '[', s: ']'}
 - p: [16, 17]
-  k: MINUS
+  k: '-'
 - p: [17, 18]
   k: ''
 - p: [13, 16]
