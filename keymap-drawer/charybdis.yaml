@@ -318,7 +318,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - '&uc Ox2282 Ox2284'
+  - '&uc 0x2282 0x2284'
   - {t: ▽, type: trans}
   - {type: held}
   - {type: held}
