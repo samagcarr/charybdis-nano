@@ -308,7 +308,7 @@ layers:
   - '&uc UC_LEFTWARDS_ARROW'
   - '&uc UC_RIGHTWARDS_ARROW'
   - '&uc UC_LEFT_RIGHT_ARROW'
-  - {t: ▽, type: trans}
+  - ''
   - '&uc UC_BOX_DRAWINGS_LIGHT_UP_AND_RIGHT'
   - '&uc UC_BOX_DRAWINGS_LIGHT_DOWN_AND_RIGHT'
   - '&uc UC_NOT_EQUAL_TO'
@@ -316,9 +316,9 @@ layers:
   - '&uc UC_IDENTICAL_TO'
   - '&uc UC_LESS_THAN_OR_EQUAL_TO'
   - '&uc UC_GREATER_THAN_OR_EQUAL_TO'
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - ''
+  - ''
+  - ''
   - {t: ▽, type: trans}
   - {type: held}
   - {type: held}
@@ -361,36 +361,36 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   Space Cadet Front Keys:
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - '&uc UC_EL_THETA'
+  - '&uc UC_EL_OMEGA'
+  - '&uc UC_EL_EPSILON_SYM'
+  - '&uc UC_EL_RHO_SYM'
+  - '&uc UC_EL_TAU'
+  - '&uc UC_EL_PSI'
+  - '&uc UC_EL_UPSILON'
+  - '&uc UC_EL_IOTA'
+  - '&uc UC_EL_OMIKRON'
+  - '&uc UC_EL_PI'
+  - '&uc UC_EL_ALPHA'
+  - '&uc UC_EL_SIGMA'
+  - '&uc UC_EL_DELTA'
+  - '&uc UC_EL_PHI_SYM'
+  - '&uc UC_EL_GAMMA'
+  - '&uc UC_EL_ETA'
+  - '&uc UC_EL_THETA_SYM'
+  - '&uc UC_EL_KAPPA_SYM'
+  - '&uc UC_EL_LAMBDA'
+  - ''
+  - '&uc UC_EL_ZETA'
+  - '&uc UC_EL_XI'
+  - '&uc UC_EL_CHI'
+  - '&uc UC_EL_FINAL_SIGMA'
+  - '&uc UC_EL_BETA'
+  - '&uc UC_EL_NU'
+  - '&uc UC_EL_MU'
+  - ''
+  - ''
+  - ''
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
