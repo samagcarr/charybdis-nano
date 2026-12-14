@@ -213,9 +213,15 @@ parse_config:
     "&uc 0x2264 0x2270":
       tap: "≤"
       shifted: "≰"
+    "&uc 0x2265 0x2271":
+      tap: ""
+      shifted: ""
     "&uc 0x226A 0x226E":
       tap: "≪"
       shifted: "≮"
+    "&uc 0x226B 0x226F":
+      tap: "≫"
+      shifted: ""
     "&uc UC_EL_THETA":
       tap: θ
       shifted: Θ
