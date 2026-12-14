@@ -179,14 +179,14 @@
       display-name = "Space Cadet Top Keys";
       bindings = <
       // Left hand top row
-      &uc UC_LOGICAL_AND
-      &uc UC_LOGICAL_OR
-      &uc UC_INTERSECTION
-      &uc UC_UNION
+      &uc 0x2227 0x22BC // UC_LOGICAL_AND UC_NAND
+      &uc 0x2228 0x22BD // UC_LOGICAL_OR UC_NOR
+      &uc 0x2229 0x2A46 // UC_INTERSECTION UC_UNION_ABOVE_INTERSECTION
+      &uc 0x222A 0x2A47 // UC_UNION UC_INTERSECTION_ABOVE_UNION
       &uc 0x2282 0x2284 // UC_SUBSET_OF UC_NOT_A_SUBSET_OF
       // Right hand top row
       &uc 0x2283 0x2285 // UC_SUPERSET_OF UC_NOT_A_SUPERSET_OF
-      &uc UC_FOR_ALL
+      &uc 0x2200 0x2234 // UC_FOR_ALL UC_THEREFORE
       &uc 0x221E 0x26DE // UC_INFINITY UC_INFINITY_NEGATED_WITH_VERTICAL_BAR
       &uc 0x2203 0x2204 // UC_THERE_EXISTS UC_THERE_DOES_NOT_EXIST
       &uc UC_PARTIAL_DIFFERENTIAL
@@ -205,9 +205,9 @@
       &none
 
       // Left hand bottom row
-      &uc UC_BOX_DRAWINGS_LIGHT_UP_AND_RIGHT
-      &uc UC_BOX_DRAWINGS_LIGHT_DOWN_AND_RIGHT
-      &uc UC_NOT_EQUAL_TO
+      &uc 0x230A 0x2A3C // UC_LEFT_FLOOR UC_INTERIOR_PRODUCT
+      &uc 0x2308 0x2A3D  // UC_LEFT_CEILING UC_RIGHTHAND_INTERIOR_PRODUCT
+      &uc 0x2260 0x2A72 // UC_NOT_EQUAL_TO UC_PLUS_SIGN_ABOVE_EQUALS_SIGN
       &uc 0x2245 0x2247 // UC_APPROXIMATELY_EQUAL_TO UC_NEITHER_APPROXIMATELY_NOR_ACTUALLY_EQUAL_TO
       &uc 0x2261 0x2262// UC_IDENTICAL_TO UC_NOT_IDENTICAL_TO
       // Right hand bottom row
@@ -215,7 +215,7 @@
       &uc 0x2265 0x2271 // UC_GREATER_THAN_OR_EQUAL_TO UC_NEITHER_GREATER_THAN_NOR_EQUAL_TO
       &none
       &none
-      &none
+      &uc 0x00BF 0x203D // UC_INVERTED_QUESTION_MARK UC_INTERROBANG
 
       /* Thumbs */
       __        __         __
@@ -239,7 +239,7 @@
       bindings = <
       &uc UC_EL_THETA  &uc UC_EL_OMEGA  &uc UC_EL_EPSILON_SYM  &uc UC_EL_RHO_SYM      &uc UC_EL_TAU      &uc UC_EL_PSI  &uc UC_EL_UPSILON    &uc UC_EL_IOTA         &uc UC_EL_OMIKRON         &uc UC_EL_PI
       &uc UC_EL_ALPHA  &uc UC_EL_SIGMA  &uc UC_EL_DELTA        &uc UC_EL_PHI_SYM      &uc UC_EL_GAMMA    &uc UC_EL_ETA  &uc UC_EL_THETA_SYM  &uc UC_EL_KAPPA_SYM    &uc UC_EL_LAMBDA          &uc UC_BRAILLE_PATTERN_DOTS_25
-      &uc UC_EL_ZETA   &uc UC_EL_XI     &uc UC_EL_CHI          &uc UC_EL_FINAL_SIGMA  &uc UC_EL_BETA     &uc UC_EL_NU   &uc UC_EL_MU         &uc 0x226A 0x226E  &uc 0x226B 0x226F  &uc UC_INTEGRAL
+      &uc UC_EL_ZETA   &uc UC_EL_XI     &uc UC_EL_CHI          &uc UC_EL_FINAL_SIGMA  &uc UC_EL_BETA     &uc UC_EL_NU   &uc UC_EL_MU         &uc 0x226A 0x226E  &uc 0x226B 0x226F  &uc 0x222B 0x222C
       __        __        __
       __        __
       >;
