@@ -166,10 +166,16 @@ parse_config:
     DOWN: "↓"
     LEFT: "←"
     RIGHT: "→"
-    COMMA: ","
-    PERIOD: "."
+    COMMA:
+      tap: ","
+      shifted: "<"
+    PERIOD:
+      tap: "."
+      shifted: ">"
     KP_DOT: "."
-    SEMI: ";"
+    SEMI:
+      tap: ";"
+      shifted: ":"
     SLASH: "/"
     EQUAL: "="
     EXCLAMATION: "!"
