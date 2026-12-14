@@ -166,6 +166,13 @@ parse_config:
     DOWN: "↓"
     LEFT: "←"
     RIGHT: "→"
+    COMMA: ","
+    PERIOD: "."
+    KP_DOT: "."
+    SEMI: ";"
+    SLASH: "/"
+    EQUAL: "="
+    EXCLAMATION: "!"
   raw_binding_map:
     "&uc UC_LOGICAL_AND": "∧"
     "&uc UC_LOGICAL_OR": "∨"
