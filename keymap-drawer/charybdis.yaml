@@ -361,36 +361,36 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   Space Cadet Front Keys:
-  - '&uc UC_EL_THETA'
-  - '&uc UC_EL_OMEGA'
-  - '&uc UC_EL_EPSILON_SYM'
-  - '&uc UC_EL_RHO_SYM'
-  - '&uc UC_EL_TAU'
-  - '&uc UC_EL_PSI'
-  - '&uc UC_EL_UPSILON'
-  - '&uc UC_EL_IOTA'
-  - '&uc UC_EL_OMIKRON'
-  - '&uc UC_EL_PI'
-  - '&uc UC_EL_ALPHA'
-  - '&uc UC_EL_SIGMA'
-  - '&uc UC_EL_DELTA'
-  - '&uc UC_EL_PHI_SYM'
-  - '&uc UC_EL_GAMMA'
-  - '&uc UC_EL_ETA'
-  - '&uc UC_EL_THETA_SYM'
-  - '&uc UC_EL_KAPPA_SYM'
-  - '&uc UC_EL_LAMBDA'
-  - '&uc UC_BRAILLE_PATTERN_DOTS_25'
-  - '&uc UC_EL_ZETA'
-  - '&uc UC_EL_XI'
-  - '&uc UC_EL_CHI'
-  - '&uc UC_EL_FINAL_SIGMA'
-  - '&uc UC_EL_BETA'
-  - '&uc UC_EL_NU'
-  - '&uc UC_EL_MU'
+  - {t: θ, s: Θ}
+  - {t: ω, s: Ω}
+  - {t: ϵ, s: Ε}
+  - {t: ϱ, s: Ρ}
+  - {t: τ, s: Τ}
+  - {t: ψ, s: Ψ}
+  - {t: υ, s: Υ}
+  - {t: ι, s: Ι}
+  - {t: ο, s: Ο}
+  - {t: π, s: Π}
+  - {t: α, s: Α}
+  - {t: σ, s: Σ}
+  - {t: δ, s: Δ}
+  - {t: ϕ, s: Φ}
+  - {t: γ, s: Γ}
+  - {t: η, s: Η}
+  - {t: ϑ, s: Θ}
+  - {t: ϰ, s: Κ}
+  - {t: λ, s: Λ}
+  - ⠒
+  - {t: ζ, s: Ζ}
+  - {t: ξ, s: Ξ}
+  - {t: χ, s: Χ}
+  - {t: ς, s: Σ}
+  - {t: β, s: Β}
+  - {t: ν, s: Ν}
+  - {t: μ, s: Μ}
   - {t: ≪, s: ≮}
   - '&uc 0x226B 0x226F'
-  - '&uc UC_INTEGRAL'
+  - ∫
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
