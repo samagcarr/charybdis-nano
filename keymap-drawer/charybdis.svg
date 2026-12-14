@@ -377,7 +377,7 @@ text {
 </g>
 <g transform="translate(812, 134)" class="key keypos-19">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
-<text x="0" y="0" class="key tap">SEMI</text>
+<text x="0" y="0" class="key tap">;</text>
 <text x="0" y="24" class="key hold">❖</text>
 </g>
 <g transform="translate(28, 190)" class="key keypos-20">
@@ -411,17 +411,17 @@ text {
 </g>
 <g transform="translate(700, 140)" class="key keypos-27">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
-<text x="0" y="0" class="key tap">COMMA</text>
+<text x="0" y="0" class="key tap">,</text>
 <text x="0" y="24" class="key hold">↞</text>
 </g>
 <g transform="translate(756, 157)" class="key keypos-28">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
-<text x="0" y="0" class="key tap">PERIOD</text>
+<text x="0" y="0" class="key tap">.</text>
 <text x="0" y="24" class="key hold">↠</text>
 </g>
 <g transform="translate(812, 190)" class="key keypos-29">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
-<text x="0" y="0" class="key tap">SLASH</text>
+<text x="0" y="0" class="key tap">/</text>
 <text x="0" y="24" class="key hold">🖲</text>
 </g>
 <g transform="translate(252, 213)" class="key keypos-30">
@@ -557,7 +557,7 @@ text {
 </g>
 <g transform="translate(588, 151)" class="key keypos-25">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
-<text x="0" y="0" class="key tap">EQUAL</text>
+<text x="0" y="0" class="key tap">=</text>
 </g>
 <g transform="translate(644, 151)" class="key keypos-26">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
@@ -588,10 +588,8 @@ text {
 </g>
 <g transform="translate(471, 233) rotate(-20.0)" class="key keypos-33">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
-<text x="0" y="0" class="key tap">
-<tspan x="0" dy="-0.3em">KP</tspan><tspan x="0" dy="1.2em">DOT</tspan>
-</text>
-<text x="0" y="-24" class="key shifted">COMMA</text>
+<text x="0" y="0" class="key tap">.</text>
+<text x="0" y="-24" class="key shifted">,</text>
 </g>
 <g transform="translate(529, 218) rotate(-10.0)" class="key keypos-34">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
@@ -2040,7 +2038,7 @@ text {
 </g>
 <g transform="translate(140, 140)" class="key keypos-22">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
-<text x="0" y="0" class="key tap">❖COMMA</text>
+<text x="0" y="0" class="key tap">❖,</text>
 </g>
 <g transform="translate(196, 151)" class="key keypos-23">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
@@ -2240,7 +2238,7 @@ text {
 <g transform="translate(0, 56)">
 <g transform="translate(28, 28)" class="key  combo-separate keypos-0">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key  combo-separate"/>
-<text x="0" y="0" class="key  combo-separate tap"><tspan style="font-size: 64%">EXCLAMATION</tspan></text>
+<text x="0" y="0" class="key  combo-separate tap">!</text>
 <text x="0" y="24" class="key  combo-separate hold">F1</text>
 </g>
 <g transform="translate(14, 97)" class="key held keypos-1">

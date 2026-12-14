@@ -20,7 +20,7 @@ layers:
   - {t: J, h: ⇧}
   - {t: K, h: ⎈}
   - {t: L, h: ◆}
-  - {t: SEMI, h: ❖}
+  - {t: ;, h: ❖}
   - {t: Z, h: 🖲}
   - X
   - C
@@ -28,9 +28,9 @@ layers:
   - B
   - N
   - M
-  - {t: COMMA, h: ↞}
-  - {t: PERIOD, h: ↠}
-  - {t: SLASH, h: 🖲}
+  - {t: ',', h: ↞}
+  - {t: ., h: ↠}
+  - {t: /, h: 🖲}
   - ⭮
   - {t: '$$mdi:keyboard-space$$', h: 🅽}
   - {t: ⌫, h: ⎈⌫, s: ⌦}
@@ -62,7 +62,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - EQUAL
+  - '='
   - 𝟙
   - 𝟚
   - 𝟛
@@ -70,7 +70,7 @@ layers:
   - {t: ▽, type: trans}
   - {type: held}
   - {t: ▽, type: trans}
-  - {t: KP DOT, s: COMMA}
+  - {t: ., s: ','}
   - 𝟘
   Cursor movement:
   - {t: ▽, type: trans}
@@ -419,7 +419,7 @@ layers:
   - {t: ▽, type: trans}
   - ◆F4
   - ❖⇧←
-  - ❖COMMA
+  - ❖,
   - ❖⇧→
   - ❖⎈T
   - {t: ▽, type: trans}
@@ -470,7 +470,7 @@ layers:
   - {t: ▽, type: trans}
 combos:
 - p: [0, 10]
-  k: {t: EXCLAMATION, h: F1}
+  k: {t: '!', h: F1}
 - p: [10, 20]
   k: ⭾
 - p: [1, 11]
