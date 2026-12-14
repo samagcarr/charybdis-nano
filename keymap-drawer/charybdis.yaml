@@ -314,7 +314,7 @@ layers:
   - '&uc UC_NOT_EQUAL_TO'
   - '&uc 0x2245 0x2247'
   - '&uc 0x2261 0x2262'
-  - '&uc 0x2264 0x2270'
+  - {t: ≤, s: ≰}
   - '&uc 0x2265 0x2271'
   - ''
   - ''
@@ -388,7 +388,7 @@ layers:
   - '&uc UC_EL_BETA'
   - '&uc UC_EL_NU'
   - '&uc UC_EL_MU'
-  - '&uc 0x226A 0x226E'
+  - {t: ≪, s: ≮}
   - '&uc 0x226B 0x226F'
   - '&uc UC_INTEGRAL'
   - {t: ▽, type: trans}
