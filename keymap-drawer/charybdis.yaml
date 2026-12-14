@@ -308,7 +308,7 @@ layers:
   - '&uc UC_LEFTWARDS_ARROW'
   - '&uc UC_RIGHTWARDS_ARROW'
   - '&uc UC_LEFT_RIGHT_ARROW'
-  - {t: ▽, type: trans}
+  - ''
   - '&uc UC_BOX_DRAWINGS_LIGHT_UP_AND_RIGHT'
   - '&uc UC_BOX_DRAWINGS_LIGHT_DOWN_AND_RIGHT'
   - '&uc UC_NOT_EQUAL_TO'
@@ -316,9 +316,9 @@ layers:
   - '&uc UC_IDENTICAL_TO'
   - '&uc UC_LESS_THAN_OR_EQUAL_TO'
   - '&uc UC_GREATER_THAN_OR_EQUAL_TO'
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - ''
+  - ''
+  - ''
   - {t: ▽, type: trans}
   - {type: held}
   - {type: held}
