@@ -176,7 +176,9 @@ parse_config:
     SEMI:
       tap: ";"
       shifted: ":"
-    SLASH: "/"
+    SLASH:
+      tap: "/"
+      shifted: "?"
     EQUAL: "="
     EXCLAMATION: "!"
     AT_SIGN: "@"
@@ -195,7 +197,9 @@ parse_config:
     UNDERSCORE: "_"
     APOSTROPHE: "'"
     GRAVE: "`"
-    BACKSLASH: "\\"
+    BACKSLASH:
+      tap: "\\"
+      shifted: "|"
     LESS_THAN: "<"
     GREATER_THAN: ">"
     LEFT_BRACKET: "["
