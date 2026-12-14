@@ -178,61 +178,44 @@
     TOP {
       display-name = "Space Cadet Top Keys";
       bindings = <
-            __        __         __
-      __        __
-
-            __        __         __
-      __        __
-
-            __        __         __
-      __        __
-
-            __        __         __
-      __        __
-
-            __        __         __
-      __        __
-
-            __        __         __
-      __
-      /* /\* Left hand top row *\/ */
-      /* &uc UC_LOGICAL_AND */
-      /* &uc UC_LOGICAL_OR */
-      /* &uc UC_INTERSECTION */
-      /* &uc UC_UNION */
+      // Left hand top row
+      &uc UC_LOGICAL_AND
+      &uc UC_LOGICAL_OR
+      &uc UC_INTERSECTION
+      &uc UC_UNION
       &uc 0x2282 0x2284 // UC_SUBSET_OF UC_NOT_A_SUBSET_OF
-      /* /\* Right hand top row *\/ */
-      /* &uc UC_SUPERSET_OF UC_NOT_A_SUPERSET_OF */
-      /* &uc UC_FOR_ALL */
-      /* &uc UC_INFINITY UC_INFINITY_NEGATED_WITH_VERTICAL_BAR */
-      /* &uc UC_THERE_EXISTS UC_THERE_DOES_NOT_EXIST */
-      /* &uc UC_PARTIAL_DIFFERENTIAL */
-      /*  */
-      /* /\* Left hand middle row *\/ */
-      /* &uc UC_UP_TACK UC_SHORT_UP_TACK_WITH_UNDERBAR */
-      /* &uc UC_DOWN_TACK UC_SHORT_DOWN_TACK_WITH_OVERBAR */
-      /* &uc UC_RIGHT_TACK UC_LEFT_AND_RIGHT_TACK */
-      /* &uc UC_LEFT_TACK UC_SHORT_UP_TACK_ABOVE_SHORT_DOWN_TACK */
-      /* &uc UC_UPWARDS_ARROW UC_UPWARDS_ARROW_WITH_HORIZONTAL_STROKE */
-      /* /\* Right hand middle row *\/ */
-      /* &uc UC_DOWNWARDS_ARROW UC_DOWNWARDS_ARROW_WITH_HORIZONTAL_STROKE */
-      /* &uc UC_LEFTWARDS_ARROW UC_LEFTWARDS_ARROW_WITH_VERTICAL_STROKE */
-      /* &uc UC_RIGHTWARDS_ARROW UC_RIGHTWARDS_ARROW_WITH_VERTICAL_STROKE */
-      /* &uc UC_LEFT_RIGHT_ARROW UC_LEFT_RIGHT_ARROW_WITH_VERTICAL_STROKE */
-      /* &none */
-      /*  */
-      /* /\* Left hand bottom row *\/ */
-      /* &uc UC_BOX_DRAWINGS_LIGHT_UP_AND_RIGHT */
-      /* &uc UC_BOX_DRAWINGS_LIGHT_DOWN_AND_RIGHT */
-      /* &uc UC_NOT_EQUAL_TO */
-      /* &uc UC_APPROXIMATELY_EQUAL_TO UC_NEITHER_APPROXIMATELY_NOR_ACTUALLY_EQUAL_TO */
-      /* &uc UC_IDENTICAL_TO UC_NOT_IDENTICAL_TO */
-      /* /\* Right hand bottom row *\/ */
-      /* &uc UC_LESS_THAN_OR_EQUAL_TO UC_NEITHER_LESS_THAN_NOR_EQUAL_TO */
-      /* &uc UC_GREATER_THAN_OR_EQUAL_TO UC_NEITHER_GREATER_THAN_NOR_EQUAL_TO */
-      /* &none */
-      /* &none */
-      /* &none */
+      // Right hand top row
+      &uc 0x2283 0x2285 // UC_SUPERSET_OF UC_NOT_A_SUPERSET_OF
+      &uc UC_FOR_ALL
+      &uc 0x221E 0x26DE // UC_INFINITY UC_INFINITY_NEGATED_WITH_VERTICAL_BAR
+      &uc 0x2203 0x2204 // UC_THERE_EXISTS UC_THERE_DOES_NOT_EXIST
+      &uc UC_PARTIAL_DIFFERENTIAL
+
+      // Left hand middle row
+      &uc 0x22A5 0x2AE8 // UC_UP_TACK UC_SHORT_UP_TACK_WITH_UNDERBAR
+      &uc 0x22A4 0x2AE7 // UC_DOWN_TACK UC_SHORT_DOWN_TACK_WITH_OVERBAR
+      &uc 0x22A2 0x27DB // UC_RIGHT_TACK UC_LEFT_AND_RIGHT_TACK
+      &uc 0x22A3 0x2AE9 // UC_LEFT_TACK UC_SHORT_UP_TACK_ABOVE_SHORT_DOWN_TACK
+      &uc 0x2191 0x2909 // UC_UPWARDS_ARROW UC_UPWARDS_ARROW_WITH_HORIZONTAL_STROKE
+      // Right hand middle row
+      &uc 0x2193 0x2908 // UC_DOWNWARDS_ARROW UC_DOWNWARDS_ARROW_WITH_HORIZONTAL_STROKE
+      &uc 0x2190 0x21F7 // UC_LEFTWARDS_ARROW UC_LEFTWARDS_ARROW_WITH_VERTICAL_STROKE
+      &uc 0x2192 0x21F8 // UC_RIGHTWARDS_ARROW UC_RIGHTWARDS_ARROW_WITH_VERTICAL_STROKE
+      &uc 0x2194 0x21F9 // UC_LEFT_RIGHT_ARROW UC_LEFT_RIGHT_ARROW_WITH_VERTICAL_STROKE
+      &none
+
+      // Left hand bottom row
+      &uc UC_BOX_DRAWINGS_LIGHT_UP_AND_RIGHT
+      &uc UC_BOX_DRAWINGS_LIGHT_DOWN_AND_RIGHT
+      &uc UC_NOT_EQUAL_TO
+      &uc 0x2245 0x2247 // UC_APPROXIMATELY_EQUAL_TO UC_NEITHER_APPROXIMATELY_NOR_ACTUALLY_EQUAL_TO
+      &uc 0x2261 0x2262// UC_IDENTICAL_TO UC_NOT_IDENTICAL_TO
+      // Right hand bottom row
+      &uc 0x2264 0x2270 // UC_LESS_THAN_OR_EQUAL_TO UC_NEITHER_LESS_THAN_NOR_EQUAL_TO
+      &uc 0x2265 0x2271 // UC_GREATER_THAN_OR_EQUAL_TO UC_NEITHER_GREATER_THAN_NOR_EQUAL_TO
+      &none
+      &none
+      &none
 
       /* Thumbs */
       __        __         __
