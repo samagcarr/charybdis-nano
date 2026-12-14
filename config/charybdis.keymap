@@ -94,7 +94,7 @@
       // 30-32
       &key_repeat      &spht NUMS 0  &backspace_tap 0 0
       // 33-34
-      &tabtap FUNC 0  &lt NAV ENTER
+      &tabtap WIN 0  &lt NAV ENTER
       >;
     };
 
