@@ -34,7 +34,7 @@ layers:
   - ⭮
   - {t: '$$mdi:keyboard-space$$', h: 🅽}
   - {t: ⌫, h: ⎈⌫, s: ⌦}
-  - {t: '$$mdi:window-restore$$', h: 🅵}
+  - {t: '$$mdi:window-restore$$', h: 🗔}
   - {t: ⎆, h: Cursor movement}
   Numpad:
   - {t: ▽, type: trans}
@@ -428,10 +428,10 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {type: held}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {type: held}
+  - {t: ▽, type: trans}
   Function Keys:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -464,10 +464,10 @@ layers:
   - F3
   - F12
   - {t: ▽, type: trans}
+  - {type: held}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {type: held}
-  - {t: ▽, type: trans}
 combos:
 - p: [0, 10]
   k: {t: '!', h: F1}
@@ -538,4 +538,4 @@ combos:
 - p: [32, 33]
   k: ''
 - p: [31, 34]
-  k: 🗔
+  k: 🅵
