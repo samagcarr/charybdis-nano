@@ -1481,19 +1481,27 @@ text {
 <g transform="translate(0, 56)">
 <g transform="translate(28, 78)" class="key keypos-0">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
-<text x="0" y="0" class="key tap">∧</text>
+<text x="0" y="0" class="key tap">
+<tspan x="0" dy="-1.2em">&amp;uc</tspan><tspan x="0" dy="1.2em">0x2227</tspan><tspan x="0" dy="1.2em">0x22BC</tspan>
+</text>
 </g>
 <g transform="translate(84, 45)" class="key keypos-1">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
-<text x="0" y="0" class="key tap">∨</text>
+<text x="0" y="0" class="key tap">
+<tspan x="0" dy="-1.2em">&amp;uc</tspan><tspan x="0" dy="1.2em">0x2228</tspan><tspan x="0" dy="1.2em">0x22BD</tspan>
+</text>
 </g>
 <g transform="translate(140, 28)" class="key keypos-2">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
-<text x="0" y="0" class="key tap">∩</text>
+<text x="0" y="0" class="key tap">
+<tspan x="0" dy="-1.2em">&amp;uc</tspan><tspan x="0" dy="1.2em">0x2229</tspan><tspan x="0" dy="1.2em">0x2A46</tspan>
+</text>
 </g>
 <g transform="translate(196, 39)" class="key keypos-3">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
-<text x="0" y="0" class="key tap">∪</text>
+<text x="0" y="0" class="key tap">
+<tspan x="0" dy="-1.2em">&amp;uc</tspan><tspan x="0" dy="1.2em">0x222A</tspan><tspan x="0" dy="1.2em">0x2A47</tspan>
+</text>
 </g>
 <g transform="translate(252, 39)" class="key keypos-4">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
@@ -1510,7 +1518,7 @@ text {
 <g transform="translate(644, 39)" class="key keypos-6">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <text x="0" y="0" class="key tap">
-<tspan x="0" dy="-0.6em" style="font-size: 70%">&amp;uc</tspan><tspan x="0" dy="1.2em" style="font-size: 70%">UC_FOR_ALL</tspan>
+<tspan x="0" dy="-1.2em">&amp;uc</tspan><tspan x="0" dy="1.2em">0x2200</tspan><tspan x="0" dy="1.2em">0x2234</tspan>
 </text>
 </g>
 <g transform="translate(700, 28)" class="key keypos-7">
@@ -1591,19 +1599,19 @@ text {
 <g transform="translate(28, 190)" class="key keypos-20">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <text x="0" y="0" class="key tap">
-<tspan x="0" dy="-0.6em" style="font-size: 64%">&amp;uc</tspan><tspan x="0" dy="1.2em" style="font-size: 64%">UC_BOX_DRA…</tspan>
+<tspan x="0" dy="-1.2em">&amp;uc</tspan><tspan x="0" dy="1.2em">0x230A</tspan><tspan x="0" dy="1.2em">0x2A3C</tspan>
 </text>
 </g>
 <g transform="translate(84, 157)" class="key keypos-21">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <text x="0" y="0" class="key tap">
-<tspan x="0" dy="-0.6em" style="font-size: 64%">&amp;uc</tspan><tspan x="0" dy="1.2em" style="font-size: 64%">UC_BOX_DRA…</tspan>
+<tspan x="0" dy="-1.2em">&amp;uc</tspan><tspan x="0" dy="1.2em">0x2308</tspan><tspan x="0" dy="1.2em">0x2A3D</tspan>
 </text>
 </g>
 <g transform="translate(140, 140)" class="key keypos-22">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <text x="0" y="0" class="key tap">
-<tspan x="0" dy="-0.6em" style="font-size: 64%">&amp;uc</tspan><tspan x="0" dy="1.2em" style="font-size: 64%">UC_NOT_EQU…</tspan>
+<tspan x="0" dy="-1.2em">&amp;uc</tspan><tspan x="0" dy="1.2em">0x2260</tspan><tspan x="0" dy="1.2em">0x2A72</tspan>
 </text>
 </g>
 <g transform="translate(196, 151)" class="key keypos-23">
@@ -1625,6 +1633,8 @@ text {
 </g>
 <g transform="translate(644, 151)" class="key keypos-26">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
+<text x="0" y="0" class="key tap">≥</text>
+<text x="0" y="-24" class="key shifted">≱</text>
 </g>
 <g transform="translate(700, 140)" class="key keypos-27">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
@@ -1634,6 +1644,9 @@ text {
 </g>
 <g transform="translate(812, 190)" class="key keypos-29">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
+<text x="0" y="0" class="key tap">
+<tspan x="0" dy="-1.2em">&amp;uc</tspan><tspan x="0" dy="1.2em">0x00BF</tspan><tspan x="0" dy="1.2em">0x203D</tspan>
+</text>
 </g>
 <g transform="translate(252, 213)" class="key trans keypos-30">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key trans"/>
@@ -1943,10 +1956,13 @@ text {
 <g transform="translate(756, 157)" class="key keypos-28">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <text x="0" y="0" class="key tap">≫</text>
+<text x="0" y="-24" class="key shifted">≯</text>
 </g>
 <g transform="translate(812, 190)" class="key keypos-29">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
-<text x="0" y="0" class="key tap">∫</text>
+<text x="0" y="0" class="key tap">
+<tspan x="0" dy="-1.2em">&amp;uc</tspan><tspan x="0" dy="1.2em">0x222B</tspan><tspan x="0" dy="1.2em">0x222C</tspan>
+</text>
 </g>
 <g transform="translate(252, 213)" class="key trans keypos-30">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key trans"/>
