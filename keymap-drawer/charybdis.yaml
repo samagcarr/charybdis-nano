@@ -289,36 +289,36 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   Space Cadet Top Keys:
-  - '&uc 0x2227 0x22BC'
-  - '&uc 0x2228 0x22BD'
-  - '&uc 0x2229 0x2A46'
-  - '&uc 0x222A 0x2A47'
-  - '&uc 0x2282 0x2284'
-  - '&uc 0x2283 0x2285'
-  - '&uc 0x2200 0x2234'
-  - '&uc 0x221E 0x26DE'
-  - '&uc 0x2203 0x2204'
-  - '&uc UC_PARTIAL_DIFFERENTIAL'
-  - '&uc 0x22A5 0x2AE8'
-  - '&uc 0x22A4 0x2AE7'
-  - '&uc 0x22A2 0x27DB'
-  - '&uc 0x22A3 0x2AE9'
-  - '&uc 0x2191 0x2909'
-  - '&uc 0x2193 0x2908'
-  - '&uc 0x2190 0x21F7'
-  - '&uc 0x2192 0x21F8'
-  - '&uc 0x2194 0x21F9'
+  - {t: ∧, s: ⊼}
+  - {t: ∨, s: ⊽}
+  - {t: ∩, s: ⩆}
+  - {t: ∪, s: ⩇}
+  - {t: ⊂, s: ⊄}
+  - {t: ⊃, s: ⊅}
+  - {t: ∀, s: ∴}
+  - {t: ∞, s: ⧞}
+  - {t: ∃, s: ∄}
+  - ∂
+  - {t: ⊥, s: ⫨}
+  - {t: ⊤, s: ⫧}
+  - {t: ⊢, s: ⟛}
+  - {t: ⊣, s: ⫩}
+  - {t: ↑, s: ⤉}
+  - {t: ↓, s: ↓}
+  - {t: ←, s: ⇷}
+  - {t: →, s: ⇸}
+  - {t: ↔, s: ⇹}
   - ''
-  - '&uc 0x230A 0x2A3C'
-  - '&uc 0x2308 0x2A3D'
-  - '&uc 0x2260 0x2A72'
-  - '&uc 0x2245 0x2247'
-  - '&uc 0x2261 0x2262'
+  - {t: ⌊, s: ⨼}
+  - {t: ⌈, s: ⨽}
+  - {t: ≠, s: ⩲}
+  - {t: ≅, s: ≇}
+  - {t: ≡, s: ≢}
   - {t: ≤, s: ≰}
   - {t: ≥, s: ≱}
   - ''
   - ''
-  - '&uc 0x00BF 0x203D'
+  - {t: ¿, s: ‽}
   - {t: ▽, type: trans}
   - {type: held}
   - {type: held}
@@ -390,7 +390,7 @@ layers:
   - {t: μ, s: Μ}
   - {t: ≪, s: ≮}
   - {t: ≫, s: ≯}
-  - '&uc 0x222B 0x222C'
+  - {t: ∫, s: ∬}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
