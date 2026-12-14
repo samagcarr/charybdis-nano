@@ -239,7 +239,7 @@
       bindings = <
       &uc UC_EL_THETA  &uc UC_EL_OMEGA  &uc UC_EL_EPSILON_SYM  &uc UC_EL_RHO_SYM      &uc UC_EL_TAU      &uc UC_EL_PSI  &uc UC_EL_UPSILON    &uc UC_EL_IOTA         &uc UC_EL_OMIKRON         &uc UC_EL_PI
       &uc UC_EL_ALPHA  &uc UC_EL_SIGMA  &uc UC_EL_DELTA        &uc UC_EL_PHI_SYM      &uc UC_EL_GAMMA    &uc UC_EL_ETA  &uc UC_EL_THETA_SYM  &uc UC_EL_KAPPA_SYM    &uc UC_EL_LAMBDA          &uc UC_BRAILLE_PATTERN_DOTS_25
-      &uc UC_EL_ZETA   &uc UC_EL_XI     &uc UC_EL_CHI          &uc UC_EL_FINAL_SIGMA  &uc UC_EL_BETA     &uc UC_EL_NU   &uc UC_EL_MU         &uc UC_MUCH_LESS_THAN  &uc UC_MUCH_GREATER_THAN  &uc UC_INTEGRAL
+      &uc UC_EL_ZETA   &uc UC_EL_XI     &uc UC_EL_CHI          &uc UC_EL_FINAL_SIGMA  &uc UC_EL_BETA     &uc UC_EL_NU   &uc UC_EL_MU         &uc 0x226A 0x226E  &uc 0x226B 0x226F  &uc UC_INTEGRAL
       __        __        __
       __        __
       >;
