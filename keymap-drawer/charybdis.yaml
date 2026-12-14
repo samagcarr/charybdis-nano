@@ -254,14 +254,14 @@ layers:
   - {t: ▽, type: trans}
   Keyboard Control:
   - {t: ▽, type: trans}
-  - $$mdi:cog-box$$
-  - $$mdi:numeric-2-box$$
-  - $$mdi:numeric-3-box$$
-  - $$mdi:numeric-4-box$$
-  - $$mdi:numeric-4$$
-  - $$mdi:numeric-3$$
-  - $$mdi:numeric-2$$
-  - $$mdi:cog-play$$
+  - {t: '$$mdi:numeric-1$$', s: '$$mdi:cog-refresh$$'}
+  - {t: '$$mdi:numeric-2$$', s: '$$mdi:cog-refresh$$'}
+  - {t: '$$mdi:numeric-3$$', s: '$$mdi:cog-refresh$$'}
+  - {t: '$$mdi:numeric-4$$', s: '$$mdi:cog-refresh$$'}
+  - {t: '$$mdi:numeric-4$$', s: '$$mdi:cog-play$$'}
+  - {t: '$$mdi:numeric-3$$', s: '$$mdi:cog-play$$'}
+  - {t: '$$mdi:numeric-2$$', s: '$$mdi:cog-play$$'}
+  - {t: '$$mdi:numeric-1$$', s: '$$mdi:cog-play$$'}
   - {t: ▽, type: trans}
   - {type: held}
   - $$mdi:bluetooth-off$$
