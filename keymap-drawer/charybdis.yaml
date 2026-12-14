@@ -34,7 +34,7 @@ layers:
   - ⭮
   - {t: '$$mdi:keyboard-space$$', h: 🅽}
   - {t: ⌫, h: ⎈⌫, s: ⌦}
-  - {t: '$$mdi:window-restore$$', h: 🅵}
+  - {t: '$$mdi:window-restore$$', h: 🗔}
   - {t: ⎆, h: Cursor movement}
   Numpad:
   - {t: ▽, type: trans}
@@ -308,7 +308,7 @@ layers:
   - '&uc UC_LEFTWARDS_ARROW'
   - '&uc UC_RIGHTWARDS_ARROW'
   - '&uc UC_LEFT_RIGHT_ARROW'
-  - {t: ▽, type: trans}
+  - ''
   - '&uc UC_BOX_DRAWINGS_LIGHT_UP_AND_RIGHT'
   - '&uc UC_BOX_DRAWINGS_LIGHT_DOWN_AND_RIGHT'
   - '&uc UC_NOT_EQUAL_TO'
@@ -316,9 +316,9 @@ layers:
   - '&uc UC_IDENTICAL_TO'
   - '&uc UC_LESS_THAN_OR_EQUAL_TO'
   - '&uc UC_GREATER_THAN_OR_EQUAL_TO'
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - ''
+  - ''
+  - ''
   - {t: ▽, type: trans}
   - {type: held}
   - {type: held}
@@ -428,10 +428,10 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {type: held}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {type: held}
+  - {t: ▽, type: trans}
   Function Keys:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -464,10 +464,10 @@ layers:
   - F3
   - F12
   - {t: ▽, type: trans}
+  - {type: held}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {type: held}
-  - {t: ▽, type: trans}
 combos:
 - p: [0, 10]
   k: {t: '!', h: F1}
@@ -538,4 +538,4 @@ combos:
 - p: [32, 33]
   k: ''
 - p: [31, 34]
-  k: 🗔
+  k: 🅵
