@@ -227,15 +227,14 @@ parse_config:
     "&uc 0x2200 0x2234":
       tap: ∀
       shifted: ∴
-    "&uc 0x221E 0x26DE":
+    "&uc 0x221E 0x29DE":
       tap: ∞
-      shifted: ⛞
+      shifted: ⧞
     "&uc 0x2203 0x2204":
       tap: ∃
       shifted: ∄
     "&uc UC_PARTIAL_DIFFERENTIAL":
       tap: ∂
-
     "&uc 0x22A5 0x2AE8":
       tap: ⊥
       shifted: ⫨
