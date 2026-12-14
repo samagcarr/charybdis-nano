@@ -289,36 +289,36 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   Space Cadet Top Keys:
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - ∧
+  - ∨
+  - ∩
+  - ∪
   - '&uc 0x2282 0x2284'
+  - '&uc 0x2283 0x2285'
+  - '&uc UC_FOR_ALL'
+  - '&uc 0x221E 0x26DE'
+  - '&uc 0x2203 0x2204'
+  - '&uc UC_PARTIAL_DIFFERENTIAL'
+  - '&uc 0x22A5 0x2AE8'
+  - '&uc 0x22A4 0x2AE7'
+  - '&uc 0x22A2 0x27DB'
+  - '&uc 0x22A3 0x2AE9'
+  - '&uc 0x2191 0x2909'
+  - '&uc 0x2193 0x2908'
+  - '&uc 0x2190 0x21F7'
+  - '&uc 0x2192 0x21F8'
+  - '&uc 0x2194 0x21F9'
+  - ''
+  - '&uc UC_BOX_DRAWINGS_LIGHT_UP_AND_RIGHT'
+  - '&uc UC_BOX_DRAWINGS_LIGHT_DOWN_AND_RIGHT'
+  - '&uc UC_NOT_EQUAL_TO'
+  - '&uc 0x2245 0x2247'
+  - '&uc 0x2261 0x2262'
+  - '&uc 0x2264 0x2270'
+  - '&uc 0x2265 0x2271'
+  - ''
+  - ''
+  - ''
   - {t: ▽, type: trans}
   - {type: held}
   - {type: held}
