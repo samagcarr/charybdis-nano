@@ -70,15 +70,15 @@
     trigger-ms = <65>;
 
     // --- Mouse Movement Settings ---
-    move-decay-factor-int = <90>;       // Velocity retained per update (0-99%)
+    move-decay-factor-int = <0>;       // Velocity retained per update (0-99%)
     move-report-interval-ms = <35>;     // Report interval (ms)
     move-threshold-start = <15>;        // Start threshold (pix/report)
     move-threshold-stop = <1>;          // Stop threshold (pix/report)
 
     // --- Scrolling Settings ---
-    scroll-decay-factor-int = <85>;    // Scroll decay rate
+    scroll-decay-factor-int = <99>;    // Scroll decay rate
     scroll-report-interval-ms = <65>;  // Scroll report interval (ms)
-    scroll-threshold-start = <2>;      // Start threshold (pix/report)
+    scroll-threshold-start = <5>;      // Start threshold (pix/report)
     scroll-threshold-stop = <0>;       // Stop threshold (pix/report)
 
     // Optional: stop/suppress scroll inertia while Ctrl is pressed. (protects from accidental zoom)
