@@ -67,7 +67,7 @@
     #input-processor-cells = <0>;
     // Initiation delay (Wait time after input stops before starting inertia)
     // Recommended: AT LEAST 2x your sensor's polling interval (e.g., 30ms for 15ms sensor).
-    trigger-ms = <35>;
+    trigger-ms = <65>;
 
     // --- Mouse Movement Settings ---
     move-decay-factor-int = <90>;       // Velocity retained per update (0-99%)
@@ -92,7 +92,7 @@
 		device = <&trackball>;
 
 		input-processors = <&zip_xy_scaler 4 5>
-                     , <&threshold 100 1000>
+                     , <&threshold 50 1000>
                      , <&zip_temp_layer MOUSE 500>
                      , <&my_zip_inertia>
                      ;
