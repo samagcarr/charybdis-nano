@@ -108,7 +108,7 @@
                        , <&zip_xy_scaler 1 7>
                        , <&zip_xy_to_scroll_mapper>
                        , <&zip_scroll_snap>
-                       , <&zip_intertia>
+                       , <&my_zip_inertia>
                        ;
 		};
 
