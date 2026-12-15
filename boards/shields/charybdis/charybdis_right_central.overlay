@@ -5,6 +5,7 @@
 
 #include <input/processors/threshold.dtsi>
 #include <input/processors/zmk-input-processor-keybind.dtsi>
+#include <scroll-snap.dtsi>
 
 / {
 	chosen {
@@ -83,6 +84,7 @@
 			input-processors = <&zip_xy_transform (INPUT_TRANSFORM_Y_INVERT)>
                        , <&zip_xy_scaler 1 7>
                        , <&zip_xy_to_scroll_mapper>
+                       , <&zip_scroll_snap>
                        ;
 		};
 
@@ -90,6 +92,7 @@
       layers = <NAV>;
       input-processors = <&zip_xy_scaler 4 5>
                        , <&zip_keybind_keys>
+                       , <&zip_cursor_snap>
                        ;
        process-next;
     };

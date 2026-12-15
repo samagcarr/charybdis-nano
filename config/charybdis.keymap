@@ -86,7 +86,7 @@
       display-name = "Alphabet";
       bindings = <
       // 0-9
-      &mt ESCAPE Q     &kp W         &kp E         &kp R          &kp T             &kp Y         &kp U          &kp I         &kp O         &kp P
+      &mt ESCAPE Q     &kp W         &kp E          &kp R          &kp T             &kp Y         &kp U          &kp I         &kp O         &kp P
       // 10-19
       &hm_l LGUI A     &hm_l LALT S  &hm_l LCTRL D  &sh_l LSHFT F  &kp G             &kp H         &sh_r RSHFT J  &hm_r RCTRL K  &hm_r LALT L  &hm_r RGUI SEMI
       // 20-29

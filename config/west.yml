@@ -42,6 +42,8 @@ manifest:
     - name: zettaface
       url-base: https://github.com/zettaface
 
+    - name: kot149
+      url-base: https://github.com/kot149
   projects:
     - name: zmk
       remote: zmkfirmware
@@ -103,6 +105,10 @@ manifest:
 
     - name: zmk-input-processor-keybind
       remote: zettaface
+      revision: main
+
+    - name: zmk-scroll-snap
+      remote: kot149
       revision: main
 
   self:
