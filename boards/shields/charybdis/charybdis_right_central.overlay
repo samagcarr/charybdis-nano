@@ -92,7 +92,7 @@
 		device = <&trackball>;
 
 		input-processors = <&zip_xy_scaler 4 5>
-                     // , <&gesture_processor>
+                     , <&threshold 100 1000>
                      , <&zip_temp_layer MOUSE 500>
                      , <&my_zip_inertia>
                      ;
