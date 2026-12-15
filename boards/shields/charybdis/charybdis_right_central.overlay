@@ -62,7 +62,7 @@
   };
 
   // Inertial scroll
-  &my_zip_inertia {
+  &my_zip_inertia: my_zip_inertia {
     compatible = "zmk,input-processor-inertia";
     #input-processor-cells = <0>;
     // Initiation delay (Wait time after input stops before starting inertia)
@@ -83,7 +83,7 @@
 
     // Optional: stop/suppress scroll inertia while Ctrl is pressed. (protects from accidental zoom)
     cancel-scroll-inertia-on-ctrl;
-};
+  };
 
 
 
