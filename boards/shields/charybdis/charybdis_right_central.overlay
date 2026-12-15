@@ -94,6 +94,7 @@
 		input-processors = <&zip_xy_scaler 4 5>
                      // , <&gesture_processor>
                      , <&zip_temp_layer MOUSE 500>
+                     , <&my_zip_inertia>
                      ;
 
 		slow {
