@@ -9,11 +9,10 @@ draw_config:
   # inner_pad_h: 16.0
   n_columns: 1
   dark_mode: auto
-  separate_combo_diagrams: true
+  separate_combo_diagrams: false
   # draw_key_sides: true
   svg_extra_style: |
     .key .tap, .key .hold, .key .shifted {
-      font-family: 'Fira Code', 'JetBrains Mono', monospace;
       text-rendering: geometricPrecision;
       shape-rendering: crispEdges;
       stroke: none !important;
