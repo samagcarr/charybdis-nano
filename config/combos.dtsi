@@ -119,7 +119,7 @@
     combo_8_down {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
-      bindings = <&kp PLUS>;
+      bindings = <&kp KP_PLUS>;
       key-positions = <RM2 RB2>;
     };
 
