@@ -497,18 +497,6 @@ combos:
 - p: [8, 9]
   k: F12
   l: [Alphabet]
-- p: [13, 16]
-  k: ''
-  l: [Alphabet]
-- p: [12, 17]
-  k: ''
-  l: [Alphabet]
-- p: [11, 18]
-  k: ''
-  l: [Alphabet]
-- p: [10, 19]
-  k: ''
-  l: [Alphabet]
 - p: [30, 31]
   k: ♬
 - p: [31, 32]
@@ -517,5 +505,3 @@ combos:
   k: FRNT
 - p: [32, 33]
   k: ⌨
-- p: [31, 34]
-  k: ''
