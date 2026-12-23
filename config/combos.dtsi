@@ -105,7 +105,7 @@
     combo_7_down {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
-      bindings = <&none>;
+      bindings = <&quotemm>;
       key-positions = <RM1 RB1>;
     };
 
@@ -133,7 +133,7 @@
     combo_9_down {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
-      bindings = <&quote_tap F12 0>;
+      bindings = <&kp MINUS>;
       key-positions = <RM3 RB3>;
     };
 
@@ -172,13 +172,6 @@
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
       bindings = <&none>;
       key-positions = <RM0 RM1>;
-    };
-
-    combo_jk {
-      timeout-ms = <COMBO_TERM>;
-      require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
-      bindings = <&kp MINUS>;
-      key-positions = <RM1 RM2>;
     };
 
     // Extra top-row combos for F-keys
