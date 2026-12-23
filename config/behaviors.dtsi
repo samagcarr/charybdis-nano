@@ -284,7 +284,7 @@
       auto-activate-upper-count = <2>;
     };
 
-    /* Existing caps word behaviour on tap + Real caps lock on Shift-tap. Can be
+    /* Existing caps word behaviour on tap + Real caps lock on alt-tap. Can be
 			 combined into a further mod-tap for layers.  */
     altcaps: altcaps {
       compatible = "zmk,behavior-mod-morph";
