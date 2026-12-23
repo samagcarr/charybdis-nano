@@ -162,7 +162,7 @@
     combo_df {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
-      bindings = <&kp UNDERSCORE>;
+      bindings = <&none>;
       key-positions = <LM2 LM1>;
     };
 
