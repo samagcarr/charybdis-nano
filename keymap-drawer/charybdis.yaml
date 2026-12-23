@@ -500,8 +500,8 @@ combos:
 - p: [30, 31]
   k: ♬
 - p: [31, 32]
-  k: {t: TOP, h: toggle}
+  k: {t: TOP, h: '$$mdi:toggle-switch$$'}
 - p: [33, 34]
-  k: {t: FRNT, h: toggle}
+  k: {t: FRNT, h: '$$mdi:toggle-switch$$'}
 - p: [32, 33]
   k: ⌨
