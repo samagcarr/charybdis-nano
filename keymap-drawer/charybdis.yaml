@@ -31,7 +31,7 @@ layers:
   - {t: ',', h: ↞, s: <}
   - {t: ., h: ↠, s: '>'}
   - {t: /, h: 🖲, s: '?'}
-  - ⭮
+  - {t: ⭮, h: ⇧}
   - {t: '$$mdi:keyboard-space$$', h: 🅽}
   - {t: ⌫, h: ⎈⌫, s: ⌦}
   - {t: '$$mdi:window-restore$$', h: 🗔}
