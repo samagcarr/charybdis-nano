@@ -182,7 +182,7 @@
       key-positions = <RT2 RT3>;
     };
 
-    combo_io {
+    combo_op {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
       bindings = <&kp F12>;
