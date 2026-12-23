@@ -11,10 +11,10 @@
     compatible = "zmk,combos";
 
     combo_1_up {
+      layers = <BASE>;
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
       bindings = <&mt F1 EXCLAMATION>;
-      // key-positions = <0 10>;
       key-positions = <LT4 LM4>;
     };
 
@@ -26,6 +26,7 @@
     };
 
     combo_2_up {
+      layers = <BASE>;
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
       bindings = <&mt F2 AT_SIGN>;
@@ -33,6 +34,7 @@
     };
 
     combo_2_down {
+      layers = <BASE>;
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
       bindings = <&kp TILDE>;
@@ -40,6 +42,7 @@
     };
 
     combo_3_up {
+      layers = <BASE>;
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
       bindings = <&mt F3 POUND>;
@@ -47,6 +50,7 @@
     };
 
     combo_3_down {
+      layers = <BASE>;
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
       bindings = <&kp EQUAL>;
@@ -54,6 +58,7 @@
     };
 
     combo_4_up {
+      layers = <BASE>;
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
       bindings = <&mt F4 DOLLAR>;
@@ -61,6 +66,7 @@
     };
 
     combo_4_down {
+      layers = <BASE>;
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
       bindings = <&parenmm>;
@@ -68,6 +74,7 @@
     };
 
     combo_5_up {
+      layers = <BASE>;
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
       bindings = <&mt F5 PERCENT>;
@@ -75,6 +82,7 @@
     };
 
     combo_5_down {
+      layers = <BASE>;
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
       bindings = <&bracemm>;
@@ -82,6 +90,7 @@
     };
 
     combo_6_up {
+      layers = <BASE>;
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
       bindings = <&mt F6 CARET>;
@@ -96,6 +105,7 @@
     };
 
     combo_7_up {
+      layers = <BASE>;
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
       bindings = <&mt F7 AMPERSAND>;
@@ -110,6 +120,7 @@
     };
 
     combo_8_up {
+      layers = <BASE>;
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
       bindings = <&mt F8 ASTERISK>;
@@ -117,6 +128,7 @@
     };
 
     combo_8_down {
+      layers = <BASE>;
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
       bindings = <&kp KP_PLUS>;
@@ -124,6 +136,7 @@
     };
 
     combo_9_up {
+      layers = <BASE>;
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
       bindings = <&mt F9 MINUS>;
@@ -131,6 +144,7 @@
     };
 
     combo_9_down {
+      layers = <BASE>;
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
       bindings = <&kp DOUBLE_QUOTES>;
@@ -138,6 +152,7 @@
     };
 
     combo_10_up {
+      layers = <BASE>;
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
       bindings = <&mt F10 BACKSLASH>;
@@ -169,6 +184,7 @@
 
     // Extra top-row combos for F-keys
     combo_io {
+      layers = <BASE>;
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
       bindings = <&kp F11>;
@@ -176,6 +192,7 @@
     };
 
     combo_op {
+      layers = <BASE>;
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
       bindings = <&kp F12>;
@@ -184,6 +201,7 @@
 
     // Cross-hand home row positions
     combo_11 {
+      layers = <BASE>;
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
       bindings = <&none>;
@@ -191,6 +209,7 @@
     };
 
     combo_22 {
+      layers = <BASE>;
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
       bindings = <&none>;
@@ -198,6 +217,7 @@
     };
 
     combo_33 {
+      layers = <BASE>;
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
       bindings = <&none>;
@@ -205,6 +225,7 @@
     };
 
     combo_44 {
+      layers = <BASE>;
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
       bindings = <&none>;
