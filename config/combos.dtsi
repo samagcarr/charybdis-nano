@@ -66,7 +66,6 @@
     };
 
     combo_4_down {
-      layers = <BASE>;
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
       bindings = <&parenmm>;
@@ -82,7 +81,6 @@
     };
 
     combo_5_down {
-      layers = <BASE>;
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
       bindings = <&bracemm>;
