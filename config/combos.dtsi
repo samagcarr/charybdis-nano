@@ -200,7 +200,7 @@
     combo_22 {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
-      bindings = <&num_word NUMS>;
+      bindings = <&none>;
       key-positions = <LM2 RM2>;
     };
 
