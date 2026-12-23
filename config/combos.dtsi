@@ -77,7 +77,7 @@
     combo_5_down {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
-      bindings = <&none>;
+      bindings = <&bracem>;
       key-positions = <LM0 LB0>;
     };
 
@@ -105,7 +105,7 @@
     combo_7_down {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
-      bindings = <&bracemm>;
+      bindings = <&none>;
       key-positions = <RM1 RB1>;
     };
 
@@ -152,20 +152,7 @@
     };
 
     // Easy-to-press horizontal combos; above and below home row pairs are also easy to press - m, cv er and ui as well as nm vb
-    combo_sd {
-      timeout-ms = <COMBO_TERM>;
-      require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
-      bindings = <&none>;
-      key-positions = <LM3 LM2>;
-    };
-
-    combo_df {
-      timeout-ms = <COMBO_TERM>;
-      require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
-      bindings = <&none>;
-      key-positions = <LM2 LM1>;
-    };
-
+    // Removed home row mods for more flexibility when pressing combos
     combo_fg {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
@@ -173,10 +160,17 @@
       key-positions = <LM1 LM0>;
     };
 
-    combo_hj {
+    combo_vb {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
       bindings = <&bracketmm>;
+      key-positions = <LB1 LB0>;
+    };
+
+    combo_hj {
+      timeout-ms = <COMBO_TERM>;
+      require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
+      bindings = <&none>;
       key-positions = <RM0 RM1>;
     };
 
@@ -185,13 +179,6 @@
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
       bindings = <&kp MINUS>;
       key-positions = <RM1 RM2>;
-    };
-
-    combo_kl {
-      timeout-ms = <COMBO_TERM>;
-      require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
-      bindings = <&none>;
-      key-positions = <RM2 RM3>;
     };
 
     // Cross-hand home row positions
