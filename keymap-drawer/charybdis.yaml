@@ -263,7 +263,7 @@ layers:
   - {t: '$$mdi:numeric-2$$', s: '$$mdi:cog-play$$'}
   - {t: '$$mdi:numeric-1$$', s: '$$mdi:cog-play$$'}
   - {t: ▽, type: trans}
-  - {type: held}
+  - {t: ▽, type: trans}
   - $$mdi:bluetooth-off$$
   - {t: '$$mdi:arrow-left$$', s: '$$mdi:bluetooth-connect$$'}
   - {t: '$$mdi:arrow-right$$', s: '$$mdi:bluetooth-connect$$'}
@@ -272,7 +272,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - $$mdi:cog-stop$$
-  - {type: held}
+  - {t: ▽, type: trans}
   - $$mdi:battery-unknown$$
   - {t: ▽, type: trans}
   - $$mdi:progress-download$$
@@ -285,8 +285,8 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - {type: held}
+  - {type: held}
   - {t: ▽, type: trans}
   Space Cadet Top Keys:
   - {t: ∧, s: ⊼}
@@ -444,7 +444,7 @@ combos:
 - p: [2, 12]
   k: {t: '#', h: F3}
 - p: [12, 22]
-  k: EQUALS
+  k: '='
 - p: [3, 13]
   k: {t: $, h: F4}
 - p: [13, 23]
@@ -464,11 +464,11 @@ combos:
 - p: [7, 17]
   k: {t: '*', h: F8}
 - p: [17, 27]
-  k: '"'
+  k: +
 - p: [8, 18]
-  k: {t: _, h: F9}
+  k: {t: '-', h: F9}
 - p: [18, 28]
-  k: '-'
+  k: '"'
 - p: [9, 19]
   k: {t: \, h: F10, s: '|'}
 - p: [19, 29]
@@ -488,7 +488,7 @@ combos:
 - p: [11, 18]
   k: ''
 - p: [10, 19]
-  k: ⌨
+  k: ''
 - p: [30, 31]
   k: ♬
 - p: [31, 32]
@@ -496,6 +496,6 @@ combos:
 - p: [33, 34]
   k: FRNT
 - p: [32, 33]
-  k: ''
+  k: ⌨
 - p: [31, 34]
   k: ''
