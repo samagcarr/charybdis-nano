@@ -435,42 +435,58 @@ layers:
 combos:
 - p: [0, 10]
   k: {t: '!', h: F1}
+  l: [Alphabet]
 - p: [10, 20]
   k: ⭾
 - p: [1, 11]
   k: {t: '@', h: F2}
+  l: [Alphabet]
 - p: [11, 21]
   k: '~'
+  l: [Alphabet]
 - p: [2, 12]
   k: {t: '#', h: F3}
+  l: [Alphabet]
 - p: [12, 22]
   k: '='
+  l: [Alphabet]
 - p: [3, 13]
   k: {t: $, h: F4}
+  l: [Alphabet]
 - p: [13, 23]
   k: {t: (, s: )}
+  l: [Alphabet]
 - p: [4, 14]
   k: {t: '%', h: F5}
+  l: [Alphabet]
 - p: [14, 24]
   k: {t: '{', s: '}'}
+  l: [Alphabet]
 - p: [5, 15]
   k: {t: ^, h: F6}
+  l: [Alphabet]
 - p: [15, 25]
   k: {t: <, s: '>'}
 - p: [6, 16]
   k: {t: '&', h: F7}
+  l: [Alphabet]
 - p: [16, 26]
   k: {t: '[', s: ']'}
 - p: [7, 17]
   k: {t: '*', h: F8}
+  l: [Alphabet]
 - p: [17, 27]
   k: +
+  l: [Alphabet]
 - p: [8, 18]
   k: {t: '-', h: F9}
+  l: [Alphabet]
 - p: [18, 28]
   k: '"'
+  l: [Alphabet]
 - p: [9, 19]
   k: {t: \, h: F10, s: '|'}
+  l: [Alphabet]
 - p: [19, 29]
   k: {t: '''', s: '`'}
 - p: [13, 14]
@@ -479,16 +495,22 @@ combos:
   k: 🅽
 - p: [7, 8]
   k: F11
+  l: [Alphabet]
 - p: [8, 9]
   k: F12
+  l: [Alphabet]
 - p: [13, 16]
   k: ''
+  l: [Alphabet]
 - p: [12, 17]
   k: ''
+  l: [Alphabet]
 - p: [11, 18]
   k: ''
+  l: [Alphabet]
 - p: [10, 19]
   k: ''
+  l: [Alphabet]
 - p: [30, 31]
   k: ♬
 - p: [31, 32]
