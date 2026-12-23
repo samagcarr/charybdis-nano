@@ -198,37 +198,37 @@
     };
 
     // Cross-hand home row positions
-    combo_11 {
-      layers = <BASE>;
-      timeout-ms = <COMBO_TERM>;
-      require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
-      bindings = <&none>;
-      key-positions = <LM1 RM1>;
-    };
-
-    combo_22 {
-      layers = <BASE>;
-      timeout-ms = <COMBO_TERM>;
-      require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
-      bindings = <&none>;
-      key-positions = <LM2 RM2>;
-    };
-
-    combo_33 {
-      layers = <BASE>;
-      timeout-ms = <COMBO_TERM>;
-      require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
-      bindings = <&none>;
-      key-positions = <LM3 RM3>;
-    };
-
-    combo_44 {
-      layers = <BASE>;
-      timeout-ms = <COMBO_TERM>;
-      require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
-      bindings = <&none>;
-      key-positions = <LM4 RM4>;
-    };
+    /* combo_11 { */
+    /*   layers = <BASE>; */
+    /*   timeout-ms = <COMBO_TERM>; */
+    /*   require-prior-idle-ms = <COMBO_PRIOR_IDLE>; */
+    /*   bindings = <&none>; */
+    /*   key-positions = <LM1 RM1>; */
+    /* }; */
+    /*  */
+    /* combo_22 { */
+    /*   layers = <BASE>; */
+    /*   timeout-ms = <COMBO_TERM>; */
+    /*   require-prior-idle-ms = <COMBO_PRIOR_IDLE>; */
+    /*   bindings = <&none>; */
+    /*   key-positions = <LM2 RM2>; */
+    /* }; */
+    /*  */
+    /* combo_33 { */
+    /*   layers = <BASE>; */
+    /*   timeout-ms = <COMBO_TERM>; */
+    /*   require-prior-idle-ms = <COMBO_PRIOR_IDLE>; */
+    /*   bindings = <&none>; */
+    /*   key-positions = <LM3 RM3>; */
+    /* }; */
+    /*  */
+    /* combo_44 { */
+    /*   layers = <BASE>; */
+    /*   timeout-ms = <COMBO_TERM>; */
+    /*   require-prior-idle-ms = <COMBO_PRIOR_IDLE>; */
+    /*   bindings = <&none>; */
+    /*   key-positions = <LM4 RM4>; */
+    /* }; */
 
     // Thumb combos
     /* Combos by which pairs of thumb keys they use; from leftmost. */
@@ -262,11 +262,11 @@
     };
 
     // Middle key on left thumb, right key on right thumb.
-    combo_thumb_25 {
-      timeout-ms = <COMBO_TERM>;
-      require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
-      bindings = <&none>;
-      key-positions = <LH1 RH1>;
-    };
+    /* combo_thumb_25 { */
+    /*   timeout-ms = <COMBO_TERM>; */
+    /*   require-prior-idle-ms = <COMBO_PRIOR_IDLE>; */
+    /*   bindings = <&none>; */
+    /*   key-positions = <LH1 RH1>; */
+    /* }; */
   };
 };
