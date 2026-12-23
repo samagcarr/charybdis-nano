@@ -242,14 +242,14 @@
     combo_thumb_23 {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
-      bindings = <&mo TOP>;
+      bindings = <&tog TOP>;
       key-positions = <LH1 LH0>;
     };
 
     combo_thumb_45 {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
-      bindings = <&mo FRONT>;
+      bindings = <&tog FRONT>;
       key-positions = <RH0 RH1>;
     };
 
