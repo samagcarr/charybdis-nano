@@ -84,6 +84,7 @@ parse_config:
   zmk_additional_includes: ["zmk-helpers/include"]
   # Should add additional styling to disambiguate
   # mark_alternative_layer_activators: true
+  toggle_label: $$mdi:toggle-switch$$
   zmk_remove_keycode_prefix:
     - "UC_"
   layer_legend_map:
