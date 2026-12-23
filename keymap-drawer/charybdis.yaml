@@ -74,24 +74,24 @@ layers:
   - {t: ▽, type: trans}
   Cursor movement:
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ↑, h: ⤒, s: ⤉}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
   - {t: ⎗, h: ⎈⎗}
+  - {t: ↑, h: ⤒, s: ⤉}
+  - {t: ⎘, h: ⎈⎘}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ←, h: ⇤, s: ⇷}
-  - {t: ↓, h: ⤓, s: ⤈}
-  - {t: →, h: ⇥, s: ⇥}
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ⇱, h: ⎈⇱}
-  - {t: ⎘, h: ⎈⎘}
+  - {t: ←, h: ⇤, s: ⇷}
+  - {t: ↓, h: ⤓, s: ⤈}
+  - {t: →, h: ⇥, s: ⇥}
   - {t: ⇲, h: ⎈⇲}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - ⎈Z
   - ⎈X
@@ -455,13 +455,11 @@ combos:
   l: [Alphabet]
 - p: [13, 23]
   k: {t: (, s: )}
-  l: [Alphabet]
 - p: [4, 14]
   k: {t: '%', h: F5}
   l: [Alphabet]
 - p: [14, 24]
   k: {t: '{', s: '}'}
-  l: [Alphabet]
 - p: [5, 15]
   k: {t: ^, h: F6}
   l: [Alphabet]
