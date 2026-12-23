@@ -214,73 +214,7 @@ text.label, text.footer { stroke: black; }
 text.trans { fill: #7e8184; }
 path.combo { stroke: #7f7f7f; }
 
-}
-.key .tap, .key .hold, .key .shifted {
-  text-rendering: geometricPrecision;
-  shape-rendering: crispEdges;
-  stroke: none !important;
-  stroke-width: 0;
-  paint-order: normal;
-  filter: none;
-  -webkit-font-smoothing: antialiased;
-}
-
-/* Remove any text shadows globally */
-text {
-  text-shadow: none;
-  stroke: none;
-  stroke-width: 0;
-}
-
-.held {
-  stroke-width: 2;
-}
-
-/* Ghost/transparent keys */
-.ghost {
-  stroke-width: 1;
-  opacity: 0.6;
-}
-
-/* Combo styling */
-.combo {
-  stroke-width: 1;
-  font-size: 11px;
-}
-.combo .label {
-  font-weight: bold;
-  stroke: none;
-  stroke-width: 0;
-}
-
-/* Layer labels and headers */
-.layer-header {
-  font-size: 16px;
-  font-weight: bold;
-  stroke: none;
-  stroke-width: 0;
-}
-
-/* Special key types - tweaked colors */
-.mod { fill: #689d6a; } /* Modifier keys - changed to aqua to differentiate from held */
-.trans { fill: #928374; opacity: 0.5; } /* Transparent keys - reduced opacity */
-.none { fill: #282828; opacity: 0.3; } /* Empty keys */
-
-/* Improve text contrast */
-.key.layer-1 .tap, .key.layer-1 .hold {
-  stroke: none;
-}
-.key.layer-2 .tap, .key.layer-2 .hold {
-  stroke: none;
-}
-.key.layer-3 .tap, .key.layer-3 .hold {
-  stroke: none;
-}
-.held .tap, .held .hold {
-  font-weight: bold;
-  stroke: none;
-}
-</style>
+}</style>
 <g transform="translate(30, 0)" class="layer-Alphabet">
 <text x="0" y="28" class="label" id="Alphabet">Alphabet:</text>
 <g transform="translate(0, 56)">
@@ -567,12 +501,12 @@ text {
 <g class="combo combopos-25">
 <rect rx="6" ry="6" x="326" y="213" width="28" height="26" class="combo"/>
 <text x="340" y="226" class="combo tap">TOP</text>
-<text x="340" y="237" class="combo hold">toggle</text>
+<use href="#mdi:toggle-switch" xlink:href="#mdi:toggle-switch" x="334" y="225" height="12" width="12.0" class="combo hold glyph mdi:toggle-switch"/>
 </g>
 <g class="combo combopos-26">
 <rect rx="6" ry="6" x="486" y="213" width="28" height="26" class="combo"/>
 <text x="500" y="226" class="combo tap">FRNT</text>
-<text x="500" y="237" class="combo hold">toggle</text>
+<use href="#mdi:toggle-switch" xlink:href="#mdi:toggle-switch" x="494" y="225" height="12" width="12.0" class="combo hold glyph mdi:toggle-switch"/>
 </g>
 <g class="combo combopos-27">
 <rect rx="6" ry="6" x="406" y="220" width="28" height="26" class="combo"/>
@@ -768,12 +702,12 @@ text {
 <g class="combo combopos-9">
 <rect rx="6" ry="6" x="326" y="213" width="28" height="26" class="combo"/>
 <text x="340" y="226" class="combo tap">TOP</text>
-<text x="340" y="237" class="combo hold">toggle</text>
+<use href="#mdi:toggle-switch" xlink:href="#mdi:toggle-switch" x="334" y="225" height="12" width="12.0" class="combo hold glyph mdi:toggle-switch"/>
 </g>
 <g class="combo combopos-10">
 <rect rx="6" ry="6" x="486" y="213" width="28" height="26" class="combo"/>
 <text x="500" y="226" class="combo tap">FRNT</text>
-<text x="500" y="237" class="combo hold">toggle</text>
+<use href="#mdi:toggle-switch" xlink:href="#mdi:toggle-switch" x="494" y="225" height="12" width="12.0" class="combo hold glyph mdi:toggle-switch"/>
 </g>
 <g class="combo combopos-11">
 <rect rx="6" ry="6" x="406" y="220" width="28" height="26" class="combo"/>
@@ -980,12 +914,12 @@ text {
 <g class="combo combopos-9">
 <rect rx="6" ry="6" x="326" y="213" width="28" height="26" class="combo"/>
 <text x="340" y="226" class="combo tap">TOP</text>
-<text x="340" y="237" class="combo hold">toggle</text>
+<use href="#mdi:toggle-switch" xlink:href="#mdi:toggle-switch" x="334" y="225" height="12" width="12.0" class="combo hold glyph mdi:toggle-switch"/>
 </g>
 <g class="combo combopos-10">
 <rect rx="6" ry="6" x="486" y="213" width="28" height="26" class="combo"/>
 <text x="500" y="226" class="combo tap">FRNT</text>
-<text x="500" y="237" class="combo hold">toggle</text>
+<use href="#mdi:toggle-switch" xlink:href="#mdi:toggle-switch" x="494" y="225" height="12" width="12.0" class="combo hold glyph mdi:toggle-switch"/>
 </g>
 <g class="combo combopos-11">
 <rect rx="6" ry="6" x="406" y="220" width="28" height="26" class="combo"/>
@@ -1180,12 +1114,12 @@ text {
 <g class="combo combopos-9">
 <rect rx="6" ry="6" x="326" y="213" width="28" height="26" class="combo"/>
 <text x="340" y="226" class="combo tap">TOP</text>
-<text x="340" y="237" class="combo hold">toggle</text>
+<use href="#mdi:toggle-switch" xlink:href="#mdi:toggle-switch" x="334" y="225" height="12" width="12.0" class="combo hold glyph mdi:toggle-switch"/>
 </g>
 <g class="combo combopos-10">
 <rect rx="6" ry="6" x="486" y="213" width="28" height="26" class="combo"/>
 <text x="500" y="226" class="combo tap">FRNT</text>
-<text x="500" y="237" class="combo hold">toggle</text>
+<use href="#mdi:toggle-switch" xlink:href="#mdi:toggle-switch" x="494" y="225" height="12" width="12.0" class="combo hold glyph mdi:toggle-switch"/>
 </g>
 <g class="combo combopos-11">
 <rect rx="6" ry="6" x="406" y="220" width="28" height="26" class="combo"/>
@@ -1379,12 +1313,12 @@ text {
 <g class="combo combopos-9">
 <rect rx="6" ry="6" x="326" y="213" width="28" height="26" class="combo"/>
 <text x="340" y="226" class="combo tap">TOP</text>
-<text x="340" y="237" class="combo hold">toggle</text>
+<use href="#mdi:toggle-switch" xlink:href="#mdi:toggle-switch" x="334" y="225" height="12" width="12.0" class="combo hold glyph mdi:toggle-switch"/>
 </g>
 <g class="combo combopos-10">
 <rect rx="6" ry="6" x="486" y="213" width="28" height="26" class="combo"/>
 <text x="500" y="226" class="combo tap">FRNT</text>
-<text x="500" y="237" class="combo hold">toggle</text>
+<use href="#mdi:toggle-switch" xlink:href="#mdi:toggle-switch" x="494" y="225" height="12" width="12.0" class="combo hold glyph mdi:toggle-switch"/>
 </g>
 <g class="combo combopos-11">
 <rect rx="6" ry="6" x="406" y="220" width="28" height="26" class="combo"/>
@@ -1578,12 +1512,12 @@ text {
 <g class="combo combopos-9">
 <rect rx="6" ry="6" x="326" y="213" width="28" height="26" class="combo"/>
 <text x="340" y="226" class="combo tap">TOP</text>
-<text x="340" y="237" class="combo hold">toggle</text>
+<use href="#mdi:toggle-switch" xlink:href="#mdi:toggle-switch" x="334" y="225" height="12" width="12.0" class="combo hold glyph mdi:toggle-switch"/>
 </g>
 <g class="combo combopos-10">
 <rect rx="6" ry="6" x="486" y="213" width="28" height="26" class="combo"/>
 <text x="500" y="226" class="combo tap">FRNT</text>
-<text x="500" y="237" class="combo hold">toggle</text>
+<use href="#mdi:toggle-switch" xlink:href="#mdi:toggle-switch" x="494" y="225" height="12" width="12.0" class="combo hold glyph mdi:toggle-switch"/>
 </g>
 <g class="combo combopos-11">
 <rect rx="6" ry="6" x="406" y="220" width="28" height="26" class="combo"/>
@@ -1776,12 +1710,12 @@ text {
 <g class="combo combopos-9">
 <rect rx="6" ry="6" x="326" y="213" width="28" height="26" class="combo"/>
 <text x="340" y="226" class="combo tap">TOP</text>
-<text x="340" y="237" class="combo hold">toggle</text>
+<use href="#mdi:toggle-switch" xlink:href="#mdi:toggle-switch" x="334" y="225" height="12" width="12.0" class="combo hold glyph mdi:toggle-switch"/>
 </g>
 <g class="combo combopos-10">
 <rect rx="6" ry="6" x="486" y="213" width="28" height="26" class="combo"/>
 <text x="500" y="226" class="combo tap">FRNT</text>
-<text x="500" y="237" class="combo hold">toggle</text>
+<use href="#mdi:toggle-switch" xlink:href="#mdi:toggle-switch" x="494" y="225" height="12" width="12.0" class="combo hold glyph mdi:toggle-switch"/>
 </g>
 <g class="combo combopos-11">
 <rect rx="6" ry="6" x="406" y="220" width="28" height="26" class="combo"/>
@@ -1987,12 +1921,12 @@ text {
 <g class="combo combopos-9">
 <rect rx="6" ry="6" x="326" y="213" width="28" height="26" class="combo"/>
 <text x="340" y="226" class="combo tap">TOP</text>
-<text x="340" y="237" class="combo hold">toggle</text>
+<use href="#mdi:toggle-switch" xlink:href="#mdi:toggle-switch" x="334" y="225" height="12" width="12.0" class="combo hold glyph mdi:toggle-switch"/>
 </g>
 <g class="combo combopos-10">
 <rect rx="6" ry="6" x="486" y="213" width="28" height="26" class="combo"/>
 <text x="500" y="226" class="combo tap">FRNT</text>
-<text x="500" y="237" class="combo hold">toggle</text>
+<use href="#mdi:toggle-switch" xlink:href="#mdi:toggle-switch" x="494" y="225" height="12" width="12.0" class="combo hold glyph mdi:toggle-switch"/>
 </g>
 <g class="combo combopos-11">
 <rect rx="6" ry="6" x="406" y="220" width="28" height="26" class="combo"/>
@@ -2217,12 +2151,12 @@ text {
 <g class="combo combopos-9">
 <rect rx="6" ry="6" x="326" y="213" width="28" height="26" class="combo"/>
 <text x="340" y="226" class="combo tap">TOP</text>
-<text x="340" y="237" class="combo hold">toggle</text>
+<use href="#mdi:toggle-switch" xlink:href="#mdi:toggle-switch" x="334" y="225" height="12" width="12.0" class="combo hold glyph mdi:toggle-switch"/>
 </g>
 <g class="combo combopos-10">
 <rect rx="6" ry="6" x="486" y="213" width="28" height="26" class="combo"/>
 <text x="500" y="226" class="combo tap">FRNT</text>
-<text x="500" y="237" class="combo hold">toggle</text>
+<use href="#mdi:toggle-switch" xlink:href="#mdi:toggle-switch" x="494" y="225" height="12" width="12.0" class="combo hold glyph mdi:toggle-switch"/>
 </g>
 <g class="combo combopos-11">
 <rect rx="6" ry="6" x="406" y="220" width="28" height="26" class="combo"/>
@@ -2416,12 +2350,12 @@ text {
 <g class="combo combopos-9">
 <rect rx="6" ry="6" x="326" y="213" width="28" height="26" class="combo"/>
 <text x="340" y="226" class="combo tap">TOP</text>
-<text x="340" y="237" class="combo hold">toggle</text>
+<use href="#mdi:toggle-switch" xlink:href="#mdi:toggle-switch" x="334" y="225" height="12" width="12.0" class="combo hold glyph mdi:toggle-switch"/>
 </g>
 <g class="combo combopos-10">
 <rect rx="6" ry="6" x="486" y="213" width="28" height="26" class="combo"/>
 <text x="500" y="226" class="combo tap">FRNT</text>
-<text x="500" y="237" class="combo hold">toggle</text>
+<use href="#mdi:toggle-switch" xlink:href="#mdi:toggle-switch" x="494" y="225" height="12" width="12.0" class="combo hold glyph mdi:toggle-switch"/>
 </g>
 <g class="combo combopos-11">
 <rect rx="6" ry="6" x="406" y="220" width="28" height="26" class="combo"/>
@@ -2647,12 +2581,12 @@ text {
 <g class="combo combopos-9">
 <rect rx="6" ry="6" x="326" y="213" width="28" height="26" class="combo"/>
 <text x="340" y="226" class="combo tap">TOP</text>
-<text x="340" y="237" class="combo hold">toggle</text>
+<use href="#mdi:toggle-switch" xlink:href="#mdi:toggle-switch" x="334" y="225" height="12" width="12.0" class="combo hold glyph mdi:toggle-switch"/>
 </g>
 <g class="combo combopos-10">
 <rect rx="6" ry="6" x="486" y="213" width="28" height="26" class="combo"/>
 <text x="500" y="226" class="combo tap">FRNT</text>
-<text x="500" y="237" class="combo hold">toggle</text>
+<use href="#mdi:toggle-switch" xlink:href="#mdi:toggle-switch" x="494" y="225" height="12" width="12.0" class="combo hold glyph mdi:toggle-switch"/>
 </g>
 <g class="combo combopos-11">
 <rect rx="6" ry="6" x="406" y="220" width="28" height="26" class="combo"/>
@@ -2849,12 +2783,12 @@ text {
 <g class="combo combopos-9">
 <rect rx="6" ry="6" x="326" y="213" width="28" height="26" class="combo"/>
 <text x="340" y="226" class="combo tap">TOP</text>
-<text x="340" y="237" class="combo hold">toggle</text>
+<use href="#mdi:toggle-switch" xlink:href="#mdi:toggle-switch" x="334" y="225" height="12" width="12.0" class="combo hold glyph mdi:toggle-switch"/>
 </g>
 <g class="combo combopos-10">
 <rect rx="6" ry="6" x="486" y="213" width="28" height="26" class="combo"/>
 <text x="500" y="226" class="combo tap">FRNT</text>
-<text x="500" y="237" class="combo hold">toggle</text>
+<use href="#mdi:toggle-switch" xlink:href="#mdi:toggle-switch" x="494" y="225" height="12" width="12.0" class="combo hold glyph mdi:toggle-switch"/>
 </g>
 <g class="combo combopos-11">
 <rect rx="6" ry="6" x="406" y="220" width="28" height="26" class="combo"/>
