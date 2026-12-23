@@ -724,7 +724,7 @@ text {
 </g>
 <g transform="translate(812, 190)" class="key keypos-29">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
-<text x="0" y="0" class="key tap">⎆</text>
+<text x="0" y="0" class="key tap">𝟘</text>
 </g>
 <g transform="translate(252, 213)" class="key trans keypos-30">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key trans"/>
@@ -742,9 +742,9 @@ text {
 <text x="0" y="0" class="key tap">.</text>
 <text x="0" y="-24" class="key shifted">,</text>
 </g>
-<g transform="translate(529, 218) rotate(-10.0)" class="key keypos-34">
-<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
-<text x="0" y="0" class="key tap">𝟘</text>
+<g transform="translate(529, 218) rotate(-10.0)" class="key trans keypos-34">
+<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key trans"/>
+<text x="0" y="0" class="key trans tap">▽</text>
 </g>
 <g class="combo combopos-0">
 <rect rx="6" ry="6" x="14" y="149" width="28" height="26" class="combo"/>

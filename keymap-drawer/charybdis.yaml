@@ -66,12 +66,12 @@ layers:
   - 𝟙
   - 𝟚
   - 𝟛
-  - ⎆
+  - 𝟘
   - {t: ▽, type: trans}
   - {type: held}
   - {t: ▽, type: trans}
   - {t: ., s: ','}
-  - 𝟘
+  - {t: ▽, type: trans}
   Cursor movement:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
