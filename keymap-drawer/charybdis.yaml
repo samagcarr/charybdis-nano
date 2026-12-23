@@ -320,8 +320,8 @@ layers:
   - {t: ≳, s: ≵}
   - {t: ¿, s: ‽}
   - {t: ▽, type: trans}
-  - {type: held}
-  - {type: held}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   Media and Brightness:
@@ -394,8 +394,8 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {type: held}
-  - {type: held}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   Window Management:
   - ❖⇱
   - ❖⎈←
@@ -500,8 +500,8 @@ combos:
 - p: [30, 31]
   k: ♬
 - p: [31, 32]
-  k: TOP
+  k: {t: TOP, h: '$$mdi:toggle-switch$$'}
 - p: [33, 34]
-  k: FRNT
+  k: {t: FRNT, h: '$$mdi:toggle-switch$$'}
 - p: [32, 33]
   k: ⌨
