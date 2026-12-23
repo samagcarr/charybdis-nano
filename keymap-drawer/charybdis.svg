@@ -472,6 +472,7 @@ text {
 </g>
 <g class="combo combopos-5">
 <rect rx="6" ry="6" x="126" y="99" width="28" height="26" class="combo"/>
+<text x="140" y="112" class="combo tap">EQUALS</text>
 </g>
 <g class="combo combopos-6">
 <rect rx="6" ry="6" x="182" y="54" width="28" height="26" class="combo"/>
@@ -770,6 +771,7 @@ text {
 </g>
 <g class="combo combopos-5">
 <rect rx="6" ry="6" x="126" y="99" width="28" height="26" class="combo"/>
+<text x="140" y="112" class="combo tap">EQUALS</text>
 </g>
 <g class="combo combopos-6">
 <rect rx="6" ry="6" x="182" y="54" width="28" height="26" class="combo"/>
@@ -1079,6 +1081,7 @@ text {
 </g>
 <g class="combo combopos-5">
 <rect rx="6" ry="6" x="126" y="99" width="28" height="26" class="combo"/>
+<text x="140" y="112" class="combo tap">EQUALS</text>
 </g>
 <g class="combo combopos-6">
 <rect rx="6" ry="6" x="182" y="54" width="28" height="26" class="combo"/>
@@ -1376,6 +1379,7 @@ text {
 </g>
 <g class="combo combopos-5">
 <rect rx="6" ry="6" x="126" y="99" width="28" height="26" class="combo"/>
+<text x="140" y="112" class="combo tap">EQUALS</text>
 </g>
 <g class="combo combopos-6">
 <rect rx="6" ry="6" x="182" y="54" width="28" height="26" class="combo"/>
@@ -1672,6 +1676,7 @@ text {
 </g>
 <g class="combo combopos-5">
 <rect rx="6" ry="6" x="126" y="99" width="28" height="26" class="combo"/>
+<text x="140" y="112" class="combo tap">EQUALS</text>
 </g>
 <g class="combo combopos-6">
 <rect rx="6" ry="6" x="182" y="54" width="28" height="26" class="combo"/>
@@ -1968,6 +1973,7 @@ text {
 </g>
 <g class="combo combopos-5">
 <rect rx="6" ry="6" x="126" y="99" width="28" height="26" class="combo"/>
+<text x="140" y="112" class="combo tap">EQUALS</text>
 </g>
 <g class="combo combopos-6">
 <rect rx="6" ry="6" x="182" y="54" width="28" height="26" class="combo"/>
@@ -2263,6 +2269,7 @@ text {
 </g>
 <g class="combo combopos-5">
 <rect rx="6" ry="6" x="126" y="99" width="28" height="26" class="combo"/>
+<text x="140" y="112" class="combo tap">EQUALS</text>
 </g>
 <g class="combo combopos-6">
 <rect rx="6" ry="6" x="182" y="54" width="28" height="26" class="combo"/>
@@ -2571,6 +2578,7 @@ text {
 </g>
 <g class="combo combopos-5">
 <rect rx="6" ry="6" x="126" y="99" width="28" height="26" class="combo"/>
+<text x="140" y="112" class="combo tap">EQUALS</text>
 </g>
 <g class="combo combopos-6">
 <rect rx="6" ry="6" x="182" y="54" width="28" height="26" class="combo"/>
@@ -2896,6 +2904,7 @@ text {
 </g>
 <g class="combo combopos-5">
 <rect rx="6" ry="6" x="126" y="99" width="28" height="26" class="combo"/>
+<text x="140" y="112" class="combo tap">EQUALS</text>
 </g>
 <g class="combo combopos-6">
 <rect rx="6" ry="6" x="182" y="54" width="28" height="26" class="combo"/>
@@ -3192,6 +3201,7 @@ text {
 </g>
 <g class="combo combopos-5">
 <rect rx="6" ry="6" x="126" y="99" width="28" height="26" class="combo"/>
+<text x="140" y="112" class="combo tap">EQUALS</text>
 </g>
 <g class="combo combopos-6">
 <rect rx="6" ry="6" x="182" y="54" width="28" height="26" class="combo"/>
@@ -3518,6 +3528,7 @@ text {
 </g>
 <g class="combo combopos-5">
 <rect rx="6" ry="6" x="126" y="99" width="28" height="26" class="combo"/>
+<text x="140" y="112" class="combo tap">EQUALS</text>
 </g>
 <g class="combo combopos-6">
 <rect rx="6" ry="6" x="182" y="54" width="28" height="26" class="combo"/>
@@ -3817,6 +3828,7 @@ text {
 </g>
 <g class="combo combopos-5">
 <rect rx="6" ry="6" x="126" y="99" width="28" height="26" class="combo"/>
+<text x="140" y="112" class="combo tap">EQUALS</text>
 </g>
 <g class="combo combopos-6">
 <rect rx="6" ry="6" x="182" y="54" width="28" height="26" class="combo"/>
