@@ -32,7 +32,7 @@
       key-positions = <LT3 LM3>;
     };
 
-        combo_2_down {
+    combo_2_down {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
       bindings = <&kp TILDE>;
@@ -49,7 +49,7 @@
     combo_3_down {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
-      bindings = <&none>;
+      bindings = <&kp EQUALS>;
       key-positions = <LM2 LB2>;
     };
 
