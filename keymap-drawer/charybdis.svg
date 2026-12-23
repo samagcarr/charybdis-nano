@@ -472,6 +472,7 @@ text {
 </g>
 <g class="combo combopos-5">
 <rect rx="6" ry="6" x="126" y="99" width="28" height="26" class="combo"/>
+<text x="140" y="112" class="combo tap">EQUALS</text>
 </g>
 <g class="combo combopos-6">
 <rect rx="6" ry="6" x="182" y="54" width="28" height="26" class="combo"/>
@@ -500,7 +501,8 @@ text {
 </g>
 <g class="combo combopos-11">
 <rect rx="6" ry="6" x="574" y="110" width="28" height="26" class="combo"/>
-<text x="588" y="123" class="combo tap">🅽</text>
+<text x="588" y="123" class="combo tap">&lt;</text>
+<text x="588" y="112" class="combo shifted">&gt;</text>
 </g>
 <g class="combo combopos-12">
 <rect rx="6" ry="6" x="630" y="54" width="28" height="26" class="combo"/>
@@ -509,8 +511,8 @@ text {
 </g>
 <g class="combo combopos-13">
 <rect rx="6" ry="6" x="630" y="110" width="28" height="26" class="combo"/>
-<text x="644" y="123" class="combo tap">&#x27;</text>
-<text x="644" y="112" class="combo shifted">`</text>
+<text x="644" y="123" class="combo tap">[</text>
+<text x="644" y="112" class="combo shifted">]</text>
 </g>
 <g class="combo combopos-14">
 <rect rx="6" ry="6" x="686" y="43" width="28" height="26" class="combo"/>
@@ -538,67 +540,63 @@ text {
 </g>
 <g class="combo combopos-19">
 <rect rx="6" ry="6" x="798" y="149" width="28" height="26" class="combo"/>
-<text x="812" y="162" class="combo tap">🆆</text>
-<text x="812" y="151" class="combo shifted">⇪</text>
+<text x="812" y="162" class="combo tap">&#x27;</text>
+<text x="812" y="151" class="combo shifted">`</text>
 </g>
 <g class="combo combopos-20">
 <rect rx="6" ry="6" x="210" y="82" width="28" height="26" class="combo"/>
-<text x="224" y="95" class="combo tap">&lt;</text>
-<text x="224" y="84" class="combo shifted">&gt;</text>
+<text x="224" y="95" class="combo tap">🆆</text>
+<text x="224" y="84" class="combo shifted">⇪</text>
 </g>
 <g class="combo combopos-21">
-<rect rx="6" ry="6" x="210" y="138" width="28" height="26" class="combo"/>
-<text x="224" y="151" class="combo tap">[</text>
-<text x="224" y="140" class="combo shifted">]</text>
+<rect rx="6" ry="6" x="602" y="82" width="28" height="26" class="combo"/>
+<text x="616" y="95" class="combo tap">🅽</text>
 </g>
 <g class="combo combopos-22">
-<rect rx="6" ry="6" x="602" y="82" width="28" height="26" class="combo"/>
-</g>
-<g class="combo combopos-23">
 <rect rx="6" ry="6" x="714" y="23" width="28" height="26" class="combo"/>
 <text x="728" y="36" class="combo tap">F11</text>
 </g>
-<g class="combo combopos-24">
+<g class="combo combopos-23">
 <rect rx="6" ry="6" x="770" y="49" width="28" height="26" class="combo"/>
 <text x="784" y="62" class="combo tap">F12</text>
 </g>
-<g class="combo combopos-25">
+<g class="combo combopos-24">
 <path d="M420,95 l-205,0" class="combo"/>
 <path d="M420,95 l205,0" class="combo"/>
 <rect rx="6" ry="6" x="406" y="82" width="28" height="26" class="combo"/>
 </g>
-<g class="combo combopos-26">
+<g class="combo combopos-25">
 <path d="M420,84 l-261,0" class="combo"/>
 <path d="M420,84 l261,0" class="combo"/>
 <rect rx="6" ry="6" x="406" y="71" width="28" height="26" class="combo"/>
 </g>
-<g class="combo combopos-27">
+<g class="combo combopos-26">
 <path d="M420,101 l-317,0" class="combo"/>
 <path d="M420,101 l317,0" class="combo"/>
 <rect rx="6" ry="6" x="406" y="88" width="28" height="26" class="combo"/>
 </g>
-<g class="combo combopos-28">
+<g class="combo combopos-27">
 <path d="M420,134 l-373,0" class="combo"/>
 <path d="M420,134 l373,0" class="combo"/>
 <rect rx="6" ry="6" x="406" y="121" width="28" height="26" class="combo"/>
 <text x="420" y="134" class="combo tap">⌨</text>
 </g>
-<g class="combo combopos-29">
+<g class="combo combopos-28">
 <rect rx="6" ry="6" x="268" y="202" width="28" height="26" class="combo"/>
 <text x="282" y="215" class="combo tap">♬</text>
 </g>
-<g class="combo combopos-30">
+<g class="combo combopos-29">
 <rect rx="6" ry="6" x="326" y="213" width="28" height="26" class="combo"/>
 <text x="340" y="226" class="combo tap">TOP</text>
 </g>
-<g class="combo combopos-31">
+<g class="combo combopos-30">
 <rect rx="6" ry="6" x="486" y="213" width="28" height="26" class="combo"/>
 <text x="500" y="226" class="combo tap">FRNT</text>
 </g>
-<g class="combo combopos-32">
+<g class="combo combopos-31">
 <rect rx="6" ry="6" x="406" y="220" width="28" height="26" class="combo"/>
 </g>
-<g class="combo combopos-33">
+<g class="combo combopos-32">
 <path d="M420,218 l-90,0" class="combo"/>
 <path d="M420,218 l90,0" class="combo"/>
 <rect rx="6" ry="6" x="406" y="205" width="28" height="26" class="combo"/>
@@ -773,6 +771,7 @@ text {
 </g>
 <g class="combo combopos-5">
 <rect rx="6" ry="6" x="126" y="99" width="28" height="26" class="combo"/>
+<text x="140" y="112" class="combo tap">EQUALS</text>
 </g>
 <g class="combo combopos-6">
 <rect rx="6" ry="6" x="182" y="54" width="28" height="26" class="combo"/>
@@ -801,7 +800,8 @@ text {
 </g>
 <g class="combo combopos-11">
 <rect rx="6" ry="6" x="574" y="110" width="28" height="26" class="combo"/>
-<text x="588" y="123" class="combo tap">🅽</text>
+<text x="588" y="123" class="combo tap">&lt;</text>
+<text x="588" y="112" class="combo shifted">&gt;</text>
 </g>
 <g class="combo combopos-12">
 <rect rx="6" ry="6" x="630" y="54" width="28" height="26" class="combo"/>
@@ -810,8 +810,8 @@ text {
 </g>
 <g class="combo combopos-13">
 <rect rx="6" ry="6" x="630" y="110" width="28" height="26" class="combo"/>
-<text x="644" y="123" class="combo tap">&#x27;</text>
-<text x="644" y="112" class="combo shifted">`</text>
+<text x="644" y="123" class="combo tap">[</text>
+<text x="644" y="112" class="combo shifted">]</text>
 </g>
 <g class="combo combopos-14">
 <rect rx="6" ry="6" x="686" y="43" width="28" height="26" class="combo"/>
@@ -839,67 +839,63 @@ text {
 </g>
 <g class="combo combopos-19">
 <rect rx="6" ry="6" x="798" y="149" width="28" height="26" class="combo"/>
-<text x="812" y="162" class="combo tap">🆆</text>
-<text x="812" y="151" class="combo shifted">⇪</text>
+<text x="812" y="162" class="combo tap">&#x27;</text>
+<text x="812" y="151" class="combo shifted">`</text>
 </g>
 <g class="combo combopos-20">
 <rect rx="6" ry="6" x="210" y="82" width="28" height="26" class="combo"/>
-<text x="224" y="95" class="combo tap">&lt;</text>
-<text x="224" y="84" class="combo shifted">&gt;</text>
+<text x="224" y="95" class="combo tap">🆆</text>
+<text x="224" y="84" class="combo shifted">⇪</text>
 </g>
 <g class="combo combopos-21">
-<rect rx="6" ry="6" x="210" y="138" width="28" height="26" class="combo"/>
-<text x="224" y="151" class="combo tap">[</text>
-<text x="224" y="140" class="combo shifted">]</text>
+<rect rx="6" ry="6" x="602" y="82" width="28" height="26" class="combo"/>
+<text x="616" y="95" class="combo tap">🅽</text>
 </g>
 <g class="combo combopos-22">
-<rect rx="6" ry="6" x="602" y="82" width="28" height="26" class="combo"/>
-</g>
-<g class="combo combopos-23">
 <rect rx="6" ry="6" x="714" y="23" width="28" height="26" class="combo"/>
 <text x="728" y="36" class="combo tap">F11</text>
 </g>
-<g class="combo combopos-24">
+<g class="combo combopos-23">
 <rect rx="6" ry="6" x="770" y="49" width="28" height="26" class="combo"/>
 <text x="784" y="62" class="combo tap">F12</text>
 </g>
-<g class="combo combopos-25">
+<g class="combo combopos-24">
 <path d="M420,95 l-205,0" class="combo"/>
 <path d="M420,95 l205,0" class="combo"/>
 <rect rx="6" ry="6" x="406" y="82" width="28" height="26" class="combo"/>
 </g>
-<g class="combo combopos-26">
+<g class="combo combopos-25">
 <path d="M420,84 l-261,0" class="combo"/>
 <path d="M420,84 l261,0" class="combo"/>
 <rect rx="6" ry="6" x="406" y="71" width="28" height="26" class="combo"/>
 </g>
-<g class="combo combopos-27">
+<g class="combo combopos-26">
 <path d="M420,101 l-317,0" class="combo"/>
 <path d="M420,101 l317,0" class="combo"/>
 <rect rx="6" ry="6" x="406" y="88" width="28" height="26" class="combo"/>
 </g>
-<g class="combo combopos-28">
+<g class="combo combopos-27">
 <path d="M420,134 l-373,0" class="combo"/>
 <path d="M420,134 l373,0" class="combo"/>
 <rect rx="6" ry="6" x="406" y="121" width="28" height="26" class="combo"/>
 <text x="420" y="134" class="combo tap">⌨</text>
 </g>
-<g class="combo combopos-29">
+<g class="combo combopos-28">
 <rect rx="6" ry="6" x="268" y="202" width="28" height="26" class="combo"/>
 <text x="282" y="215" class="combo tap">♬</text>
 </g>
-<g class="combo combopos-30">
+<g class="combo combopos-29">
 <rect rx="6" ry="6" x="326" y="213" width="28" height="26" class="combo"/>
 <text x="340" y="226" class="combo tap">TOP</text>
 </g>
-<g class="combo combopos-31">
+<g class="combo combopos-30">
 <rect rx="6" ry="6" x="486" y="213" width="28" height="26" class="combo"/>
 <text x="500" y="226" class="combo tap">FRNT</text>
 </g>
-<g class="combo combopos-32">
+<g class="combo combopos-31">
 <rect rx="6" ry="6" x="406" y="220" width="28" height="26" class="combo"/>
 </g>
-<g class="combo combopos-33">
+<g class="combo combopos-32">
 <path d="M420,218 l-90,0" class="combo"/>
 <path d="M420,218 l90,0" class="combo"/>
 <rect rx="6" ry="6" x="406" y="205" width="28" height="26" class="combo"/>
@@ -1085,6 +1081,7 @@ text {
 </g>
 <g class="combo combopos-5">
 <rect rx="6" ry="6" x="126" y="99" width="28" height="26" class="combo"/>
+<text x="140" y="112" class="combo tap">EQUALS</text>
 </g>
 <g class="combo combopos-6">
 <rect rx="6" ry="6" x="182" y="54" width="28" height="26" class="combo"/>
@@ -1113,7 +1110,8 @@ text {
 </g>
 <g class="combo combopos-11">
 <rect rx="6" ry="6" x="574" y="110" width="28" height="26" class="combo"/>
-<text x="588" y="123" class="combo tap">🅽</text>
+<text x="588" y="123" class="combo tap">&lt;</text>
+<text x="588" y="112" class="combo shifted">&gt;</text>
 </g>
 <g class="combo combopos-12">
 <rect rx="6" ry="6" x="630" y="54" width="28" height="26" class="combo"/>
@@ -1122,8 +1120,8 @@ text {
 </g>
 <g class="combo combopos-13">
 <rect rx="6" ry="6" x="630" y="110" width="28" height="26" class="combo"/>
-<text x="644" y="123" class="combo tap">&#x27;</text>
-<text x="644" y="112" class="combo shifted">`</text>
+<text x="644" y="123" class="combo tap">[</text>
+<text x="644" y="112" class="combo shifted">]</text>
 </g>
 <g class="combo combopos-14">
 <rect rx="6" ry="6" x="686" y="43" width="28" height="26" class="combo"/>
@@ -1151,67 +1149,63 @@ text {
 </g>
 <g class="combo combopos-19">
 <rect rx="6" ry="6" x="798" y="149" width="28" height="26" class="combo"/>
-<text x="812" y="162" class="combo tap">🆆</text>
-<text x="812" y="151" class="combo shifted">⇪</text>
+<text x="812" y="162" class="combo tap">&#x27;</text>
+<text x="812" y="151" class="combo shifted">`</text>
 </g>
 <g class="combo combopos-20">
 <rect rx="6" ry="6" x="210" y="82" width="28" height="26" class="combo"/>
-<text x="224" y="95" class="combo tap">&lt;</text>
-<text x="224" y="84" class="combo shifted">&gt;</text>
+<text x="224" y="95" class="combo tap">🆆</text>
+<text x="224" y="84" class="combo shifted">⇪</text>
 </g>
 <g class="combo combopos-21">
-<rect rx="6" ry="6" x="210" y="138" width="28" height="26" class="combo"/>
-<text x="224" y="151" class="combo tap">[</text>
-<text x="224" y="140" class="combo shifted">]</text>
+<rect rx="6" ry="6" x="602" y="82" width="28" height="26" class="combo"/>
+<text x="616" y="95" class="combo tap">🅽</text>
 </g>
 <g class="combo combopos-22">
-<rect rx="6" ry="6" x="602" y="82" width="28" height="26" class="combo"/>
-</g>
-<g class="combo combopos-23">
 <rect rx="6" ry="6" x="714" y="23" width="28" height="26" class="combo"/>
 <text x="728" y="36" class="combo tap">F11</text>
 </g>
-<g class="combo combopos-24">
+<g class="combo combopos-23">
 <rect rx="6" ry="6" x="770" y="49" width="28" height="26" class="combo"/>
 <text x="784" y="62" class="combo tap">F12</text>
 </g>
-<g class="combo combopos-25">
+<g class="combo combopos-24">
 <path d="M420,95 l-205,0" class="combo"/>
 <path d="M420,95 l205,0" class="combo"/>
 <rect rx="6" ry="6" x="406" y="82" width="28" height="26" class="combo"/>
 </g>
-<g class="combo combopos-26">
+<g class="combo combopos-25">
 <path d="M420,84 l-261,0" class="combo"/>
 <path d="M420,84 l261,0" class="combo"/>
 <rect rx="6" ry="6" x="406" y="71" width="28" height="26" class="combo"/>
 </g>
-<g class="combo combopos-27">
+<g class="combo combopos-26">
 <path d="M420,101 l-317,0" class="combo"/>
 <path d="M420,101 l317,0" class="combo"/>
 <rect rx="6" ry="6" x="406" y="88" width="28" height="26" class="combo"/>
 </g>
-<g class="combo combopos-28">
+<g class="combo combopos-27">
 <path d="M420,134 l-373,0" class="combo"/>
 <path d="M420,134 l373,0" class="combo"/>
 <rect rx="6" ry="6" x="406" y="121" width="28" height="26" class="combo"/>
 <text x="420" y="134" class="combo tap">⌨</text>
 </g>
-<g class="combo combopos-29">
+<g class="combo combopos-28">
 <rect rx="6" ry="6" x="268" y="202" width="28" height="26" class="combo"/>
 <text x="282" y="215" class="combo tap">♬</text>
 </g>
-<g class="combo combopos-30">
+<g class="combo combopos-29">
 <rect rx="6" ry="6" x="326" y="213" width="28" height="26" class="combo"/>
 <text x="340" y="226" class="combo tap">TOP</text>
 </g>
-<g class="combo combopos-31">
+<g class="combo combopos-30">
 <rect rx="6" ry="6" x="486" y="213" width="28" height="26" class="combo"/>
 <text x="500" y="226" class="combo tap">FRNT</text>
 </g>
-<g class="combo combopos-32">
+<g class="combo combopos-31">
 <rect rx="6" ry="6" x="406" y="220" width="28" height="26" class="combo"/>
 </g>
-<g class="combo combopos-33">
+<g class="combo combopos-32">
 <path d="M420,218 l-90,0" class="combo"/>
 <path d="M420,218 l90,0" class="combo"/>
 <rect rx="6" ry="6" x="406" y="205" width="28" height="26" class="combo"/>
@@ -1385,6 +1379,7 @@ text {
 </g>
 <g class="combo combopos-5">
 <rect rx="6" ry="6" x="126" y="99" width="28" height="26" class="combo"/>
+<text x="140" y="112" class="combo tap">EQUALS</text>
 </g>
 <g class="combo combopos-6">
 <rect rx="6" ry="6" x="182" y="54" width="28" height="26" class="combo"/>
@@ -1413,7 +1408,8 @@ text {
 </g>
 <g class="combo combopos-11">
 <rect rx="6" ry="6" x="574" y="110" width="28" height="26" class="combo"/>
-<text x="588" y="123" class="combo tap">🅽</text>
+<text x="588" y="123" class="combo tap">&lt;</text>
+<text x="588" y="112" class="combo shifted">&gt;</text>
 </g>
 <g class="combo combopos-12">
 <rect rx="6" ry="6" x="630" y="54" width="28" height="26" class="combo"/>
@@ -1422,8 +1418,8 @@ text {
 </g>
 <g class="combo combopos-13">
 <rect rx="6" ry="6" x="630" y="110" width="28" height="26" class="combo"/>
-<text x="644" y="123" class="combo tap">&#x27;</text>
-<text x="644" y="112" class="combo shifted">`</text>
+<text x="644" y="123" class="combo tap">[</text>
+<text x="644" y="112" class="combo shifted">]</text>
 </g>
 <g class="combo combopos-14">
 <rect rx="6" ry="6" x="686" y="43" width="28" height="26" class="combo"/>
@@ -1451,67 +1447,63 @@ text {
 </g>
 <g class="combo combopos-19">
 <rect rx="6" ry="6" x="798" y="149" width="28" height="26" class="combo"/>
-<text x="812" y="162" class="combo tap">🆆</text>
-<text x="812" y="151" class="combo shifted">⇪</text>
+<text x="812" y="162" class="combo tap">&#x27;</text>
+<text x="812" y="151" class="combo shifted">`</text>
 </g>
 <g class="combo combopos-20">
 <rect rx="6" ry="6" x="210" y="82" width="28" height="26" class="combo"/>
-<text x="224" y="95" class="combo tap">&lt;</text>
-<text x="224" y="84" class="combo shifted">&gt;</text>
+<text x="224" y="95" class="combo tap">🆆</text>
+<text x="224" y="84" class="combo shifted">⇪</text>
 </g>
 <g class="combo combopos-21">
-<rect rx="6" ry="6" x="210" y="138" width="28" height="26" class="combo"/>
-<text x="224" y="151" class="combo tap">[</text>
-<text x="224" y="140" class="combo shifted">]</text>
+<rect rx="6" ry="6" x="602" y="82" width="28" height="26" class="combo"/>
+<text x="616" y="95" class="combo tap">🅽</text>
 </g>
 <g class="combo combopos-22">
-<rect rx="6" ry="6" x="602" y="82" width="28" height="26" class="combo"/>
-</g>
-<g class="combo combopos-23">
 <rect rx="6" ry="6" x="714" y="23" width="28" height="26" class="combo"/>
 <text x="728" y="36" class="combo tap">F11</text>
 </g>
-<g class="combo combopos-24">
+<g class="combo combopos-23">
 <rect rx="6" ry="6" x="770" y="49" width="28" height="26" class="combo"/>
 <text x="784" y="62" class="combo tap">F12</text>
 </g>
-<g class="combo combopos-25">
+<g class="combo combopos-24">
 <path d="M420,95 l-205,0" class="combo"/>
 <path d="M420,95 l205,0" class="combo"/>
 <rect rx="6" ry="6" x="406" y="82" width="28" height="26" class="combo"/>
 </g>
-<g class="combo combopos-26">
+<g class="combo combopos-25">
 <path d="M420,84 l-261,0" class="combo"/>
 <path d="M420,84 l261,0" class="combo"/>
 <rect rx="6" ry="6" x="406" y="71" width="28" height="26" class="combo"/>
 </g>
-<g class="combo combopos-27">
+<g class="combo combopos-26">
 <path d="M420,101 l-317,0" class="combo"/>
 <path d="M420,101 l317,0" class="combo"/>
 <rect rx="6" ry="6" x="406" y="88" width="28" height="26" class="combo"/>
 </g>
-<g class="combo combopos-28">
+<g class="combo combopos-27">
 <path d="M420,134 l-373,0" class="combo"/>
 <path d="M420,134 l373,0" class="combo"/>
 <rect rx="6" ry="6" x="406" y="121" width="28" height="26" class="combo"/>
 <text x="420" y="134" class="combo tap">⌨</text>
 </g>
-<g class="combo combopos-29">
+<g class="combo combopos-28">
 <rect rx="6" ry="6" x="268" y="202" width="28" height="26" class="combo"/>
 <text x="282" y="215" class="combo tap">♬</text>
 </g>
-<g class="combo combopos-30">
+<g class="combo combopos-29">
 <rect rx="6" ry="6" x="326" y="213" width="28" height="26" class="combo"/>
 <text x="340" y="226" class="combo tap">TOP</text>
 </g>
-<g class="combo combopos-31">
+<g class="combo combopos-30">
 <rect rx="6" ry="6" x="486" y="213" width="28" height="26" class="combo"/>
 <text x="500" y="226" class="combo tap">FRNT</text>
 </g>
-<g class="combo combopos-32">
+<g class="combo combopos-31">
 <rect rx="6" ry="6" x="406" y="220" width="28" height="26" class="combo"/>
 </g>
-<g class="combo combopos-33">
+<g class="combo combopos-32">
 <path d="M420,218 l-90,0" class="combo"/>
 <path d="M420,218 l90,0" class="combo"/>
 <rect rx="6" ry="6" x="406" y="205" width="28" height="26" class="combo"/>
@@ -1684,6 +1676,7 @@ text {
 </g>
 <g class="combo combopos-5">
 <rect rx="6" ry="6" x="126" y="99" width="28" height="26" class="combo"/>
+<text x="140" y="112" class="combo tap">EQUALS</text>
 </g>
 <g class="combo combopos-6">
 <rect rx="6" ry="6" x="182" y="54" width="28" height="26" class="combo"/>
@@ -1712,7 +1705,8 @@ text {
 </g>
 <g class="combo combopos-11">
 <rect rx="6" ry="6" x="574" y="110" width="28" height="26" class="combo"/>
-<text x="588" y="123" class="combo tap">🅽</text>
+<text x="588" y="123" class="combo tap">&lt;</text>
+<text x="588" y="112" class="combo shifted">&gt;</text>
 </g>
 <g class="combo combopos-12">
 <rect rx="6" ry="6" x="630" y="54" width="28" height="26" class="combo"/>
@@ -1721,8 +1715,8 @@ text {
 </g>
 <g class="combo combopos-13">
 <rect rx="6" ry="6" x="630" y="110" width="28" height="26" class="combo"/>
-<text x="644" y="123" class="combo tap">&#x27;</text>
-<text x="644" y="112" class="combo shifted">`</text>
+<text x="644" y="123" class="combo tap">[</text>
+<text x="644" y="112" class="combo shifted">]</text>
 </g>
 <g class="combo combopos-14">
 <rect rx="6" ry="6" x="686" y="43" width="28" height="26" class="combo"/>
@@ -1750,67 +1744,63 @@ text {
 </g>
 <g class="combo combopos-19">
 <rect rx="6" ry="6" x="798" y="149" width="28" height="26" class="combo"/>
-<text x="812" y="162" class="combo tap">🆆</text>
-<text x="812" y="151" class="combo shifted">⇪</text>
+<text x="812" y="162" class="combo tap">&#x27;</text>
+<text x="812" y="151" class="combo shifted">`</text>
 </g>
 <g class="combo combopos-20">
 <rect rx="6" ry="6" x="210" y="82" width="28" height="26" class="combo"/>
-<text x="224" y="95" class="combo tap">&lt;</text>
-<text x="224" y="84" class="combo shifted">&gt;</text>
+<text x="224" y="95" class="combo tap">🆆</text>
+<text x="224" y="84" class="combo shifted">⇪</text>
 </g>
 <g class="combo combopos-21">
-<rect rx="6" ry="6" x="210" y="138" width="28" height="26" class="combo"/>
-<text x="224" y="151" class="combo tap">[</text>
-<text x="224" y="140" class="combo shifted">]</text>
+<rect rx="6" ry="6" x="602" y="82" width="28" height="26" class="combo"/>
+<text x="616" y="95" class="combo tap">🅽</text>
 </g>
 <g class="combo combopos-22">
-<rect rx="6" ry="6" x="602" y="82" width="28" height="26" class="combo"/>
-</g>
-<g class="combo combopos-23">
 <rect rx="6" ry="6" x="714" y="23" width="28" height="26" class="combo"/>
 <text x="728" y="36" class="combo tap">F11</text>
 </g>
-<g class="combo combopos-24">
+<g class="combo combopos-23">
 <rect rx="6" ry="6" x="770" y="49" width="28" height="26" class="combo"/>
 <text x="784" y="62" class="combo tap">F12</text>
 </g>
-<g class="combo combopos-25">
+<g class="combo combopos-24">
 <path d="M420,95 l-205,0" class="combo"/>
 <path d="M420,95 l205,0" class="combo"/>
 <rect rx="6" ry="6" x="406" y="82" width="28" height="26" class="combo"/>
 </g>
-<g class="combo combopos-26">
+<g class="combo combopos-25">
 <path d="M420,84 l-261,0" class="combo"/>
 <path d="M420,84 l261,0" class="combo"/>
 <rect rx="6" ry="6" x="406" y="71" width="28" height="26" class="combo"/>
 </g>
-<g class="combo combopos-27">
+<g class="combo combopos-26">
 <path d="M420,101 l-317,0" class="combo"/>
 <path d="M420,101 l317,0" class="combo"/>
 <rect rx="6" ry="6" x="406" y="88" width="28" height="26" class="combo"/>
 </g>
-<g class="combo combopos-28">
+<g class="combo combopos-27">
 <path d="M420,134 l-373,0" class="combo"/>
 <path d="M420,134 l373,0" class="combo"/>
 <rect rx="6" ry="6" x="406" y="121" width="28" height="26" class="combo"/>
 <text x="420" y="134" class="combo tap">⌨</text>
 </g>
-<g class="combo combopos-29">
+<g class="combo combopos-28">
 <rect rx="6" ry="6" x="268" y="202" width="28" height="26" class="combo"/>
 <text x="282" y="215" class="combo tap">♬</text>
 </g>
-<g class="combo combopos-30">
+<g class="combo combopos-29">
 <rect rx="6" ry="6" x="326" y="213" width="28" height="26" class="combo"/>
 <text x="340" y="226" class="combo tap">TOP</text>
 </g>
-<g class="combo combopos-31">
+<g class="combo combopos-30">
 <rect rx="6" ry="6" x="486" y="213" width="28" height="26" class="combo"/>
 <text x="500" y="226" class="combo tap">FRNT</text>
 </g>
-<g class="combo combopos-32">
+<g class="combo combopos-31">
 <rect rx="6" ry="6" x="406" y="220" width="28" height="26" class="combo"/>
 </g>
-<g class="combo combopos-33">
+<g class="combo combopos-32">
 <path d="M420,218 l-90,0" class="combo"/>
 <path d="M420,218 l90,0" class="combo"/>
 <rect rx="6" ry="6" x="406" y="205" width="28" height="26" class="combo"/>
@@ -1983,6 +1973,7 @@ text {
 </g>
 <g class="combo combopos-5">
 <rect rx="6" ry="6" x="126" y="99" width="28" height="26" class="combo"/>
+<text x="140" y="112" class="combo tap">EQUALS</text>
 </g>
 <g class="combo combopos-6">
 <rect rx="6" ry="6" x="182" y="54" width="28" height="26" class="combo"/>
@@ -2011,7 +2002,8 @@ text {
 </g>
 <g class="combo combopos-11">
 <rect rx="6" ry="6" x="574" y="110" width="28" height="26" class="combo"/>
-<text x="588" y="123" class="combo tap">🅽</text>
+<text x="588" y="123" class="combo tap">&lt;</text>
+<text x="588" y="112" class="combo shifted">&gt;</text>
 </g>
 <g class="combo combopos-12">
 <rect rx="6" ry="6" x="630" y="54" width="28" height="26" class="combo"/>
@@ -2020,8 +2012,8 @@ text {
 </g>
 <g class="combo combopos-13">
 <rect rx="6" ry="6" x="630" y="110" width="28" height="26" class="combo"/>
-<text x="644" y="123" class="combo tap">&#x27;</text>
-<text x="644" y="112" class="combo shifted">`</text>
+<text x="644" y="123" class="combo tap">[</text>
+<text x="644" y="112" class="combo shifted">]</text>
 </g>
 <g class="combo combopos-14">
 <rect rx="6" ry="6" x="686" y="43" width="28" height="26" class="combo"/>
@@ -2049,67 +2041,63 @@ text {
 </g>
 <g class="combo combopos-19">
 <rect rx="6" ry="6" x="798" y="149" width="28" height="26" class="combo"/>
-<text x="812" y="162" class="combo tap">🆆</text>
-<text x="812" y="151" class="combo shifted">⇪</text>
+<text x="812" y="162" class="combo tap">&#x27;</text>
+<text x="812" y="151" class="combo shifted">`</text>
 </g>
 <g class="combo combopos-20">
 <rect rx="6" ry="6" x="210" y="82" width="28" height="26" class="combo"/>
-<text x="224" y="95" class="combo tap">&lt;</text>
-<text x="224" y="84" class="combo shifted">&gt;</text>
+<text x="224" y="95" class="combo tap">🆆</text>
+<text x="224" y="84" class="combo shifted">⇪</text>
 </g>
 <g class="combo combopos-21">
-<rect rx="6" ry="6" x="210" y="138" width="28" height="26" class="combo"/>
-<text x="224" y="151" class="combo tap">[</text>
-<text x="224" y="140" class="combo shifted">]</text>
+<rect rx="6" ry="6" x="602" y="82" width="28" height="26" class="combo"/>
+<text x="616" y="95" class="combo tap">🅽</text>
 </g>
 <g class="combo combopos-22">
-<rect rx="6" ry="6" x="602" y="82" width="28" height="26" class="combo"/>
-</g>
-<g class="combo combopos-23">
 <rect rx="6" ry="6" x="714" y="23" width="28" height="26" class="combo"/>
 <text x="728" y="36" class="combo tap">F11</text>
 </g>
-<g class="combo combopos-24">
+<g class="combo combopos-23">
 <rect rx="6" ry="6" x="770" y="49" width="28" height="26" class="combo"/>
 <text x="784" y="62" class="combo tap">F12</text>
 </g>
-<g class="combo combopos-25">
+<g class="combo combopos-24">
 <path d="M420,95 l-205,0" class="combo"/>
 <path d="M420,95 l205,0" class="combo"/>
 <rect rx="6" ry="6" x="406" y="82" width="28" height="26" class="combo"/>
 </g>
-<g class="combo combopos-26">
+<g class="combo combopos-25">
 <path d="M420,84 l-261,0" class="combo"/>
 <path d="M420,84 l261,0" class="combo"/>
 <rect rx="6" ry="6" x="406" y="71" width="28" height="26" class="combo"/>
 </g>
-<g class="combo combopos-27">
+<g class="combo combopos-26">
 <path d="M420,101 l-317,0" class="combo"/>
 <path d="M420,101 l317,0" class="combo"/>
 <rect rx="6" ry="6" x="406" y="88" width="28" height="26" class="combo"/>
 </g>
-<g class="combo combopos-28">
+<g class="combo combopos-27">
 <path d="M420,134 l-373,0" class="combo"/>
 <path d="M420,134 l373,0" class="combo"/>
 <rect rx="6" ry="6" x="406" y="121" width="28" height="26" class="combo"/>
 <text x="420" y="134" class="combo tap">⌨</text>
 </g>
-<g class="combo combopos-29">
+<g class="combo combopos-28">
 <rect rx="6" ry="6" x="268" y="202" width="28" height="26" class="combo"/>
 <text x="282" y="215" class="combo tap">♬</text>
 </g>
-<g class="combo combopos-30">
+<g class="combo combopos-29">
 <rect rx="6" ry="6" x="326" y="213" width="28" height="26" class="combo"/>
 <text x="340" y="226" class="combo tap">TOP</text>
 </g>
-<g class="combo combopos-31">
+<g class="combo combopos-30">
 <rect rx="6" ry="6" x="486" y="213" width="28" height="26" class="combo"/>
 <text x="500" y="226" class="combo tap">FRNT</text>
 </g>
-<g class="combo combopos-32">
+<g class="combo combopos-31">
 <rect rx="6" ry="6" x="406" y="220" width="28" height="26" class="combo"/>
 </g>
-<g class="combo combopos-33">
+<g class="combo combopos-32">
 <path d="M420,218 l-90,0" class="combo"/>
 <path d="M420,218 l90,0" class="combo"/>
 <rect rx="6" ry="6" x="406" y="205" width="28" height="26" class="combo"/>
@@ -2281,6 +2269,7 @@ text {
 </g>
 <g class="combo combopos-5">
 <rect rx="6" ry="6" x="126" y="99" width="28" height="26" class="combo"/>
+<text x="140" y="112" class="combo tap">EQUALS</text>
 </g>
 <g class="combo combopos-6">
 <rect rx="6" ry="6" x="182" y="54" width="28" height="26" class="combo"/>
@@ -2309,7 +2298,8 @@ text {
 </g>
 <g class="combo combopos-11">
 <rect rx="6" ry="6" x="574" y="110" width="28" height="26" class="combo"/>
-<text x="588" y="123" class="combo tap">🅽</text>
+<text x="588" y="123" class="combo tap">&lt;</text>
+<text x="588" y="112" class="combo shifted">&gt;</text>
 </g>
 <g class="combo combopos-12">
 <rect rx="6" ry="6" x="630" y="54" width="28" height="26" class="combo"/>
@@ -2318,8 +2308,8 @@ text {
 </g>
 <g class="combo combopos-13">
 <rect rx="6" ry="6" x="630" y="110" width="28" height="26" class="combo"/>
-<text x="644" y="123" class="combo tap">&#x27;</text>
-<text x="644" y="112" class="combo shifted">`</text>
+<text x="644" y="123" class="combo tap">[</text>
+<text x="644" y="112" class="combo shifted">]</text>
 </g>
 <g class="combo combopos-14">
 <rect rx="6" ry="6" x="686" y="43" width="28" height="26" class="combo"/>
@@ -2347,67 +2337,63 @@ text {
 </g>
 <g class="combo combopos-19">
 <rect rx="6" ry="6" x="798" y="149" width="28" height="26" class="combo"/>
-<text x="812" y="162" class="combo tap">🆆</text>
-<text x="812" y="151" class="combo shifted">⇪</text>
+<text x="812" y="162" class="combo tap">&#x27;</text>
+<text x="812" y="151" class="combo shifted">`</text>
 </g>
 <g class="combo combopos-20">
 <rect rx="6" ry="6" x="210" y="82" width="28" height="26" class="combo"/>
-<text x="224" y="95" class="combo tap">&lt;</text>
-<text x="224" y="84" class="combo shifted">&gt;</text>
+<text x="224" y="95" class="combo tap">🆆</text>
+<text x="224" y="84" class="combo shifted">⇪</text>
 </g>
 <g class="combo combopos-21">
-<rect rx="6" ry="6" x="210" y="138" width="28" height="26" class="combo"/>
-<text x="224" y="151" class="combo tap">[</text>
-<text x="224" y="140" class="combo shifted">]</text>
+<rect rx="6" ry="6" x="602" y="82" width="28" height="26" class="combo"/>
+<text x="616" y="95" class="combo tap">🅽</text>
 </g>
 <g class="combo combopos-22">
-<rect rx="6" ry="6" x="602" y="82" width="28" height="26" class="combo"/>
-</g>
-<g class="combo combopos-23">
 <rect rx="6" ry="6" x="714" y="23" width="28" height="26" class="combo"/>
 <text x="728" y="36" class="combo tap">F11</text>
 </g>
-<g class="combo combopos-24">
+<g class="combo combopos-23">
 <rect rx="6" ry="6" x="770" y="49" width="28" height="26" class="combo"/>
 <text x="784" y="62" class="combo tap">F12</text>
 </g>
-<g class="combo combopos-25">
+<g class="combo combopos-24">
 <path d="M420,95 l-205,0" class="combo"/>
 <path d="M420,95 l205,0" class="combo"/>
 <rect rx="6" ry="6" x="406" y="82" width="28" height="26" class="combo"/>
 </g>
-<g class="combo combopos-26">
+<g class="combo combopos-25">
 <path d="M420,84 l-261,0" class="combo"/>
 <path d="M420,84 l261,0" class="combo"/>
 <rect rx="6" ry="6" x="406" y="71" width="28" height="26" class="combo"/>
 </g>
-<g class="combo combopos-27">
+<g class="combo combopos-26">
 <path d="M420,101 l-317,0" class="combo"/>
 <path d="M420,101 l317,0" class="combo"/>
 <rect rx="6" ry="6" x="406" y="88" width="28" height="26" class="combo"/>
 </g>
-<g class="combo combopos-28">
+<g class="combo combopos-27">
 <path d="M420,134 l-373,0" class="combo"/>
 <path d="M420,134 l373,0" class="combo"/>
 <rect rx="6" ry="6" x="406" y="121" width="28" height="26" class="combo"/>
 <text x="420" y="134" class="combo tap">⌨</text>
 </g>
-<g class="combo combopos-29">
+<g class="combo combopos-28">
 <rect rx="6" ry="6" x="268" y="202" width="28" height="26" class="combo"/>
 <text x="282" y="215" class="combo tap">♬</text>
 </g>
-<g class="combo combopos-30">
+<g class="combo combopos-29">
 <rect rx="6" ry="6" x="326" y="213" width="28" height="26" class="combo"/>
 <text x="340" y="226" class="combo tap">TOP</text>
 </g>
-<g class="combo combopos-31">
+<g class="combo combopos-30">
 <rect rx="6" ry="6" x="486" y="213" width="28" height="26" class="combo"/>
 <text x="500" y="226" class="combo tap">FRNT</text>
 </g>
-<g class="combo combopos-32">
+<g class="combo combopos-31">
 <rect rx="6" ry="6" x="406" y="220" width="28" height="26" class="combo"/>
 </g>
-<g class="combo combopos-33">
+<g class="combo combopos-32">
 <path d="M420,218 l-90,0" class="combo"/>
 <path d="M420,218 l90,0" class="combo"/>
 <rect rx="6" ry="6" x="406" y="205" width="28" height="26" class="combo"/>
@@ -2592,6 +2578,7 @@ text {
 </g>
 <g class="combo combopos-5">
 <rect rx="6" ry="6" x="126" y="99" width="28" height="26" class="combo"/>
+<text x="140" y="112" class="combo tap">EQUALS</text>
 </g>
 <g class="combo combopos-6">
 <rect rx="6" ry="6" x="182" y="54" width="28" height="26" class="combo"/>
@@ -2620,7 +2607,8 @@ text {
 </g>
 <g class="combo combopos-11">
 <rect rx="6" ry="6" x="574" y="110" width="28" height="26" class="combo"/>
-<text x="588" y="123" class="combo tap">🅽</text>
+<text x="588" y="123" class="combo tap">&lt;</text>
+<text x="588" y="112" class="combo shifted">&gt;</text>
 </g>
 <g class="combo combopos-12">
 <rect rx="6" ry="6" x="630" y="54" width="28" height="26" class="combo"/>
@@ -2629,8 +2617,8 @@ text {
 </g>
 <g class="combo combopos-13">
 <rect rx="6" ry="6" x="630" y="110" width="28" height="26" class="combo"/>
-<text x="644" y="123" class="combo tap">&#x27;</text>
-<text x="644" y="112" class="combo shifted">`</text>
+<text x="644" y="123" class="combo tap">[</text>
+<text x="644" y="112" class="combo shifted">]</text>
 </g>
 <g class="combo combopos-14">
 <rect rx="6" ry="6" x="686" y="43" width="28" height="26" class="combo"/>
@@ -2658,67 +2646,63 @@ text {
 </g>
 <g class="combo combopos-19">
 <rect rx="6" ry="6" x="798" y="149" width="28" height="26" class="combo"/>
-<text x="812" y="162" class="combo tap">🆆</text>
-<text x="812" y="151" class="combo shifted">⇪</text>
+<text x="812" y="162" class="combo tap">&#x27;</text>
+<text x="812" y="151" class="combo shifted">`</text>
 </g>
 <g class="combo combopos-20">
 <rect rx="6" ry="6" x="210" y="82" width="28" height="26" class="combo"/>
-<text x="224" y="95" class="combo tap">&lt;</text>
-<text x="224" y="84" class="combo shifted">&gt;</text>
+<text x="224" y="95" class="combo tap">🆆</text>
+<text x="224" y="84" class="combo shifted">⇪</text>
 </g>
 <g class="combo combopos-21">
-<rect rx="6" ry="6" x="210" y="138" width="28" height="26" class="combo"/>
-<text x="224" y="151" class="combo tap">[</text>
-<text x="224" y="140" class="combo shifted">]</text>
+<rect rx="6" ry="6" x="602" y="82" width="28" height="26" class="combo"/>
+<text x="616" y="95" class="combo tap">🅽</text>
 </g>
 <g class="combo combopos-22">
-<rect rx="6" ry="6" x="602" y="82" width="28" height="26" class="combo"/>
-</g>
-<g class="combo combopos-23">
 <rect rx="6" ry="6" x="714" y="23" width="28" height="26" class="combo"/>
 <text x="728" y="36" class="combo tap">F11</text>
 </g>
-<g class="combo combopos-24">
+<g class="combo combopos-23">
 <rect rx="6" ry="6" x="770" y="49" width="28" height="26" class="combo"/>
 <text x="784" y="62" class="combo tap">F12</text>
 </g>
-<g class="combo combopos-25">
+<g class="combo combopos-24">
 <path d="M420,95 l-205,0" class="combo"/>
 <path d="M420,95 l205,0" class="combo"/>
 <rect rx="6" ry="6" x="406" y="82" width="28" height="26" class="combo"/>
 </g>
-<g class="combo combopos-26">
+<g class="combo combopos-25">
 <path d="M420,84 l-261,0" class="combo"/>
 <path d="M420,84 l261,0" class="combo"/>
 <rect rx="6" ry="6" x="406" y="71" width="28" height="26" class="combo"/>
 </g>
-<g class="combo combopos-27">
+<g class="combo combopos-26">
 <path d="M420,101 l-317,0" class="combo"/>
 <path d="M420,101 l317,0" class="combo"/>
 <rect rx="6" ry="6" x="406" y="88" width="28" height="26" class="combo"/>
 </g>
-<g class="combo combopos-28">
+<g class="combo combopos-27">
 <path d="M420,134 l-373,0" class="combo"/>
 <path d="M420,134 l373,0" class="combo"/>
 <rect rx="6" ry="6" x="406" y="121" width="28" height="26" class="combo"/>
 <text x="420" y="134" class="combo tap">⌨</text>
 </g>
-<g class="combo combopos-29">
+<g class="combo combopos-28">
 <rect rx="6" ry="6" x="268" y="202" width="28" height="26" class="combo"/>
 <text x="282" y="215" class="combo tap">♬</text>
 </g>
-<g class="combo combopos-30">
+<g class="combo combopos-29">
 <rect rx="6" ry="6" x="326" y="213" width="28" height="26" class="combo"/>
 <text x="340" y="226" class="combo tap">TOP</text>
 </g>
-<g class="combo combopos-31">
+<g class="combo combopos-30">
 <rect rx="6" ry="6" x="486" y="213" width="28" height="26" class="combo"/>
 <text x="500" y="226" class="combo tap">FRNT</text>
 </g>
-<g class="combo combopos-32">
+<g class="combo combopos-31">
 <rect rx="6" ry="6" x="406" y="220" width="28" height="26" class="combo"/>
 </g>
-<g class="combo combopos-33">
+<g class="combo combopos-32">
 <path d="M420,218 l-90,0" class="combo"/>
 <path d="M420,218 l90,0" class="combo"/>
 <rect rx="6" ry="6" x="406" y="205" width="28" height="26" class="combo"/>
@@ -2920,6 +2904,7 @@ text {
 </g>
 <g class="combo combopos-5">
 <rect rx="6" ry="6" x="126" y="99" width="28" height="26" class="combo"/>
+<text x="140" y="112" class="combo tap">EQUALS</text>
 </g>
 <g class="combo combopos-6">
 <rect rx="6" ry="6" x="182" y="54" width="28" height="26" class="combo"/>
@@ -2948,7 +2933,8 @@ text {
 </g>
 <g class="combo combopos-11">
 <rect rx="6" ry="6" x="574" y="110" width="28" height="26" class="combo"/>
-<text x="588" y="123" class="combo tap">🅽</text>
+<text x="588" y="123" class="combo tap">&lt;</text>
+<text x="588" y="112" class="combo shifted">&gt;</text>
 </g>
 <g class="combo combopos-12">
 <rect rx="6" ry="6" x="630" y="54" width="28" height="26" class="combo"/>
@@ -2957,8 +2943,8 @@ text {
 </g>
 <g class="combo combopos-13">
 <rect rx="6" ry="6" x="630" y="110" width="28" height="26" class="combo"/>
-<text x="644" y="123" class="combo tap">&#x27;</text>
-<text x="644" y="112" class="combo shifted">`</text>
+<text x="644" y="123" class="combo tap">[</text>
+<text x="644" y="112" class="combo shifted">]</text>
 </g>
 <g class="combo combopos-14">
 <rect rx="6" ry="6" x="686" y="43" width="28" height="26" class="combo"/>
@@ -2986,67 +2972,63 @@ text {
 </g>
 <g class="combo combopos-19">
 <rect rx="6" ry="6" x="798" y="149" width="28" height="26" class="combo"/>
-<text x="812" y="162" class="combo tap">🆆</text>
-<text x="812" y="151" class="combo shifted">⇪</text>
+<text x="812" y="162" class="combo tap">&#x27;</text>
+<text x="812" y="151" class="combo shifted">`</text>
 </g>
 <g class="combo combopos-20">
 <rect rx="6" ry="6" x="210" y="82" width="28" height="26" class="combo"/>
-<text x="224" y="95" class="combo tap">&lt;</text>
-<text x="224" y="84" class="combo shifted">&gt;</text>
+<text x="224" y="95" class="combo tap">🆆</text>
+<text x="224" y="84" class="combo shifted">⇪</text>
 </g>
 <g class="combo combopos-21">
-<rect rx="6" ry="6" x="210" y="138" width="28" height="26" class="combo"/>
-<text x="224" y="151" class="combo tap">[</text>
-<text x="224" y="140" class="combo shifted">]</text>
+<rect rx="6" ry="6" x="602" y="82" width="28" height="26" class="combo"/>
+<text x="616" y="95" class="combo tap">🅽</text>
 </g>
 <g class="combo combopos-22">
-<rect rx="6" ry="6" x="602" y="82" width="28" height="26" class="combo"/>
-</g>
-<g class="combo combopos-23">
 <rect rx="6" ry="6" x="714" y="23" width="28" height="26" class="combo"/>
 <text x="728" y="36" class="combo tap">F11</text>
 </g>
-<g class="combo combopos-24">
+<g class="combo combopos-23">
 <rect rx="6" ry="6" x="770" y="49" width="28" height="26" class="combo"/>
 <text x="784" y="62" class="combo tap">F12</text>
 </g>
-<g class="combo combopos-25">
+<g class="combo combopos-24">
 <path d="M420,95 l-205,0" class="combo"/>
 <path d="M420,95 l205,0" class="combo"/>
 <rect rx="6" ry="6" x="406" y="82" width="28" height="26" class="combo"/>
 </g>
-<g class="combo combopos-26">
+<g class="combo combopos-25">
 <path d="M420,84 l-261,0" class="combo"/>
 <path d="M420,84 l261,0" class="combo"/>
 <rect rx="6" ry="6" x="406" y="71" width="28" height="26" class="combo"/>
 </g>
-<g class="combo combopos-27">
+<g class="combo combopos-26">
 <path d="M420,101 l-317,0" class="combo"/>
 <path d="M420,101 l317,0" class="combo"/>
 <rect rx="6" ry="6" x="406" y="88" width="28" height="26" class="combo"/>
 </g>
-<g class="combo combopos-28">
+<g class="combo combopos-27">
 <path d="M420,134 l-373,0" class="combo"/>
 <path d="M420,134 l373,0" class="combo"/>
 <rect rx="6" ry="6" x="406" y="121" width="28" height="26" class="combo"/>
 <text x="420" y="134" class="combo tap">⌨</text>
 </g>
-<g class="combo combopos-29">
+<g class="combo combopos-28">
 <rect rx="6" ry="6" x="268" y="202" width="28" height="26" class="combo"/>
 <text x="282" y="215" class="combo tap">♬</text>
 </g>
-<g class="combo combopos-30">
+<g class="combo combopos-29">
 <rect rx="6" ry="6" x="326" y="213" width="28" height="26" class="combo"/>
 <text x="340" y="226" class="combo tap">TOP</text>
 </g>
-<g class="combo combopos-31">
+<g class="combo combopos-30">
 <rect rx="6" ry="6" x="486" y="213" width="28" height="26" class="combo"/>
 <text x="500" y="226" class="combo tap">FRNT</text>
 </g>
-<g class="combo combopos-32">
+<g class="combo combopos-31">
 <rect rx="6" ry="6" x="406" y="220" width="28" height="26" class="combo"/>
 </g>
-<g class="combo combopos-33">
+<g class="combo combopos-32">
 <path d="M420,218 l-90,0" class="combo"/>
 <path d="M420,218 l90,0" class="combo"/>
 <rect rx="6" ry="6" x="406" y="205" width="28" height="26" class="combo"/>
@@ -3219,6 +3201,7 @@ text {
 </g>
 <g class="combo combopos-5">
 <rect rx="6" ry="6" x="126" y="99" width="28" height="26" class="combo"/>
+<text x="140" y="112" class="combo tap">EQUALS</text>
 </g>
 <g class="combo combopos-6">
 <rect rx="6" ry="6" x="182" y="54" width="28" height="26" class="combo"/>
@@ -3247,7 +3230,8 @@ text {
 </g>
 <g class="combo combopos-11">
 <rect rx="6" ry="6" x="574" y="110" width="28" height="26" class="combo"/>
-<text x="588" y="123" class="combo tap">🅽</text>
+<text x="588" y="123" class="combo tap">&lt;</text>
+<text x="588" y="112" class="combo shifted">&gt;</text>
 </g>
 <g class="combo combopos-12">
 <rect rx="6" ry="6" x="630" y="54" width="28" height="26" class="combo"/>
@@ -3256,8 +3240,8 @@ text {
 </g>
 <g class="combo combopos-13">
 <rect rx="6" ry="6" x="630" y="110" width="28" height="26" class="combo"/>
-<text x="644" y="123" class="combo tap">&#x27;</text>
-<text x="644" y="112" class="combo shifted">`</text>
+<text x="644" y="123" class="combo tap">[</text>
+<text x="644" y="112" class="combo shifted">]</text>
 </g>
 <g class="combo combopos-14">
 <rect rx="6" ry="6" x="686" y="43" width="28" height="26" class="combo"/>
@@ -3285,67 +3269,63 @@ text {
 </g>
 <g class="combo combopos-19">
 <rect rx="6" ry="6" x="798" y="149" width="28" height="26" class="combo"/>
-<text x="812" y="162" class="combo tap">🆆</text>
-<text x="812" y="151" class="combo shifted">⇪</text>
+<text x="812" y="162" class="combo tap">&#x27;</text>
+<text x="812" y="151" class="combo shifted">`</text>
 </g>
 <g class="combo combopos-20">
 <rect rx="6" ry="6" x="210" y="82" width="28" height="26" class="combo"/>
-<text x="224" y="95" class="combo tap">&lt;</text>
-<text x="224" y="84" class="combo shifted">&gt;</text>
+<text x="224" y="95" class="combo tap">🆆</text>
+<text x="224" y="84" class="combo shifted">⇪</text>
 </g>
 <g class="combo combopos-21">
-<rect rx="6" ry="6" x="210" y="138" width="28" height="26" class="combo"/>
-<text x="224" y="151" class="combo tap">[</text>
-<text x="224" y="140" class="combo shifted">]</text>
+<rect rx="6" ry="6" x="602" y="82" width="28" height="26" class="combo"/>
+<text x="616" y="95" class="combo tap">🅽</text>
 </g>
 <g class="combo combopos-22">
-<rect rx="6" ry="6" x="602" y="82" width="28" height="26" class="combo"/>
-</g>
-<g class="combo combopos-23">
 <rect rx="6" ry="6" x="714" y="23" width="28" height="26" class="combo"/>
 <text x="728" y="36" class="combo tap">F11</text>
 </g>
-<g class="combo combopos-24">
+<g class="combo combopos-23">
 <rect rx="6" ry="6" x="770" y="49" width="28" height="26" class="combo"/>
 <text x="784" y="62" class="combo tap">F12</text>
 </g>
-<g class="combo combopos-25">
+<g class="combo combopos-24">
 <path d="M420,95 l-205,0" class="combo"/>
 <path d="M420,95 l205,0" class="combo"/>
 <rect rx="6" ry="6" x="406" y="82" width="28" height="26" class="combo"/>
 </g>
-<g class="combo combopos-26">
+<g class="combo combopos-25">
 <path d="M420,84 l-261,0" class="combo"/>
 <path d="M420,84 l261,0" class="combo"/>
 <rect rx="6" ry="6" x="406" y="71" width="28" height="26" class="combo"/>
 </g>
-<g class="combo combopos-27">
+<g class="combo combopos-26">
 <path d="M420,101 l-317,0" class="combo"/>
 <path d="M420,101 l317,0" class="combo"/>
 <rect rx="6" ry="6" x="406" y="88" width="28" height="26" class="combo"/>
 </g>
-<g class="combo combopos-28">
+<g class="combo combopos-27">
 <path d="M420,134 l-373,0" class="combo"/>
 <path d="M420,134 l373,0" class="combo"/>
 <rect rx="6" ry="6" x="406" y="121" width="28" height="26" class="combo"/>
 <text x="420" y="134" class="combo tap">⌨</text>
 </g>
-<g class="combo combopos-29">
+<g class="combo combopos-28">
 <rect rx="6" ry="6" x="268" y="202" width="28" height="26" class="combo"/>
 <text x="282" y="215" class="combo tap">♬</text>
 </g>
-<g class="combo combopos-30">
+<g class="combo combopos-29">
 <rect rx="6" ry="6" x="326" y="213" width="28" height="26" class="combo"/>
 <text x="340" y="226" class="combo tap">TOP</text>
 </g>
-<g class="combo combopos-31">
+<g class="combo combopos-30">
 <rect rx="6" ry="6" x="486" y="213" width="28" height="26" class="combo"/>
 <text x="500" y="226" class="combo tap">FRNT</text>
 </g>
-<g class="combo combopos-32">
+<g class="combo combopos-31">
 <rect rx="6" ry="6" x="406" y="220" width="28" height="26" class="combo"/>
 </g>
-<g class="combo combopos-33">
+<g class="combo combopos-32">
 <path d="M420,218 l-90,0" class="combo"/>
 <path d="M420,218 l90,0" class="combo"/>
 <rect rx="6" ry="6" x="406" y="205" width="28" height="26" class="combo"/>
@@ -3548,6 +3528,7 @@ text {
 </g>
 <g class="combo combopos-5">
 <rect rx="6" ry="6" x="126" y="99" width="28" height="26" class="combo"/>
+<text x="140" y="112" class="combo tap">EQUALS</text>
 </g>
 <g class="combo combopos-6">
 <rect rx="6" ry="6" x="182" y="54" width="28" height="26" class="combo"/>
@@ -3576,7 +3557,8 @@ text {
 </g>
 <g class="combo combopos-11">
 <rect rx="6" ry="6" x="574" y="110" width="28" height="26" class="combo"/>
-<text x="588" y="123" class="combo tap">🅽</text>
+<text x="588" y="123" class="combo tap">&lt;</text>
+<text x="588" y="112" class="combo shifted">&gt;</text>
 </g>
 <g class="combo combopos-12">
 <rect rx="6" ry="6" x="630" y="54" width="28" height="26" class="combo"/>
@@ -3585,8 +3567,8 @@ text {
 </g>
 <g class="combo combopos-13">
 <rect rx="6" ry="6" x="630" y="110" width="28" height="26" class="combo"/>
-<text x="644" y="123" class="combo tap">&#x27;</text>
-<text x="644" y="112" class="combo shifted">`</text>
+<text x="644" y="123" class="combo tap">[</text>
+<text x="644" y="112" class="combo shifted">]</text>
 </g>
 <g class="combo combopos-14">
 <rect rx="6" ry="6" x="686" y="43" width="28" height="26" class="combo"/>
@@ -3614,67 +3596,63 @@ text {
 </g>
 <g class="combo combopos-19">
 <rect rx="6" ry="6" x="798" y="149" width="28" height="26" class="combo"/>
-<text x="812" y="162" class="combo tap">🆆</text>
-<text x="812" y="151" class="combo shifted">⇪</text>
+<text x="812" y="162" class="combo tap">&#x27;</text>
+<text x="812" y="151" class="combo shifted">`</text>
 </g>
 <g class="combo combopos-20">
 <rect rx="6" ry="6" x="210" y="82" width="28" height="26" class="combo"/>
-<text x="224" y="95" class="combo tap">&lt;</text>
-<text x="224" y="84" class="combo shifted">&gt;</text>
+<text x="224" y="95" class="combo tap">🆆</text>
+<text x="224" y="84" class="combo shifted">⇪</text>
 </g>
 <g class="combo combopos-21">
-<rect rx="6" ry="6" x="210" y="138" width="28" height="26" class="combo"/>
-<text x="224" y="151" class="combo tap">[</text>
-<text x="224" y="140" class="combo shifted">]</text>
+<rect rx="6" ry="6" x="602" y="82" width="28" height="26" class="combo"/>
+<text x="616" y="95" class="combo tap">🅽</text>
 </g>
 <g class="combo combopos-22">
-<rect rx="6" ry="6" x="602" y="82" width="28" height="26" class="combo"/>
-</g>
-<g class="combo combopos-23">
 <rect rx="6" ry="6" x="714" y="23" width="28" height="26" class="combo"/>
 <text x="728" y="36" class="combo tap">F11</text>
 </g>
-<g class="combo combopos-24">
+<g class="combo combopos-23">
 <rect rx="6" ry="6" x="770" y="49" width="28" height="26" class="combo"/>
 <text x="784" y="62" class="combo tap">F12</text>
 </g>
-<g class="combo combopos-25">
+<g class="combo combopos-24">
 <path d="M420,95 l-205,0" class="combo"/>
 <path d="M420,95 l205,0" class="combo"/>
 <rect rx="6" ry="6" x="406" y="82" width="28" height="26" class="combo"/>
 </g>
-<g class="combo combopos-26">
+<g class="combo combopos-25">
 <path d="M420,84 l-261,0" class="combo"/>
 <path d="M420,84 l261,0" class="combo"/>
 <rect rx="6" ry="6" x="406" y="71" width="28" height="26" class="combo"/>
 </g>
-<g class="combo combopos-27">
+<g class="combo combopos-26">
 <path d="M420,101 l-317,0" class="combo"/>
 <path d="M420,101 l317,0" class="combo"/>
 <rect rx="6" ry="6" x="406" y="88" width="28" height="26" class="combo"/>
 </g>
-<g class="combo combopos-28">
+<g class="combo combopos-27">
 <path d="M420,134 l-373,0" class="combo"/>
 <path d="M420,134 l373,0" class="combo"/>
 <rect rx="6" ry="6" x="406" y="121" width="28" height="26" class="combo"/>
 <text x="420" y="134" class="combo tap">⌨</text>
 </g>
-<g class="combo combopos-29">
+<g class="combo combopos-28">
 <rect rx="6" ry="6" x="268" y="202" width="28" height="26" class="combo"/>
 <text x="282" y="215" class="combo tap">♬</text>
 </g>
-<g class="combo combopos-30">
+<g class="combo combopos-29">
 <rect rx="6" ry="6" x="326" y="213" width="28" height="26" class="combo"/>
 <text x="340" y="226" class="combo tap">TOP</text>
 </g>
-<g class="combo combopos-31">
+<g class="combo combopos-30">
 <rect rx="6" ry="6" x="486" y="213" width="28" height="26" class="combo"/>
 <text x="500" y="226" class="combo tap">FRNT</text>
 </g>
-<g class="combo combopos-32">
+<g class="combo combopos-31">
 <rect rx="6" ry="6" x="406" y="220" width="28" height="26" class="combo"/>
 </g>
-<g class="combo combopos-33">
+<g class="combo combopos-32">
 <path d="M420,218 l-90,0" class="combo"/>
 <path d="M420,218 l90,0" class="combo"/>
 <rect rx="6" ry="6" x="406" y="205" width="28" height="26" class="combo"/>
@@ -3850,6 +3828,7 @@ text {
 </g>
 <g class="combo combopos-5">
 <rect rx="6" ry="6" x="126" y="99" width="28" height="26" class="combo"/>
+<text x="140" y="112" class="combo tap">EQUALS</text>
 </g>
 <g class="combo combopos-6">
 <rect rx="6" ry="6" x="182" y="54" width="28" height="26" class="combo"/>
@@ -3878,7 +3857,8 @@ text {
 </g>
 <g class="combo combopos-11">
 <rect rx="6" ry="6" x="574" y="110" width="28" height="26" class="combo"/>
-<text x="588" y="123" class="combo tap">🅽</text>
+<text x="588" y="123" class="combo tap">&lt;</text>
+<text x="588" y="112" class="combo shifted">&gt;</text>
 </g>
 <g class="combo combopos-12">
 <rect rx="6" ry="6" x="630" y="54" width="28" height="26" class="combo"/>
@@ -3887,8 +3867,8 @@ text {
 </g>
 <g class="combo combopos-13">
 <rect rx="6" ry="6" x="630" y="110" width="28" height="26" class="combo"/>
-<text x="644" y="123" class="combo tap">&#x27;</text>
-<text x="644" y="112" class="combo shifted">`</text>
+<text x="644" y="123" class="combo tap">[</text>
+<text x="644" y="112" class="combo shifted">]</text>
 </g>
 <g class="combo combopos-14">
 <rect rx="6" ry="6" x="686" y="43" width="28" height="26" class="combo"/>
@@ -3916,67 +3896,63 @@ text {
 </g>
 <g class="combo combopos-19">
 <rect rx="6" ry="6" x="798" y="149" width="28" height="26" class="combo"/>
-<text x="812" y="162" class="combo tap">🆆</text>
-<text x="812" y="151" class="combo shifted">⇪</text>
+<text x="812" y="162" class="combo tap">&#x27;</text>
+<text x="812" y="151" class="combo shifted">`</text>
 </g>
 <g class="combo combopos-20">
 <rect rx="6" ry="6" x="210" y="82" width="28" height="26" class="combo"/>
-<text x="224" y="95" class="combo tap">&lt;</text>
-<text x="224" y="84" class="combo shifted">&gt;</text>
+<text x="224" y="95" class="combo tap">🆆</text>
+<text x="224" y="84" class="combo shifted">⇪</text>
 </g>
 <g class="combo combopos-21">
-<rect rx="6" ry="6" x="210" y="138" width="28" height="26" class="combo"/>
-<text x="224" y="151" class="combo tap">[</text>
-<text x="224" y="140" class="combo shifted">]</text>
+<rect rx="6" ry="6" x="602" y="82" width="28" height="26" class="combo"/>
+<text x="616" y="95" class="combo tap">🅽</text>
 </g>
 <g class="combo combopos-22">
-<rect rx="6" ry="6" x="602" y="82" width="28" height="26" class="combo"/>
-</g>
-<g class="combo combopos-23">
 <rect rx="6" ry="6" x="714" y="23" width="28" height="26" class="combo"/>
 <text x="728" y="36" class="combo tap">F11</text>
 </g>
-<g class="combo combopos-24">
+<g class="combo combopos-23">
 <rect rx="6" ry="6" x="770" y="49" width="28" height="26" class="combo"/>
 <text x="784" y="62" class="combo tap">F12</text>
 </g>
-<g class="combo combopos-25">
+<g class="combo combopos-24">
 <path d="M420,95 l-205,0" class="combo"/>
 <path d="M420,95 l205,0" class="combo"/>
 <rect rx="6" ry="6" x="406" y="82" width="28" height="26" class="combo"/>
 </g>
-<g class="combo combopos-26">
+<g class="combo combopos-25">
 <path d="M420,84 l-261,0" class="combo"/>
 <path d="M420,84 l261,0" class="combo"/>
 <rect rx="6" ry="6" x="406" y="71" width="28" height="26" class="combo"/>
 </g>
-<g class="combo combopos-27">
+<g class="combo combopos-26">
 <path d="M420,101 l-317,0" class="combo"/>
 <path d="M420,101 l317,0" class="combo"/>
 <rect rx="6" ry="6" x="406" y="88" width="28" height="26" class="combo"/>
 </g>
-<g class="combo combopos-28">
+<g class="combo combopos-27">
 <path d="M420,134 l-373,0" class="combo"/>
 <path d="M420,134 l373,0" class="combo"/>
 <rect rx="6" ry="6" x="406" y="121" width="28" height="26" class="combo"/>
 <text x="420" y="134" class="combo tap">⌨</text>
 </g>
-<g class="combo combopos-29">
+<g class="combo combopos-28">
 <rect rx="6" ry="6" x="268" y="202" width="28" height="26" class="combo"/>
 <text x="282" y="215" class="combo tap">♬</text>
 </g>
-<g class="combo combopos-30">
+<g class="combo combopos-29">
 <rect rx="6" ry="6" x="326" y="213" width="28" height="26" class="combo"/>
 <text x="340" y="226" class="combo tap">TOP</text>
 </g>
-<g class="combo combopos-31">
+<g class="combo combopos-30">
 <rect rx="6" ry="6" x="486" y="213" width="28" height="26" class="combo"/>
 <text x="500" y="226" class="combo tap">FRNT</text>
 </g>
-<g class="combo combopos-32">
+<g class="combo combopos-31">
 <rect rx="6" ry="6" x="406" y="220" width="28" height="26" class="combo"/>
 </g>
-<g class="combo combopos-33">
+<g class="combo combopos-32">
 <path d="M420,218 l-90,0" class="combo"/>
 <path d="M420,218 l90,0" class="combo"/>
 <rect rx="6" ry="6" x="406" y="205" width="28" height="26" class="combo"/>
