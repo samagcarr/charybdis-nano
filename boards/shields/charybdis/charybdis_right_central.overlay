@@ -91,9 +91,8 @@
 		compatible = "zmk,input-listener";
 		device = <&trackball>;
 
-		input-processors =
-                     // <&threshold 50 1000>
-                     <&zip_xy_scaler 4 5>
+		input-processors = <&threshold 47 500>
+                     , <&zip_xy_scaler 4 5>
                      , <&zip_temp_layer MOUSE 500>
                      , <&my_zip_inertia>
                      ;
