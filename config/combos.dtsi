@@ -77,7 +77,7 @@
     combo_5_down {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
-      bindings = <&bracem>;
+      bindings = <&bracemm>;
       key-positions = <LM0 LB0>;
     };
 
@@ -179,6 +179,21 @@
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
       bindings = <&kp MINUS>;
       key-positions = <RM1 RM2>;
+    };
+
+    // Extra top-row combos for F-keys
+    combo_io {
+      timeout-ms = <COMBO_TERM>;
+      require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
+      bindings = <&kp F11>;
+      key-positions = <RT2 RT3>;
+    };
+
+    combo_io {
+      timeout-ms = <COMBO_TERM>;
+      require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
+      bindings = <&kp F12>;
+      key-positions = <RT3 RT4>;
     };
 
     // Cross-hand home row positions
