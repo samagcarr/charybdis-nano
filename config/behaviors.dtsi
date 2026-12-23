@@ -207,7 +207,7 @@
     // Extend to allow for another keybinding on hold
     shift_repeat: shift_repeat {
       compatible = "zmk,behavior-hold-tap";
-      bindings = <&kp LSHFT>, <&key_repeat>;
+      bindings = <&kp>, <&key_repeat>;
 
       #binding-cells = <2>;
       flavor = "tap-preferred";

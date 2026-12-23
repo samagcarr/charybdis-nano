@@ -92,7 +92,7 @@
       // 20-29
       &lt MOUSE Z      &kp X         &kp C          &kp V          &kp B             &kp N         &kp M          &mouse_tap MB4 COMMA     &mouse_tap MB5 PERIOD       &lt MOUSE SLASH
       // 30-32
-      &shift_repeat      &spht NUMS 0  &backspace_tap 0 0
+      &shift_repeat LSHFT 0  &spht NUMS 0  &backspace_tap 0 0
       // 33-34
       &tabtap WIN 0  &lt NAV ENTER
       >;
