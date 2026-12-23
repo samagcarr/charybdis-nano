@@ -147,7 +147,7 @@
     combo_10_down {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
-      bindings = <&mt F11 TAB>;
+      bindings = <&altcaps>;
       key-positions = <RM4 RB4>;
     };
 
@@ -193,7 +193,7 @@
     combo_11 {
       timeout-ms = <COMBO_TERM>;
       require-prior-idle-ms = <COMBO_PRIOR_IDLE>;
-      bindings = <&altcaps>;
+      bindings = <&none>;
       key-positions = <LM1 RM1>;
     };
 
