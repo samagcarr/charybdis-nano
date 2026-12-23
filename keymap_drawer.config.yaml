@@ -412,7 +412,9 @@ parse_config:
     "&zbdm ZBDM_PLAY 3":
       shifted: $$mdi:cog-play$$
       tap: $$mdi:numeric-4$$
-    "&key_repeat": "⭮"
+    "&shift_repeat":
+      tap: "⭮"
+      hold: "⇧"
     "&studio_unlock": $$mdi:lock-open-variant-outline$$
     "&sentence_space": $$mdi:keyboard-space$$
     "&click_paste": $$mdi:mouse-move-down$$
